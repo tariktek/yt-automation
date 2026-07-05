@@ -1,0 +1,56 @@
+[
+  {
+    "scene_number": 1,
+    "scene_id": "scene_01_abandoned-kitten-waits-outside-bakery",
+    "title": "Abandoned Kitten Waits Outside Bakery",
+    "timecode": "00:00-00:07",
+    "narration_cue": "Nobody wanted the little kitten. Every day, he waited outside a bakery, hoping someone would notice him.",
+    "image_prompt": "A lonely, cute, realistic kitten with expressive eyes sits curled up outside a warmly lit bakery window, dramatic cinematic lighting, slight rain on the street reflecting lights, viral YouTube Shorts style, high-detail realistic fur, vertical 9:16 composition. The kitten looks hopeful yet sad. No readable text, no logos, no watermark.",
+    "video_prompt": "A 6-8 second 9:16 vertical shot. Slow push-in camera motion on a small, realistic kitten sitting patiently outside a bakery. The kitten blinks slowly, looking up and down the rainy street. Mood is lonely and hopeful. No readable text, no logos."
+  },
+  {
+    "scene_number": 2,
+    "scene_id": "scene_02_girl-feeds-kitten-in-rain",
+    "title": "Girl Feeds Kitten in Rain",
+    "timecode": "00:07-00:12",
+    "narration_cue": "But people just walked past. Then one rainy night, the owner",
+    "image_prompt": "An adorable, cinematic, 9:16 vertical close-up of a small, realistic kitten with large, expressive, sad eyes, huddled on a wet, dark street outside a bakery. Warm light glows from the bakery window, casting dramatic highlights on the kitten's wet, high-detail fur. Rain is visible. Emotional mood. No readable text, no logos, no watermark.",
+    "video_prompt": "A 6-8 second, 9:16 vertical shot. A slow, steady camera tracks a realistic, wet kitten looking hopefully at people walking past a bakery on a rainy night. The kitten shivers slightly, its breath visible. Dramatic lighting with warm bakery lights. Mood: cold and yearning. No readable text, no logos."
+  },
+  {
+    "scene_number": 3,
+    "scene_id": "scene_03_little-girl-discovers-kitten",
+    "title": "Little Girl Discovers Kitten",
+    "timecode": "00:12-00:19",
+    "narration_cue": "But people just walked past. Then one rainy night, the owner’s little daughter came outside to feed him.",
+    "image_prompt": "A cinematic, 9:16 vertical, low-angle shot from the kitten's perspective of a small, kind-faced girl in a raincoat crouching down in the rain, holding a small bowl of food. The warm glow of the bakery entrance highlights her silhouette and the falling rain. Emotional cinematic animal story, realistic cute kitten, dramatic lighting. No readable text, no logos, no watermark.",
+    "video_prompt": "A 6-8 second, 9:16 vertical shot. A gentle tracking shot follows a small, realistic girl in the rain as she approaches a huddled kitten outside a bakery. She carefully places a bowl of food on the ground. Mood: hopeful and tender. No readable text, no logos."
+  },
+  {
+    "scene_number": 4,
+    "scene_id": "scene_04_kitten-warns-girl-of-danger",
+    "title": "Kitten Warns Girl of Danger",
+    "timecode": "00:19-00:31",
+    "narration_cue": "Suddenly, a delivery truck started rolling backward. No one saw it. Except the kitten. He jumped into the street and screamed as loud as he could. The girl stopped.",
+    "image_prompt": "A dramatic, cinematic, 9:16 vertical action shot. A cute, realistic kitten with wide, frantic, expressive eyes is mid-leap into a wet, reflective street, mouth open in a desperate scream. In the background, a large delivery truck rolls backward towards a small girl, who stands frozen, turning her head. Dramatic lighting with rain. No readable text, no logos, no watermark.",
+    "video_prompt": "A 6-8 second, 9:16 vertical shot. Fast, dynamic camera following a realistic kitten as it suddenly dashes into the street, meowing urgently. The kitten runs towards a small girl who is just starting to notice a large delivery truck slowly reversing behind her. Mood: intense, urgent, and alarming. No readable text, no logos."
+  },
+  {
+    "scene_number": 5,
+    "scene_id": "scene_05_heroic-kitten-saves-child",
+    "title": "Heroic Kitten Saves Child",
+    "timecode": "00:31-00:37",
+    "narration_cue": "The truck missed her by inches. Everyone froze. That night, the kitten didn’t sleep outside anymore.",
+    "image_prompt": "A close-up, cinematic, 9:16 vertical shot of the cute, realistic kitten, now looking up with relief in its expressive eyes, next to a shocked small girl. The rear of a large delivery truck is frozen inches away in the background. Rain is still visible, with dramatic, emotional lighting. No readable text, no logos, no watermark.",
+    "video_prompt": "A 6-8 second, 9:16 vertical shot. Slow, steady camera focusing on the realistic kitten and the girl, both frozen in shock, as the delivery truck comes to a complete stop just barely missing the girl. The kitten lets out a soft whimper of relief. Mood: profound relief and awe. No readable text, no logos."
+  },
+  {
+    "scene_number": 6,
+    "scene_id": "scene_06_kitten-finds-forever-home",
+    "title": "Kitten Finds Forever Home",
+    "timecode": "00:37-00:42",
+    "narration_cue": "He had a warm blanket, a tiny red collar… and finally, a home.",
+    "image_prompt": "A heartwarming, cinematic, 9:16 vertical close-up of a cute, realistic kitten, now wearing a tiny red collar, curled up peacefully and contentedly on a soft, warm blanket inside a cozy home. Warm, soft lighting bathes the scene, highlighting its high-detail, relaxed fur. Heartwarming ending, expressive eyes closed in sleep. No readable text, no logos, no watermark.",
+    "video_prompt": "A 6-8 second, 9:16 vertical shot. A slow, gentle pan over a realistic kitten, wearing a small red collar, nestled snugly on a soft, warm blanket. The kitten stretches, yawns contentedly, and settles back into sleep. Mood: peaceful, warm, and heartwarming. No readable text, no logos."
+  }
+]

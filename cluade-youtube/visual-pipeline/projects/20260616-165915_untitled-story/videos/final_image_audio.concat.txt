@@ -1,0 +1,6 @@
+file 'D:/Users/tarik/OneDrive/Desktop/Youtube/cluade-youtube/visual-pipeline/projects/20260616-165915_untitled-story/videos/final_image_audio_motion_clips/scene_01_slow_zoom_in.mp4'
+file 'D:/Users/tarik/OneDrive/Desktop/Youtube/cluade-youtube/visual-pipeline/projects/20260616-165915_untitled-story/videos/final_image_audio_motion_clips/scene_02_slow_zoom_out.mp4'
+file 'D:/Users/tarik/OneDrive/Desktop/Youtube/cluade-youtube/visual-pipeline/projects/20260616-165915_untitled-story/videos/final_image_audio_motion_clips/scene_03_pan_left_to_right.mp4'
+file 'D:/Users/tarik/OneDrive/Desktop/Youtube/cluade-youtube/visual-pipeline/projects/20260616-165915_untitled-story/videos/final_image_audio_motion_clips/scene_04_pan_right_to_left.mp4'
+file 'D:/Users/tarik/OneDrive/Desktop/Youtube/cluade-youtube/visual-pipeline/projects/20260616-165915_untitled-story/videos/final_image_audio_motion_clips/scene_05_pan_top_to_bottom.mp4'
+file 'D:/Users/tarik/OneDrive/Desktop/Youtube/cluade-youtube/visual-pipeline/projects/20260616-165915_untitled-story/videos/final_image_audio_motion_clips/scene_06_pan_bottom_to_top.mp4'

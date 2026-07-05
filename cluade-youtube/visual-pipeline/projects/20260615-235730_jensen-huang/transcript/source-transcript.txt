@@ -1,0 +1,117 @@
+Look at this man.
+
+Take a real good look at him.
+
+This man in the black leather jacket with the calm smile — he once scrubbed toilets at school. He started a company with $200 in his pocket. And that company is today worth $2 trillion dollars.
+
+But here's the thing. I'm not here to sell you a motivational poster. I'm not going to tell you "if he did it, you can too" and call it a day. What I want to do is actually sit down and go through this man's life, because there are details in Jensen Huang's story that most people completely miss. Details that change the way you think about building something, about patience, about timing, and about what it actually means to be ready when the world finally catches up to your vision.
+
+So let's go back to the beginning.
+
+Jensen Huang was born in Taiwan in 1963. His family moved to Thailand when he was five years old. And then, when he was nine, his parents made a decision that would shape everything. They sent him to live with his uncle in Washington state in the United States, because they believed America would give him a better future.
+
+But the uncle had his own plan for Jensen. He enrolled him in a boarding school in Kentucky. And not just any boarding school. This school was tucked away in the mountains, in a poor rural area, surrounded by hostile gangs and rough communities. The school had been founded with the specific purpose of teaching the children of these feuding families how to coexist. How to stop fighting. How to build something instead of destroying it.
+
+Jensen was ten years old.
+
+His roommate was seventeen. And that roommate's body was covered in bruises, because the kids there fought constantly. They all carried pocket knives. When conflicts broke out, people got hurt. Jensen, this small child who had already moved across four different parts of the world before his tenth birthday, landed right in the middle of this.
+
+"The kids there were really tough," he said in a radio interview years later. "They all had pocket knives. When they fought there would be chaos. Children would get injured. Everyone would attack each other."
+
+And in that school, every student had to work. Not just study. Work. Jensen's assigned job was cleaning the toilets.
+
+Now most people, when they hear this part of the story, feel sorry for him. But here is what Jensen himself says about it. He says that period was very difficult, he had to work hard, but ultimately it shaped his life. And his friends from that time describe him the same way. They say he always tried to find the good aspects of whatever situation he was in, rather than focusing on the bad.
+
+There was an apple tree right outside his dormitory window. He used to look at it.
+
+That's the kind of person he was. Even then.
+
+He graduated from high school at sixteen. Sixteen years old. He enrolled at Oregon State University and started studying electrical engineering. To pay his way, he worked part-time at a restaurant chain called Denny's.
+
+And then one day in a university laboratory, he was paired with a girl for a class assignment.
+
+Love at first sight. He wanted to take her home and show her his butterfly collection. That was his move, apparently. But whatever he said, it worked, because he later married that girl, had two children and a dog with her, and they have been together for over forty years.
+
+After graduating, the couple moved to California. Silicon Valley. Jensen started working at various companies, building his skills, learning the industry. And on the side, he and a couple of friends would meet up regularly. Sometimes at Denny's, the same restaurant chain where he had worked as a struggling student. They would sit there and talk. About ideas. About the future. About what they could build.
+
+It was at one of those sessions that the idea emerged. They were going to start a graphics company.
+
+"We brainstormed and dreamed about what kind of company we should be and what kind of contribution we could make to the world," Jensen recalled about those early conversations.
+
+And he also reflected on what working at Denny's had done for him personally. He said that at university he had been shy, introverted, and cynical. But having to wait tables, having to deal with difficult customers in difficult situations, pulled him out of his shell. It taught him something he could never have learned from a textbook.
+
+He learned how to handle people. How to stay calm when things got uncomfortable. How to communicate under pressure.
+
+The date was February 17th, 1993. Jensen's thirtieth birthday.
+
+On that day, sitting with his thoughts, he reviewed everything. His ideas. His skills. His vision for what he wanted to build. And exactly one and a half months later, on April 5th, 1993, he and his two co-founders officially started their company.
+
+They had originally wanted to name it enVision. But that name was already taken. By a toilet paper company, of all things. There is something about toilets that keeps following Jensen Huang through life, and I genuinely don't know what to make of that.
+
+So Jensen turned to Latin. He took the word "invidia," which means envy, and transformed it into something new.
+
+NVIDIA.
+
+Now here is something most startup stories skip over. After they founded the company, they did essentially nothing for the first six months. There were three of them. They met constantly. They talked. They discussed what kind of donuts to put in the fridge. They read books about how to run a company, how to raise investment, how to scale. Jensen says this himself, without embarrassment. They were figuring it out as they went.
+
+Eventually Jensen walked into a law firm and asked for help structuring the company properly. The lawyers asked how much capital they had. Jensen checked his pocket.
+
+Two hundred dollars.
+
+That was it. Two hundred dollars. That was the seed of what would become a two trillion dollar company. The money in his pocket multiplied in value ten billion times over the following thirty years.
+
+With those first small steps taken, NVIDIA began moving. Their initial goal was clear: build powerful graphics cards for video game players. The gaming market was growing, the demand for visual processing power was real, and they had the technical vision to compete.
+
+But Jensen was already thinking beyond gaming. He noticed something that almost nobody else was paying attention to. The same processing power that made graphics cards render games beautifully could potentially run entirely different kinds of computations. The raw parallel processing ability inside a GPU was not just useful for drawing pixels. It could be used for something much bigger.
+
+Nobody needed that much computational power at the time. The market wasn't there yet. But Jensen and his team kept building anyway.
+
+This is the part of the story where I want you to pay close attention, because this is where Jensen Huang separates himself from almost every other technology executive of his generation.
+
+He pushed NVIDIA into artificial intelligence and machine learning research at a time when those fields were considered fringe. Interesting academically, maybe. But not commercially relevant. Not yet. Most companies looked at the landscape and said the timing wasn't right. Jensen looked at the same landscape and said we're going to be ready when the timing arrives.
+
+NVIDIA developed CUDA, a platform that allowed developers to use graphics cards for general purpose computing. When it launched, it had no obvious customer base. There were no competitors because there was essentially no market. Jensen later compared himself to Kevin Costner in the movie Field of Dreams. You know that line. Build it, and they will come. That was NVIDIA's operating philosophy for years. Quiet, patient, technical preparation for a future that hadn't materialized yet.
+
+Then Bitcoin happened. Cryptocurrency miners discovered that NVIDIA's powerful GPUs were perfect for mining. The cards flew off shelves. Revenue surged. But Jensen knew this wasn't the main event. This was a preview.
+
+The main event came later.
+
+When the artificial intelligence revolution finally broke into mainstream consciousness, when companies and researchers suddenly needed enormous computational power to train large language models, to run inference at scale, to power the next generation of intelligent systems, NVIDIA was already there. They had been there for more than a decade. The infrastructure was built. The software ecosystem was mature. The hardware was ready.
+
+The world had finally caught up to where Jensen had been pointing all along.
+
+Now let's talk about how he actually runs the company, because this is fascinating.
+
+Most CEOs at large corporations have a handful of direct reports. Maybe five. Maybe ten. The conventional wisdom is that beyond a certain number, you lose the ability to manage effectively. Jensen has fifty people reporting directly to him. Fifty. And he does this intentionally. His argument is that having that many direct reports forces the organization to become horizontal rather than vertical. It eliminates layers. It means information travels faster. It means everyone is closer to what is actually happening.
+
+Of course, the tradeoff is that you have to be constantly communicating. Jensen reportedly writes and sends hundreds of emails inside the company every day. But here's the key: the emails are extremely short. People who work with him describe them in different ways. One person said they are like haiku, Japanese short-form poetry. Another said they read like ransom notes. Brief. Direct. No wasted words.
+
+Speed of communication was not just a personal quirk. It became a core part of how NVIDIA operated. Think and move at the speed of light, or fall behind.
+
+There is also a moment in the company's history that I love because it reveals something human about Jensen that you don't usually see in these kinds of stories. In the early years, when NVIDIA's shares were still growing slowly, Jensen and his colleagues used to joke about what they would do if the stock ever hit a hundred dollars. Jensen's answer? He said he would go get a tattoo.
+
+The day the shares actually hit that target, he cried. Not just from happiness. From pain too, because he actually followed through on the tattoo.
+
+That detail matters to me. It says something about who he is. He made a silly promise to himself and he kept it. Even the painful part.
+
+And one more thing about Jensen that I think says a lot. He has a signature look. The black leather jacket. He wears it everywhere. Interviews, keynotes, investor meetings, conferences. It doesn't matter. The jacket comes with him. What's interesting is that he doesn't have a stylist or a PR consultant who crafted this image for him. He has said directly: my wife and daughter dress me. That's it. That's the whole story behind the iconic look.
+
+It's genuine. Like most things about him.
+
+So what is the actual lesson here, if there is one?
+
+I think it's this. Jensen Huang did not get lucky with timing. He created his timing by being so far ahead of the market that when the world finally needed what he had built, there was no one else ready. That takes a specific kind of stubbornness. A willingness to invest in a future that doesn't pay off immediately. A comfort with looking like you're working on the wrong thing for years, even decades.
+
+He also spent his whole life learning how to work inside chaos. As a ten year old cleaning toilets in a mountain school. As a college student waiting tables. As a founder who sat in meetings for six months eating donuts and reading books before building anything. Every difficult environment taught him something. Not because he was lucky enough to survive those environments, but because he made a deliberate choice to find the thing worth taking from each one.
+
+There was always an apple tree outside the window. You just had to look for it.
+
+His cousin is Lisa Su, the current CEO of AMD. Two cousins, two semiconductor giants, competing at the highest levels of global technology. That fact deserves its own video.
+
+But for now, I want to end with something Jensen said about finding investors in those early days. He realized quickly that investors weren't reading business plans. Anyone can write a business plan. What they were looking for was people they could trust. People who were reliable. People who had at least one smart idea that hadn't been done before. And people who, if the original idea didn't work, had the capacity to reinvent themselves and pull great people along with them.
+
+He wasn't describing what investors look for. He was describing himself.
+
+From two hundred dollars to two trillion. From cleaning toilets to leading the most important semiconductor company on the planet. From staring at an apple tree through a dormitory window to building the infrastructure that will power artificial intelligence for the next generation.
+
+Build it. Stay patient. And they will come.

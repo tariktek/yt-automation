@@ -1,0 +1,11 @@
+{
+  "project": "nvidia-story",
+  "source_prompt_file": "nvidia-story/arcana-nvidia-gorsel-video-promptlari.txt",
+  "scene_manifest": "visual-pipeline/scenes/nvidia-scenes.json",
+  "aspect_ratio": "16:9",
+  "image_width": 768,
+  "image_height": 432,
+  "images_per_scene": 1,
+  "local_first": true,
+  "recommended_paid_video_scenes": [1, 4, 6, 7, 18, 30, 38, 40, 44, 45, 47, 58, 59]
+}

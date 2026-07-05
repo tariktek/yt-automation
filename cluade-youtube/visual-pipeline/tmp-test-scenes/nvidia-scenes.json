@@ -1,0 +1,29 @@
+[
+  {
+    "scene_number": 1,
+    "scene_id": "scene_01_there-is-a-company-that-every",
+    "title": "There is a company that every",
+    "timecode": "00:00-00:09",
+    "narration_cue": "There is a company that every country suddenly needs. Not because it owns oil, and not because it controls a social network.",
+    "image_prompt": "Cinematic documentary still representing this narration: There is a company that every country suddenly needs. Not because it owns oil, and not because it controls a social network. premium cinematic business documentary, realistic, dark neutral palette with controlled accent light, expressive composition, clear central subject, dramatic but realistic lighting, premium editorial image, no readable text, no logos, no watermark, 16:9.",
+    "video_prompt": "6-8 second cinematic documentary video representing this narration: There is a company that every country suddenly needs. Not because it owns oil, and not because it controls a social network. Slow controlled camera movement, subtle subject motion, realistic atmosphere, no readable text, no logos."
+  },
+  {
+    "scene_number": 2,
+    "scene_id": "scene_02_its-chips-became-the-engines-behind",
+    "title": "Its chips became the engines behind",
+    "timecode": "00:09-00:14",
+    "narration_cue": "Its chips became the engines behind chatbots, data centers, robotics, and drug discovery.",
+    "image_prompt": "Cinematic documentary still representing this narration: Its chips became the engines behind chatbots, data centers, robotics, and drug discovery. premium cinematic business documentary, realistic, dark neutral palette with controlled accent light, expressive composition, clear central subject, dramatic but realistic lighting, premium editorial image, no readable text, no logos, no watermark, 16:9.",
+    "video_prompt": "6-8 second cinematic documentary video representing this narration: Its chips became the engines behind chatbots, data centers, robotics, and drug discovery. Slow controlled camera movement, subtle subject motion, realistic atmosphere, no readable text, no logos."
+  },
+  {
+    "scene_number": 3,
+    "scene_id": "scene_03_but-the-story-starts-much-earlier",
+    "title": "But the story starts much earlier",
+    "timecode": "00:14-00:23",
+    "narration_cue": "But the story starts much earlier, with a few engineers in a diner trying to solve a graphics problem nobody else fully understood.",
+    "image_prompt": "Cinematic documentary still representing this narration: But the story starts much earlier, with a few engineers in a diner trying to solve a graphics problem nobody else fully understood. premium cinematic business documentary, realistic, dark neutral palette with controlled accent light, expressive composition, clear central subject, dramatic but realistic lighting, premium editorial image, no readable text, no logos, no watermark, 16:9.",
+    "video_prompt": "6-8 second cinematic documentary video representing this narration: But the story starts much earlier, with a few engineers in a diner trying to solve a graphics problem nobody else fully understood. Slow controlled camera movement, subtle subject motion, realistic atmosphere, no readable text, no logos."
+  }
+]

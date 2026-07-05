@@ -1,0 +1,17 @@
+﻿.agents/
+**/.hf-cache/
+**/node_modules/
+**/venv/
+**/.venv/
+**/__pycache__/
+**/.env
+**/dist/
+**/build/
+**/outputs/*
+!**/outputs/.gitkeep
+*.pyc
+*.log
+*.mp4
+*.mov
+*.wav
+*.mp3

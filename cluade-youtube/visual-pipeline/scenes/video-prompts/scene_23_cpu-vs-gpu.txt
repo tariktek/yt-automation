@@ -1,0 +1,1 @@
+Single bright CPU core pulses slowly, then thousands of smaller GPU lights activate in parallel, signal waves spread across the screen, clean cinematic motion graphic, no text, 7 seconds.

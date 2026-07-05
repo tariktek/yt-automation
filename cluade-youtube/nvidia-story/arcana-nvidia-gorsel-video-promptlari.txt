@@ -1,0 +1,704 @@
+NVIDIA LONG-FORM VIDEO
+English Scene-by-Scene Image and Video Prompt Pack
+Built for Arcana style: cinematic business storytelling, archival realism, high retention editing.
+
+Use this file directly.
+Each scene has a copy-ready IMAGE PROMPT and VIDEO PROMPT.
+Use the IMAGE PROMPT for Midjourney, DALL-E, Leonardo, Firefly, or similar.
+Use the VIDEO PROMPT for Runway, Pika, Kling, Luma, or similar.
+
+YOUTUBE PACKAGING
+
+Primary title:
+How Nvidia Became the Company Every Country Needs
+
+Alternate titles:
+1. Nvidia: The Chip Company Running the AI Boom
+2. The $40,000 Bet That Built the AI Era
+3. How Nvidia Quietly Took Over the Future
+4. Why Every AI Company Needs Nvidia
+5. Nvidia's 30-Year Plan Finally Worked
+
+Thumbnail direction:
+Dark cinematic image. Tiny glowing AI chip in the foreground. Anonymous world leaders, startup founders, and server racks in the background. The viewer should immediately understand: this small object controls something huge.
+
+Thumbnail text options:
+EVERYONE NEEDS THIS
+THE AI KINGMAKER
+THE CHIP WAR
+NVIDIA'S REAL PLAN
+
+Retention strategy from the script guide:
+The first 30 seconds must answer the packaging promise: why does Nvidia matter so much right now?
+Each chapter should open a new question: why did the first product fail, why did Cuda matter, why did ChatGPT change demand, why do countries now care?
+Keep the outro short and direct viewers to the next Arcana story.
+
+GLOBAL STYLE
+
+Visual style:
+Cinematic realism, premium documentary still, archival film grain, dramatic chiaroscuro lighting, obsidian black shadows, graphite gray, aged gold highlights, ember orange accents, restrained Nvidia green glow, realistic materials, era-authentic production design, shallow depth of field, subtle vignette, 35mm documentary photography, no on-screen text, no subtitles, no watermark.
+
+Negative prompt:
+cartoon, anime, cyberpunk overload, glossy corporate stock photo, fake smiling portrait, plastic skin, bad hands, extra fingers, unreadable text, fake logos, distorted chip labels, watermark, overexposed, blurry subject, low resolution.
+
+Legal and realism note:
+For real Jensen Huang photos, real Nvidia logos, product press images, GTC footage, and real stock exchange footage, use licensed archive or official press sources. AI scenes below intentionally avoid exact likenesses, exact logos, and readable trademarks.
+
+SCENE 01 - The Object Everyone Needs
+Timecode: 00:00-00:06
+Narration cue: "There is a company that every country suddenly needs."
+
+IMAGE PROMPT:
+A tiny advanced AI chip floating in darkness like a priceless artifact, anonymous silhouettes of government leaders and technology executives blurred in the background, emerald green data glow, aged gold rim light, obsidian black shadows, cinematic realism, premium documentary still, archival film grain, shallow depth of field, no readable text, no logos, no watermark, 16:9.
+
+VIDEO PROMPT:
+Slow push-in toward a tiny glowing AI chip suspended in darkness, blurred silhouettes of leaders and executives appear behind it, green data pulses move across the chip surface, cinematic documentary motion, archival film grain, 24 fps, no text, no logos, 6 seconds.
+
+SCENE 02 - Not Oil, Not Social Media
+Timecode: 00:06-00:13
+Narration cue: "Not because it owns oil. Not because it controls a social network."
+
+IMAGE PROMPT:
+Symbolic split composition showing dark oil barrels, a glowing phone screen, and a small AI chip outshining both, minimal dramatic composition, black background, restrained green and gold lighting, premium business documentary style, no brand logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Camera glides past dark oil barrels and a generic glowing phone, then settles on a tiny AI chip that becomes the brightest object in frame, cinematic realism, subtle parallax, no text, no logos, 6 seconds.
+
+SCENE 03 - The Engines of AI
+Timecode: 00:13-00:22
+Narration cue: "They are the engines behind chatbots, data centers, robotics, and drug discovery."
+
+IMAGE PROMPT:
+One central glowing GPU core connected to four cinematic panels: a chatbot interface without readable text, a vast data center, a robotic hand, and a molecular drug discovery visualization, all connected by emerald signal lines, dark premium documentary look, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Start on a glowing GPU core, then reveal signal lines branching into abstract panels of chat interface, data center, robotic hand, and molecular simulation, smooth camera pullback, cinematic realism, no readable text, 7 seconds.
+
+SCENE 04 - The Big Question
+Timecode: 00:22-00:32
+Narration cue: "How did Nvidia go from a tiny graphics startup to one of the most important companies on Earth?"
+
+IMAGE PROMPT:
+A humble 1990s diner napkin sketch on the left side of the frame connected by a glowing circuit line to a massive modern AI data center on the right, warm sepia blending into cold green-black, cinematic documentary still, archival grain, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Begin with a close-up of a paper napkin sketch in a diner booth, follow a glowing circuit line across the frame, match-cut into a vast AI data center aisle, slow cinematic motion, archival film grain, no text, 8 seconds.
+
+SCENE 05 - The Rule
+Timecode: 00:32-00:42
+Narration cue: "If you slow down, you die."
+
+IMAGE PROMPT:
+Empty late-night engineering office with a wall clock near midnight, scattered circuit boards, cold fluorescent light, one monitor casting a faint red warning glow, survival pressure mood, cinematic realism, no readable text, no logos, 16:9.
+
+VIDEO PROMPT:
+Slow camera move through an empty engineering office at night, clock hands near midnight, red warning glow from a monitor, papers and circuit boards on desks, quiet tension, no text, 7 seconds.
+
+SCENE 06 - Blackwell Stage
+Timecode: 00:42-00:58
+Narration cue: "On March eighteenth, twenty-twenty-four..."
+
+IMAGE PROMPT:
+Massive technology conference arena in San Jose, dark stage, a lone engineer silhouette in a black leather jacket holding a small chip, thousands of audience silhouettes, giant abstract screen glow behind him, obsidian shadows, emerald and ember rim light, cinematic documentary still, no exact likeness, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Wide shot of a packed dark arena, slow dolly toward a silhouetted presenter in a black leather jacket holding a chip, audience phones glow softly, stage light blooms, cinematic realism, no text, no logos, 8 seconds.
+
+SCENE 07 - Blackwell Macro
+Timecode: 00:58-01:12
+Narration cue: "Inside that chip were two hundred and eight billion transistors."
+
+IMAGE PROMPT:
+Extreme macro shot of a next-generation AI accelerator chip, two large silicon dies connected by a luminous high-speed bridge, microscopic pathways glowing like a city at night, black ceramic surface, emerald and aged gold highlights, ultra-detailed semiconductor realism, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Macro camera glides over two connected silicon dies, tiny green data pulses cross the bridge like traffic on a microscopic highway, shallow depth of field, premium documentary look, no text, 7 seconds.
+
+SCENE 08 - Back to the Diner
+Timecode: 01:12-01:28
+Narration cue: "But to understand why that moment mattered, we have to go back."
+
+IMAGE PROMPT:
+Early 1990s roadside diner exterior at night in San Jose, wet asphalt, buzzing neon glow with no readable brand text, parked old cars, warm yellow windows, quiet ordinary atmosphere, cinematic archival realism, film grain, 16:9.
+
+VIDEO PROMPT:
+Rain-speckled camera slowly pushes toward the window of a 1990s roadside diner, neon flickers softly, cars pass in the distance, warm interior glow contrasts with cold night, no readable text, 8 seconds.
+
+SCENE 09 - Three Engineers
+Timecode: 01:28-01:48
+Narration cue: "Jensen Huang, Chris Malachowsky, and Curtis Priem met at a Denny's restaurant."
+
+IMAGE PROMPT:
+Three engineers in a 1990s diner booth, faces partly hidden in shadow, coffee mugs, greasy plates, a paper napkin covered with circuit diagrams and arrows, warm fluorescent light, intimate documentary realism, no exact likenesses, no readable company names, 16:9.
+
+VIDEO PROMPT:
+Close-up of hands drawing circuit diagrams on a paper napkin, coffee steam rises, camera gently pans across mugs, notebooks, and tired engineer hands, 1990s diner atmosphere, no text, 7 seconds.
+
+SCENE 10 - Beige Computer World
+Timecode: 01:48-02:10
+Narration cue: "Most home computers were beige boxes."
+
+IMAGE PROMPT:
+Cluttered early 1990s computer room with beige CRT monitors, primitive low-poly graphics on screens, open PC towers, floppy disks, tangled cables, warm desk lamps and blue night outside the window, archival documentary grain, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Camera pans across beige CRT monitors and open PC towers, primitive wireframe graphics rotate on screens, dust floats in warm lamp light, period-authentic 1990s lab, no text, 8 seconds.
+
+SCENE 11 - Gaming as a Computing Problem
+Timecode: 02:10-02:35
+Narration cue: "Video games were not just entertainment. They were a brutal computing problem."
+
+IMAGE PROMPT:
+Abstract cinematic visualization of a 1990s game world being built from geometry, light, texture, motion vectors, and equations, all converging into a GPU-like core, dark background, emerald and amber accents, realistic motion-graphics style, no text, 16:9.
+
+VIDEO PROMPT:
+Triangular polygons, texture maps, light rays, and equation fragments flow rapidly into a glowing GPU core, then form a primitive 3D game scene, cinematic motion graphic, no readable text, 7 seconds.
+
+SCENE 12 - The Name Nvidia
+Timecode: 02:35-02:55
+Narration cue: "Internally, they used the letters N V, short for next version."
+
+IMAGE PROMPT:
+Close-up of an old engineering notebook on a diner table, the letters N and V suggested as abstract handwritten marks but not readable text, circuit sketches, coffee stains, warm sepia light, archival realism, no brand logo, 16:9.
+
+VIDEO PROMPT:
+Slow push over a coffee-stained engineering notebook with abstract initials and circuit sketches, pencil shadow moves across the page, diner light flickers, no readable text, 6 seconds.
+
+SCENE 13 - N V One
+Timecode: 02:55-03:22
+Narration cue: "In nineteen ninety-five, Nvidia released its first major product."
+
+IMAGE PROMPT:
+First-generation multimedia graphics card on a dark workbench, audio connectors and controller ports visible, ambitious but awkward design, dramatic spotlight, 1995 prototype mood, realistic electronics, no labels, no logos, 16:9.
+
+VIDEO PROMPT:
+Slow macro slide across an old circuit board with audio ports, controller connectors, chips, and solder joints, lab light flickers, an engineer's hand hesitates above it, no text, 7 seconds.
+
+SCENE 14 - Wrong Geometry
+Timecode: 03:22-03:52
+Narration cue: "The industry was moving toward triangle-based polygons."
+
+IMAGE PROMPT:
+Symbolic standards battle: clean glowing triangular polygons forming a strong 3D grid while curved quadrilateral surfaces fade into shadow and fragmentation, cold blue and ember orange contrast, cinematic abstract realism, no text, 16:9.
+
+VIDEO PROMPT:
+Triangular polygon grid assembles smoothly in midair as older curved surface geometry dissolves into darkness, precise motion graphic style, cinematic lighting, no labels, 7 seconds.
+
+SCENE 15 - Direct X Arrives
+Timecode: 03:52-04:15
+Narration cue: "Microsoft pushed Direct X as a standard for Windows gaming."
+
+IMAGE PROMPT:
+1990s software standards metaphor, a glowing triangular grid projected from a generic desktop computer while an incompatible circuit board sits in shadow, cold corporate blue light, no Microsoft logo, no readable text, cinematic documentary still, 16:9.
+
+VIDEO PROMPT:
+Camera moves from a shadowed circuit board to a generic desktop monitor projecting a clean triangular 3D grid, the board falls out of focus, no readable text, no logos, 7 seconds.
+
+SCENE 16 - Sega Confession
+Timecode: 04:15-04:55
+Narration cue: "He told the customer the truth."
+
+IMAGE PROMPT:
+Tense 1990s Japanese corporate boardroom, young tech CEO silhouette across from senior executives, contract papers on polished table, city lights outside, mood of risky honesty, cinematic realism, no exact likenesses, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Slow push-in on a contract lying between two sides of a boardroom table, hands remain still, city lights flicker outside, quiet tension, no readable text, 8 seconds.
+
+SCENE 17 - Time, Not Money
+Timecode: 04:55-05:18
+Narration cue: "It gave Nvidia the one thing a startup needs when it is running out of cash. Time."
+
+IMAGE PROMPT:
+Close-up of an old analog clock beside a nearly empty cash box, circuit board parts scattered around, cold blue office light, single warm desk lamp, startup survival symbolism, cinematic documentary still, no text, 16:9.
+
+VIDEO PROMPT:
+Camera slowly moves from a nearly empty cash box to a ticking analog clock and then to an unfinished circuit board, tense but quiet, archival film grain, no text, 7 seconds.
+
+SCENE 18 - Riva Survival Sprint
+Timecode: 05:18-06:05
+Narration cue: "The project became Riva one twenty-eight."
+
+IMAGE PROMPT:
+Engineers working through the night in a 1997 hardware lab, whiteboards filled with abstract chip diagrams, soldering stations, exhausted faces, coffee cups, one prototype board under a bright desk lamp, warm-to-cool contrast, cinematic realism, no readable text, 16:9.
+
+VIDEO PROMPT:
+Fast but cinematic montage: marker drawing on whiteboard, solder smoke rising, tired engineer eyes, prototype board under a lamp, hands swapping components, subtle motion blur, no readable text, 8 seconds.
+
+SCENE 19 - Three D F X Rival
+Timecode: 06:05-06:30
+Narration cue: "At the time, the graphics market had a king. Three D F X."
+
+IMAGE PROMPT:
+1990s gaming room with CRT monitor showing a fast low-poly racing game, open PC tower glowing faintly, generic graphics cards stacked nearby, gamer silhouettes watching intensely, nostalgic hardware rivalry, no brand logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Handheld camera moves behind gamers watching a CRT screen, polygonal racing graphics flicker on their faces, open PC tower hums with faint light, archival look, no text, 7 seconds.
+
+SCENE 20 - Riva Breakthrough
+Timecode: 06:30-07:05
+Narration cue: "When Riva one twenty-eight launched, the story changed."
+
+IMAGE PROMPT:
+Generic late-1990s graphics card glowing on a black reflective surface, triangular 3D light beams rising behind it, feeling of a comeback product, premium archival tech documentary style, no labels, no logos, 16:9.
+
+VIDEO PROMPT:
+A generic 1990s graphics card rotates slowly in darkness, triangular light beams form around it, camera pushes in as the glow intensifies, cinematic product reveal, no text, 7 seconds.
+
+SCENE 21 - The Company Becomes Obsessed
+Timecode: 07:05-07:35
+Narration cue: "Nvidia became obsessed."
+
+IMAGE PROMPT:
+Wall of overlapping product roadmaps, clocks, chip sketches, and deadline notes represented abstractly with no readable text, engineers moving in blurred motion, intense startup pace, deep shadows, ember highlights, cinematic realism, 16:9.
+
+VIDEO PROMPT:
+Time-lapse style camera move through a hardware office, blurred engineers, clocks, circuit boards, abstract roadmap cards, fast but controlled documentary energy, no readable text, 8 seconds.
+
+SCENE 22 - The Word GPU
+Timecode: 07:35-08:20
+Narration cue: "It gave the chip a name. G P U."
+
+IMAGE PROMPT:
+Hero shot of a late-1990s graphics card floating above a dark reflective table, a dictionary page texture subtly transforming into circuit traces behind it, birth of a new technology category, aged gold and emerald highlights, no readable words, no logos, 16:9.
+
+VIDEO PROMPT:
+Paper fibers and abstract dictionary texture transform into circuit traces while a graphics card slowly rises from darkness, elegant category-creation visual, no readable words, no logos, 8 seconds.
+
+SCENE 23 - CPU vs GPU
+Timecode: 08:20-08:55
+Narration cue: "A different kind of brain."
+
+IMAGE PROMPT:
+Two abstract computing brains side by side: one central processor as a single bright core, one GPU as thousands of small parallel lights, black background, scientific documentary style, green and gold signal lines, no text, 16:9.
+
+VIDEO PROMPT:
+Single bright CPU core pulses slowly, then thousands of smaller GPU lights activate in parallel, signal waves spread across the screen, clean cinematic motion graphic, no text, 7 seconds.
+
+SCENE 24 - Acquiring the Old King
+Timecode: 08:55-09:25
+Narration cue: "Three D F X, once the dominant rival, was struggling."
+
+IMAGE PROMPT:
+Two old graphics cards on a dark chessboard, one king chess piece fallen, another standing under green-gold light, symbolic business rivalry, dust particles, dramatic macro photography, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+A chess king slowly falls beside old circuit boards, camera pushes in, dust particles drift through dramatic low light, green rim light on the surviving piece, no text, 6 seconds.
+
+SCENE 25 - Xbox Negotiation
+Timecode: 09:25-10:10
+Narration cue: "Microsoft wanted to challenge Sony in the living room."
+
+IMAGE PROMPT:
+Early 2000s corporate negotiation room, generic game console prototype hidden under a cloth, engineers and executives as silhouettes, contract papers on table, cold blue corporate light, high-stakes partnership tension, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Slow pan from a covered console prototype to two groups seated across a boardroom table, hands tighten around pens, cold blue light, tense corporate atmosphere, no readable text, 8 seconds.
+
+SCENE 26 - The One Customer Lesson
+Timecode: 10:10-10:45
+Narration cue: "Never let your future depend too heavily on one customer."
+
+IMAGE PROMPT:
+A single thick cable connecting a small chip company office to a giant anonymous corporate tower, the cable beginning to strain and crack, symbolic dependency risk, cinematic business documentary style, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Camera follows one glowing cable from a small office toward a giant corporate tower, the cable tightens and begins to fray, subtle tension, no logos, no text, 7 seconds.
+
+SCENE 27 - GeForce F X Heat Problem
+Timecode: 10:45-11:35
+Narration cue: "The dream was beautiful. The hardware was loud."
+
+IMAGE PROMPT:
+Bulky early-2000s graphics card with oversized cooling fan inside an open PC case, harsh blue light, papers vibrating nearby, absurdly dramatic hardware failure mood, realistic electronics, no logos, no readable labels, 16:9.
+
+VIDEO PROMPT:
+Close-up of a large cooling fan spinning aggressively inside an open PC case, nearby papers flutter, camera trembles slightly from imagined vibration, harsh blue light, no text, 7 seconds.
+
+SCENE 28 - Internet Mockery
+Timecode: 11:35-12:00
+Narration cue: "The internet turned a product problem into a punchline."
+
+IMAGE PROMPT:
+Early-2000s bedroom desk with CRT monitor showing blurred forum-like shapes without readable text, loud PC case beside it, user silhouette reacting, dim room lit by monitor glow, archival digital culture mood, no readable text, no logos, 16:9.
+
+VIDEO PROMPT:
+Camera moves from a rattling PC case to a CRT monitor with blurred forum shapes, user silhouette leans back in disbelief, monitor glow flickers, no readable text, 7 seconds.
+
+SCENE 29 - Intellectual Honesty
+Timecode: 12:00-12:40
+Narration cue: "Do not lie to yourself."
+
+IMAGE PROMPT:
+Dark conference room after a failed product launch, engineers staring at a whiteboard with abstract diagrams and a large red circle around a flaw, serious faces, no blame, cold fluorescent light, documentary realism, no readable text, 16:9.
+
+VIDEO PROMPT:
+Camera slowly tracks across silent engineers and a whiteboard of abstract chip diagrams, one marker circles a flawed area in red, restrained crisis mood, no readable text, 8 seconds.
+
+SCENE 30 - Cuda Seed
+Timecode: 12:40-13:30
+Narration cue: "In two thousand six, Nvidia introduced Cuda."
+
+IMAGE PROMPT:
+A GPU chip on a workbench casting the shadow of a supercomputer rack behind it, symbolic transformation from gaming hardware to scientific computing, warm desk lamp in foreground, blue data-center background, cinematic realism, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Start on a small GPU chip, its shadow gradually expands into the silhouette of a massive server rack as the camera pushes forward, warm light shifts to cool data-center glow, no text, 8 seconds.
+
+SCENE 31 - Researchers Use Gaming Cards
+Timecode: 13:30-14:25
+Narration cue: "Researchers who could not afford massive supercomputers began using consumer Nvidia cards."
+
+IMAGE PROMPT:
+University AI lab at night, graduate researchers installing consumer graphics cards into open desktop PCs, mathematical notes on glass board without readable equations, stacks of academic papers, quiet discovery atmosphere, realistic documentary still, no logos, 16:9.
+
+VIDEO PROMPT:
+Handheld camera follows a researcher sliding a graphics card into an open PC, then pans to a glass board with abstract equations and a tired researcher watching a monitor glow, no readable text, 8 seconds.
+
+SCENE 32 - AlexNet Breakthrough
+Timecode: 14:25-15:05
+Narration cue: "In twenty-twelve, that quiet movement became visible."
+
+IMAGE PROMPT:
+Cinematic visualization of image recognition: photographs flow into glowing layered neural network nodes while a researcher watches results on a monitor, 2012 academic lab atmosphere, cool blue and emerald light, no readable text, no logos, 16:9.
+
+VIDEO PROMPT:
+Abstract photo tiles flow into a layered neural network structure, monitor glow reflects on a researcher's face, the network lights up one layer at a time, cinematic documentary motion, no text, 8 seconds.
+
+SCENE 33 - Laptop Chip Crisis
+Timecode: 15:05-15:55
+Narration cue: "Some graphics chips used in laptops began failing."
+
+IMAGE PROMPT:
+Repair bench with laptop screen corrupted by abstract colored lines, macro overlay of cracked solder joints as a ghosted visual, cold blue repair-shop light, crisis documentary aesthetic, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Camera pushes toward a malfunctioning laptop screen with flickering colored lines, then transitions to macro view of cracked electronic connections, cold blue light, no text, 8 seconds.
+
+SCENE 34 - Present on Fire
+Timecode: 15:55-16:35
+Narration cue: "The real test is whether you keep building the future when the present is on fire."
+
+IMAGE PROMPT:
+Dark executive office during financial crisis, rain on window, abstract falling market lines reflected in glass, lone silhouette looking out over city lights, documents and circuit sketches on desk, restrained mood, no readable numbers, 16:9.
+
+VIDEO PROMPT:
+Rain runs down an office window while abstract market lines reflect across the glass, camera slowly reveals a solitary silhouette beside circuit sketches, cinematic slow push, no text, 8 seconds.
+
+SCENE 35 - The Data Center Bottleneck
+Timecode: 16:35-17:20
+Narration cue: "Thousands of chips are only useful if they can communicate quickly."
+
+IMAGE PROMPT:
+Massive data center interior, thousands of fiber optic cables glowing like a nervous system connecting server racks, black and emerald palette, realistic scale, awe and precision, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Camera glides through server racks as green data pulses travel through fiber optic cables like nerves, smooth cinematic movement, realistic data-center lighting, no text, 8 seconds.
+
+SCENE 36 - Mellanox Acquisition Logic
+Timecode: 17:20-17:55
+Narration cue: "Why would a GPU company buy a networking company?"
+
+IMAGE PROMPT:
+Single GPU chip in foreground connected by luminous lines to an entire data center behind it, visual metaphor of chip-to-system evolution, black glass floor, aged gold highlights, premium documentary style, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Begin on a macro GPU chip, pull back to reveal it connected to a huge data-center grid, luminous lines pulse outward through racks and cables, cinematic realism, no text, 8 seconds.
+
+SCENE 37 - Arm Deal Blocked
+Timecode: 17:55-18:45
+Narration cue: "In twenty-twenty, Nvidia tried to buy Arm."
+
+IMAGE PROMPT:
+A glowing chip architecture blueprint moving toward a massive translucent regulatory wall, anonymous legal and government silhouettes around a dark table, global map fragments in background, serious geopolitical business mood, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+A glowing acquisition blueprint slides across a dark table and is stopped by translucent walls rising from the surface, silhouettes of regulators appear around it, no text, no logos, 8 seconds.
+
+SCENE 38 - H One Hundred
+Timecode: 18:45-19:30
+Narration cue: "One month later, Nvidia announced the H one hundred."
+
+IMAGE PROMPT:
+Powerful modern AI accelerator chip on a matte black pedestal, dense glowing circuitry implying eighty billion transistors, server racks fading in background, emerald and aged gold light, premium product documentary style, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Slow orbit around a modern AI accelerator on a black pedestal, server lights pulse in the background, green and gold glow moves across the chip surface, cinematic product reveal, no text, 8 seconds.
+
+SCENE 39 - Transformer Engine
+Timecode: 19:30-19:58
+Narration cue: "A Transformer Engine designed for the kind of AI models that were about to take over the world."
+
+IMAGE PROMPT:
+Abstract transformer neural network architecture visual emerging from an AI chip, attention lines connecting glowing nodes across layers, dark scientific documentary style, emerald and gold signal paths, no readable formulas, no logos, 16:9.
+
+VIDEO PROMPT:
+Camera moves through glowing transformer network layers as attention lines connect and pulse, then dives into the surface of an AI chip, elegant scientific visualization, no text, 7 seconds.
+
+SCENE 40 - Chat G P T Shock
+Timecode: 19:58-20:50
+Narration cue: "On November thirtieth, twenty-twenty-two, OpenAI released Chat G P T."
+
+IMAGE PROMPT:
+Global collage of people in offices, classrooms, dorm rooms, and startup spaces staring at screens with astonishment, abstract chat interface glow with no readable text, night city atmosphere, cinematic documentary realism, no logos, 16:9.
+
+VIDEO PROMPT:
+Montage-style camera movement across different desks and screens, faces lit by soft white AI interface glow, quick but smooth transitions, no readable text, no logos, 8 seconds.
+
+SCENE 41 - GPU Access Becomes Status
+Timecode: 20:50-21:35
+Narration cue: "Can you get access to GPUs?"
+
+IMAGE PROMPT:
+Startup founders in a dim conference room presenting a glowing server allocation map instead of a product, investors watching intently, modern venture capital atmosphere, emerald light on faces, no logos, no readable slides, 16:9.
+
+VIDEO PROMPT:
+Camera pushes across a startup pitch table toward a glowing abstract GPU cluster map on a screen, investors lean forward, founder silhouette gestures, no readable text, 8 seconds.
+
+SCENE 42 - Wall Street Reconsiders
+Timecode: 21:35-22:15
+Narration cue: "Nvidia delivered a forecast that stunned Wall Street."
+
+IMAGE PROMPT:
+Financial news desk atmosphere with a giant abstract green upward line reflected across blurred monitors, stunned analysts looking at screens, black and gold market shock palette, no readable tickers, no logos, 16:9.
+
+VIDEO PROMPT:
+Abstract market line surges upward across blurred monitors, analysts turn toward the screens, camera tilts up with the green line, no readable numbers, no logos, 7 seconds.
+
+SCENE 43 - Compute as Raw Material
+Timecode: 22:15-22:45
+Narration cue: "The new industrial revolution had a raw material. Compute."
+
+IMAGE PROMPT:
+Industrial metaphor: old steel mill and oil refinery silhouettes fading into a vast AI data center, a glowing stream of data replacing molten metal, dark cinematic realism, aged gold and emerald highlights, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Camera passes from shadowy industrial pipes and steel structures into a modern AI data center where glowing data flows like molten metal, cinematic transition, no text, 8 seconds.
+
+SCENE 44 - Blackwell Platform
+Timecode: 22:45-23:35
+Narration cue: "In twenty-twenty-four, Nvidia introduced the Blackwell platform."
+
+IMAGE PROMPT:
+Next-generation AI chip architecture visual with two large silicon dies connected as one unified processor, dense micro-circuitry, two hundred and eight billion transistors implied through scale and detail, black ceramic, emerald signal lines, ultra sharp macro realism, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Macro glide across two connected silicon dies, pulses cross the chip-to-chip bridge like a microscopic highway, camera reveals the full chip package in dramatic light, no text, 8 seconds.
+
+SCENE 45 - Data-Center-Scale Computer
+Timecode: 23:35-24:25
+Narration cue: "We are building data-center-scale computers."
+
+IMAGE PROMPT:
+Towering AI server rack in a dark data center, dozens of accelerator modules connected by thick copper, fiber pathways, and liquid cooling tubes, cold vapor near floor, monumental industrial scale, green LEDs, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Vertical tilt up along a huge AI server rack, synchronized green LEDs pulse in waves, liquid cooling tubes glint, cold vapor drifts near the floor, realistic data-center movement, no text, 8 seconds.
+
+SCENE 46 - AI Factory
+Timecode: 24:25-25:10
+Narration cue: "An AI factory takes data and turns it into intelligence."
+
+IMAGE PROMPT:
+Futuristic but realistic AI factory interior: raw data represented as streams of light entering one side of a data center, refined intelligence represented as structured glowing models emerging from the other, industrial scale, black and emerald palette, no readable text, no logos, 16:9.
+
+VIDEO PROMPT:
+Glowing streams of raw data flow into rows of server racks, transform into structured light patterns emerging from the opposite side, slow cinematic factory-like motion, no text, 8 seconds.
+
+SCENE 47 - Sovereign AI Map
+Timecode: 25:10-26:05
+Narration cue: "Every country has its own language, laws, medical records, culture, and sensitive data."
+
+IMAGE PROMPT:
+Dark world map made of glowing data centers rather than borders, anonymous national leaders and engineers examining regional AI infrastructure nodes, sovereign AI concept, no flags, no country labels, serious documentary style, 16:9.
+
+VIDEO PROMPT:
+Slow aerial motion over a dark map as compute nodes light up across continents, silhouettes of officials and engineers appear around the map table, green and gold data arcs connect regions, no text, no flags, 8 seconds.
+
+SCENE 48 - Governments Become Customers
+Timecode: 26:05-26:45
+Narration cue: "Countries."
+
+IMAGE PROMPT:
+Anonymous government chamber blended with a modern data center, ministers and engineers seated at the same table, small AI chip at the center like a strategic resource, dramatic chiaroscuro, no flags, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Slow orbit around a government-style conference table inside a data center, anonymous officials and engineers look toward a glowing chip at the center, serious geopolitical mood, no text, no flags, 8 seconds.
+
+SCENE 49 - Export Restrictions
+Timecode: 26:45-27:35
+Narration cue: "The United States restricted the export of advanced AI chips to China."
+
+IMAGE PROMPT:
+High-end AI chip behind a translucent customs barrier, split lighting with green data-center glow on one side and cold red warning light on the other, abstract geopolitics, no country flags, no readable text, no logos, 16:9.
+
+VIDEO PROMPT:
+A glowing AI chip approaches a transparent barrier and stops, red warning light washes across the scene, camera pulls back to reveal abstract global supply lines, no flags, no text, 8 seconds.
+
+SCENE 50 - Supply Chain Risk
+Timecode: 27:35-28:15
+Narration cue: "The supply chain still depended heavily on advanced semiconductor manufacturing in Taiwan."
+
+IMAGE PROMPT:
+Abstract semiconductor supply chain map with glowing arcs connecting island manufacturing facilities, cargo ships, data centers, and corporate labs, serious documentary look, no flags, no labels, no logos, 16:9.
+
+VIDEO PROMPT:
+Glowing supply chain lines move across a dark ocean map from advanced chip fabs to data centers, subtle tension, camera slowly pushes over the network, no labels, no flags, 8 seconds.
+
+SCENE 51 - Energy Bottleneck
+Timecode: 28:15-28:45
+Narration cue: "Energy demand became a serious concern."
+
+IMAGE PROMPT:
+Night view of an enormous AI data center connected to high-voltage power lines and cooling infrastructure, green server glow through windows, stars above, environmental tension, restrained industrial realism, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Drone-like slow pass over a large data center at night, power lines stretch into darkness, cooling vapor rises gently, green light glows from server halls, no text, 8 seconds.
+
+SCENE 52 - Future Bottleneck Pattern
+Timecode: 28:45-29:40
+Narration cue: "The real lesson of Nvidia is that one company kept arriving early to the next bottleneck."
+
+IMAGE PROMPT:
+Elegant cinematic timeline made of glowing bottlenecks: real-time graphics, programmable graphics, parallel computing, AI training, networking, AI factories, represented as abstract gates along a dark road, no readable words, emerald and gold highlights, 16:9.
+
+VIDEO PROMPT:
+Camera travels down a dark road of glowing abstract gates, each gate transforms into a new computing era symbol, ending at a vast AI data center, no readable text, cinematic motion, 8 seconds.
+
+SCENE 53 - Productive Paranoia
+Timecode: 29:40-30:25
+Narration cue: "Comfort is dangerous."
+
+IMAGE PROMPT:
+CEO-like silhouette in black leather jacket walking alone through a dim corporate campus at night, glass buildings reflecting server lights, intense focus and productive paranoia, no exact likeness, no logos, cinematic realism, 16:9.
+
+VIDEO PROMPT:
+Slow tracking shot behind a black-jacketed executive silhouette walking through a quiet technology campus at night, server lights reflect in glass, tense but controlled mood, no text, 8 seconds.
+
+SCENE 54 - Crisis Chain
+Timecode: 30:25-31:20
+Narration cue: "Each crisis forced Nvidia to choose."
+
+IMAGE PROMPT:
+Dark archival desk with overlapping photographs of symbolic crises: failed circuit board, boardroom contract, loud PC fan, broken laptop screen, blocked acquisition blueprint, all connected by red thread and green circuit lines, no readable text, no logos, 16:9.
+
+VIDEO PROMPT:
+Camera moves across an archival desk of crisis images connected by red thread and green circuit lines, each image briefly catches light, investigative documentary style, no readable text, 8 seconds.
+
+SCENE 55 - The Long Chain of Bets
+Timecode: 31:20-32:10
+Narration cue: "All of it was one long chain of bets."
+
+IMAGE PROMPT:
+Chain made of tiny silicon chips stretching from a 1990s diner table into a modern AI data center, each link glowing slightly brighter, warm sepia beginning and cold emerald ending, cinematic documentary finale, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Camera follows a chain of silicon-chip links from a diner table across time into a huge AI data center, glow builds gradually, emotional cinematic movement, no text, 8 seconds.
+
+SCENE 56 - The Future Looks Ordinary First
+Timecode: 32:10-32:55
+Narration cue: "Sometimes it looks like a game. Sometimes it looks like a loud graphics card."
+
+IMAGE PROMPT:
+Four-panel cinematic composition: 1990s video game screen, loud old graphics card, developer tool on a dark monitor without readable text, modern AI chip nobody understands yet, all connected by subtle green light, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Montage of ordinary-looking technology moments: old game screen, spinning fan, abstract code glow, quiet AI chip on a desk, each connected by a green signal line, no readable text, 8 seconds.
+
+SCENE 57 - Everyone Needs It at Once
+Timecode: 32:55-33:35
+Narration cue: "And then, one day, everyone needs it at once."
+
+IMAGE PROMPT:
+Crowd of anonymous startups, corporations, researchers, and government figures converging toward a central glowing compute cluster, dramatic overhead perspective, black floor, emerald data light, no logos, no flags, no text, 16:9.
+
+VIDEO PROMPT:
+Overhead camera shows anonymous groups from different directions converging toward a central glowing compute cluster, data light expands outward, cinematic scale, no text, 8 seconds.
+
+SCENE 58 - Diner to AI Age Callback
+Timecode: 33:35-34:20
+Narration cue: "In nineteen ninety-three, three engineers sat in a diner..."
+
+IMAGE PROMPT:
+Emotional split-scene callback: three shadowed engineers at a 1990s diner booth on the left, an immense modern AI data center on the right, one glowing line connects a napkin sketch to server racks, warm-to-cool color transition, archival grain, no logos, no readable text, 16:9.
+
+VIDEO PROMPT:
+Start on a napkin sketch in a diner booth, follow a glowing circuit line as the scene transitions into a vast AI data center aisle, slow emotional finale, cinematic realism, no text, 8 seconds.
+
+SCENE 59 - The Machine the Future Needed
+Timecode: 34:20-35:00
+Narration cue: "It built the machine the future would need."
+
+IMAGE PROMPT:
+Cathedral-like AI data center with towering server racks, a single glowing chip suspended above the central aisle, beams of emerald and aged gold light, awe-filled documentary realism, no logos, no text, 16:9.
+
+VIDEO PROMPT:
+Slow forward movement down a cathedral-like AI data center aisle toward a glowing chip suspended in the distance, green lights pulse like a heartbeat, cinematic ending shot, no text, 8 seconds.
+
+SCENE 60 - Outro Next Story
+Timecode: 35:00-35:15
+Narration cue: "Watch that next. Stay curious."
+
+IMAGE PROMPT:
+Dark archival desk with a closed file folder, a thin green-gold circuit glow under the paper edge, mystery documentary ending, elegant shadows, no readable title, no logo, no text, 16:9.
+
+VIDEO PROMPT:
+A file folder closes slowly on a dark archival desk, a thin green-gold glow fades beneath it, camera holds for two seconds, cinematic outro, no text, no logo, 6 seconds.
+
+THUMBNAIL PROMPTS
+
+THUMBNAIL 01 - Everyone Needs This
+IMAGE PROMPT:
+Tiny glowing AI chip in the center foreground, anonymous world leaders and tech executives reaching toward it from the background, dark obsidian backdrop, emerald green and ember orange rim light, intense cinematic contrast, premium YouTube documentary thumbnail, no logos, no text, no watermark, 16:9.
+Suggested editor text: EVERYONE NEEDS THIS
+
+THUMBNAIL 02 - The AI Kingmaker
+IMAGE PROMPT:
+Silhouette of a tech CEO in a black leather jacket holding a glowing AI chip, giant server racks behind him like a cathedral, emerald highlights, deep shadows, dramatic documentary thumbnail, no exact likeness, no logo, no text, 16:9.
+Suggested editor text: THE AI KINGMAKER
+
+THUMBNAIL 03 - From Diner to Empire
+IMAGE PROMPT:
+Split image: humble 1990s diner booth with napkin sketch on the left, massive futuristic AI data center on the right, glowing circuit line connecting both, dark cinematic realism, archival grain, high contrast, no logos, no text, 16:9.
+Suggested editor text: 30-YEAR BET
+
+THUMBNAIL 04 - The Chip War
+IMAGE PROMPT:
+Golden AI chip locked behind glass like a rare artifact, startup founders and government figures blurred in the background waiting in line, black and green cinematic lighting, tension and scarcity, no logos, no text, 16:9.
+Suggested editor text: CHIP WAR
+
+THUMBNAIL 05 - Nvidia's Real Plan
+IMAGE PROMPT:
+Extreme macro close-up of a next-generation AI chip with two connected silicon dies, lightning-like green data pulses, dark stage reflection, aged gold highlights, ultra sharp documentary thumbnail, no logos, no text, 16:9.
+Suggested editor text: NVIDIA'S PLAN
+
+OPTIONAL MOTION GRAPHIC PROMPTS
+
+MOTION GRAPHIC 01 - Timeline
+PROMPT:
+Minimal cinematic timeline from 1993 to the mid-2020s, milestones shown as glowing dots connected by a thin ember line on dark paper texture, empty space for editor-added labels, premium documentary graphics, no generated text, no logos, 16:9.
+
+MOTION GRAPHIC 02 - GPU to AI Factory
+PROMPT:
+A single GPU-like object expands into a cluster, then into a full data center, elegant 3D motion graphic, black background, green and gold signal lines, cinematic lighting, no text, no logos, 16:9.
+
+MOTION GRAPHIC 03 - Cuda Ecosystem
+PROMPT:
+Developer ecosystem visualization: abstract code windows without readable code, research papers without readable text, neural network nodes, and GPU clusters orbiting around a central compute core, cinematic dark UI, emerald accents, no logos, 16:9.
+
+MOTION GRAPHIC 04 - Market Shock
+PROMPT:
+Abstract market capitalization staircase climbing from startup scale to trillion-dollar scale, represented by golden steps in darkness, tiny chip silhouette at the top, no exact numbers, no generated text, premium financial documentary style, 16:9.
+
+MOTION GRAPHIC 05 - Geopolitical Compute Map
+PROMPT:
+Dark geopolitical supply chain map with glowing arcs connecting advanced chip manufacturing, cloud data centers, research labs, and government AI infrastructure, no flags, no country labels, serious documentary style, 16:9.
+
+EDITING NOTES
+
+1. First 30 seconds: cut fast. Change visuals every 3 to 5 seconds.
+2. Diner and origin scenes: warm, human, archival, intimate.
+3. Crisis scenes: tight close-ups, clocks, broken hardware, cold light, red warning accents.
+4. Cuda section: show small gaming hardware becoming serious scientific infrastructure.
+5. ChatGPT and H100 section: increase pacing with data centers, startups, market screens, and GPU macro shots.
+6. Sovereign AI section: use governments as anonymous silhouettes. Avoid flags and exact national symbols unless using licensed editorial footage.
+7. Final minute: slow down. Return visually to the diner table, then resolve inside the AI data center.

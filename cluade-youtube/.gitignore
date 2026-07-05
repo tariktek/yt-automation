@@ -1,0 +1,9 @@
+tools/ComfyUI/
+visual-pipeline/.venv/
+visual-pipeline/.vendor/
+visual-pipeline/projects/*/videos/*_motion_clips/
+visual-pipeline/outputs/gemini-images/
+visual-pipeline/outputs/veo-videos/
+visual-pipeline/outputs/comfyui-jobs/*.response.json
+__pycache__/
+*.pyc

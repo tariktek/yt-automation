@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+outputs/gemini-images/
+outputs/veo-videos/
+outputs/comfyui-jobs/*.response.json
+../tools/ComfyUI/
+.venv/

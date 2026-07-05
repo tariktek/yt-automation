@@ -1,0 +1,3097 @@
+Yıl 1993. Yer San Jose, California.
+
+
+Silikon Vadisinin kalbinde değil, tam
+
+
+kıyısında neon ışırtıları cızırtıyla
+
+
+yanan, kahvesi acı, omleti yağlı,
+
+
+sıradan bir yol üstü restoranı. Dışarıda
+
+
+trafik akıyor. İçeride ise tabak çanak
+
+
+sesleri arasında üç adam üzeri lekeli
+
+
+bir masaya eğilmiş kağıt peçetelerinin
+
+
+üzerine geleceğin haritasını çiziyorlar.
+
+
+O masada oturanlar farklı şirketlerden
+
+
+gelmiş üç mühendisti. Chris Malakowski
+
+
+Sun Microsystems'ta grafik donanımı
+
+
+üzerinde çalışan bir isimdi. Curtis
+
+
+Prium IBM ve S geçmişi olan deneyimli
+
+
+bir çip tasarımcısıydı ve yanlarında o
+
+
+sırada sadece 30 yaşında olan deri
+
+
+cegetiyle değil ama keskin zekasıyla
+
+
+tanınan LSI LI'in eski direktörü Yensen
+
+
+Huang. Yensen Huang'ın hikayesi sadece
+
+
+teknoloji laboratuvarlarına başlamadı.
+
+
+Tayvan'da doğdu. Küçük yaşta Amerika'ya
+
+
+göç etti. Ailesi onu yalnız bırakmamak
+
+
+ve iyi bir okulda okumasını sağlamak
+
+
+isterken farkında olmadan oldukça
+
+
+sorunlu bir yatılı okula göndermişti.
+
+
+Yensen çocuk yaşta hayatta kalmayı
+
+
+öğrendi. Buluşk yıkadı, tuvaletleri
+
+
+temizledi, masaları sildi. İngilizceyi
+
+
+aksanıyla konuşurken kimseye ezilmemenin
+
+
+yolunu buldu. Belki de bu yüzden ileride
+
+
+Nvidia iflasın eşiğine geldiğinde bile
+
+
+soğukkanlı kalabilecekti. Çünkü hayatın
+
+
+ona öğrettiği bir şey vardı. Düşmek
+
+
+normaldi. Asıl mesele ayağa kalkmaktı.
+
+
+Tarih kayıtlarına göre bu üçlünün o gün
+
+
+o masada tartıştığı konu dönem için
+
+
+delilik sınırındaydı. Bilgisayarların
+
+
+sadece metin ve basit grafikler
+
+
+gösterdiği bir dünyada onlar üç boyutlu
+
+
+bir gelecek hayal ediyorlardı. O
+
+
+yıllarda tüketici tarafında 3D grafik
+
+
+hızlandırıcı pazarı emekleme
+
+
+dönemindeydi. Net bir standart yoktu.
+
+
+Pazar çok küçüktü ve kimse bunun ana
+
+
+akımı olacağına inanmıyordu. Ancak
+
+
+Yensen Huang o masada o gün şu kehanette
+
+
+bulundu. Gelecek grafik işlemcilerinde
+
+
+ve biz kimsenin çözemediği o görsel
+
+
+problemi çözeceğiz. Şirketin adı bile
+
+
+yoktu. Dosyalara geçici olarak next
+
+
+version yani sonraki versiyon
+
+
+kelimesinin kısaltması olan NV yazdılar.
+
+
+Daha sonra Latince kıskançlık anlamına
+
+
+gelen Nvidia kelimesinin esinlenerek o
+
+
+meşhur ismi buldular. Nvidia. Resmi
+
+
+kuruluş tarihi Nisan 1993'tü. Ceplerinde
+
+
+sadece 40.000 dolar sermaye vardı. Ancak
+
+
+karşılarında bekleyen tehlike parayla
+
+
+çözülemeyecek kadar da büyüktü. Yıl
+
+
+1995. Nvidia ilk ürününü piyasaya sürdü.
+
+
+NV1. Bu kart sadece bir grafik kartı
+
+
+değildi. Ses kartı ve oyun kontrolcüsü
+
+
+girişlerini de barındıran hepsi bir
+
+
+arada bir multimedya canavarıydı. Ancak
+
+
+NV1'in ölümcül bir kusuru vardı. Curtis
+
+
+Prium endüstrinin poligonlar üzerine
+
+
+kurulacağını öngörememişti. Bunun yerine
+
+
+karesel doku eşleme adı verilen kavisli
+
+
+yüzeyleri daha iyi çizen ama hesaplaması
+
+
+çok zor olan farklı bir matematiksel
+
+
+model kullanmıştı. Piyasa acımasızdı.
+
+
+Microsoft kısa bir süre sonra Windows 95
+
+
+ile birlikte Direct X teknolojisini
+
+
+duyurdu. Direct X tamamen üçgen
+
+
+poligonları üzerine kuruluydu. NV1'in
+
+
+teknolojisi bir gecede çöp haline geldi.
+
+
+Nvidia'nın ilk ürünü teknolojik bir
+
+
+harika olsa da ticari bir felaketti.
+
+
+Şirket kuruluşundan sadece 2 yıl sonra
+
+
+iflasın eşiğine geldi. İşte tam bu
+
+
+noktada dramatik bir dönüm noktası
+
+
+yaşandı. Japon oyun devi Sega yeni nesil
+
+
+oyun konsolu için Nvidia ile yaklaşık 5
+
+
+milyon dolar tutarında bir grafik
+
+
+yongosu geliştirme anlaşması yapmıştı.
+
+
+Ancak Gensen Huang NV1'deki hatanın
+
+
+farkındaydı. Kullandıkları mimari
+
+
+yanlıştı ve Sega'nın istediği konsolu bu
+
+
+mimariyle yaparlarsa sonuç hüsran
+
+
+olacaktı. Bu karar Yensen için sadece
+
+
+finansal bir risk değildi. Çocukluğunda
+
+
+defalarca yer değiştirmiş, sıfırdan
+
+
+başlamanın ne demek olduğunu çok iyi
+
+
+öğrenmiş biri olarak yeniden başlamak
+
+
+fikri ona korkutucu gelmiyordu. Ama
+
+
+yanlış bildiğini bile bile devam etmek
+
+
+fikri ona dayanılmaz geliyordu. Belki de
+
+
+başarısının sırrı da buydu. Kazanmaktan
+
+
+çok yanlış bir şeyle yaşamaktan
+
+
+korkuyordu. Hayatının en zor
+
+
+kararlarından birini vermek zorundaydı.
+
+
+ya hatayı saklayıp parayı alacak ve
+
+
+sonunda başarısız olacaktı ya da dürüst
+
+
+davranıp her şeyi riske atacaktı. Yensen
+
+
+Huang'ın yıllar sonra anlattıklarına
+
+
+göre Sega'nın CEO'su Soychiro Irimajiri
+
+
+ile yüz yüze görüştü. O görüşmede
+
+
+kullandıkları mimarinin yanlış olduğunu,
+
+
+bu yöntemle başarılı olamayacaklarını ve
+
+
+sözleşmenin fes edilmesi gerektiğini
+
+
+açıkça söylediğini aktarıyor.
+
+
+Anlatılanlara göre Huan şirketin nakit
+
+
+sıkıntısında dürüstçe masaya koyuyor.
+
+
+Eğer ödeme yapılmazsa Nvidia'ın batma
+
+
+riski olduğunu söylüyor. Bu bir iş
+
+
+pazarlığından çok bir intihar notuydu
+
+
+aslında. Bir CEO'nun müşterisine işi
+
+
+yapamıyoruz ama yine de paramızı verin
+
+
+demesi iş dünyasında duyulmuş bir şey
+
+
+değildi. Ancak Irimajiri Yensen'in
+
+
+dürüstlüğünden ve teknik vizyonundan o
+
+
+kadar etkilenmişti ki Sega yönetimini
+
+
+ikna etti. Envidia işi yapmadı ama Sega
+
+
+o milyonlarca dolarlık ödemeyi yine de
+
+
+yaptı. Bu para Nvidia'nın can suyu oldu.
+
+
+Yensen Huang bu parayı şirketi kurtarmak
+
+
+için değil şirketi tamamen değiştirmek
+
+
+için kullandı. Yıl 1997. Nvidia'nın
+
+
+kasasında sadece birkaç aylık maaş
+
+
+ödeyecek kadar para kalmıştı. Yensen
+
+
+Huang tüm mühendisleri topladı ve şu
+
+
+tarihi emri verdi. Her şeyi unutun. Eski
+
+
+mimariyi çöpe atıyoruz. Microsoft'un
+
+
+Direct X standardına tam uyumlu dünyanın
+
+
+en hızlı 128 bitipini yapacağız ve bunu
+
+
+yapmak için sadece 6 ayımız var. Bu
+
+
+proje tam anlamıyla bir ölüm kalım
+
+
+savaşıydı. Kod adı Riva 128. O güne
+
+
+kadar görülmemiş bir hız vadediyor.
+
+
+Ancak rakipler çok güçlü. Pazarın hakimi
+
+
+3D FX ve onların efsanevi woodu
+
+
+kartlarıydı. NVIDIA o dönemde ismi bile
+
+
+bilinmeyen başarısız bir girişimdi.
+
+
+1997'nin sonlarında Riva 128 piyasaya
+
+
+sürüldüğünde teknoloji dünyası şok oldu.
+
+
+Kart sadece Direct X ile uyumlu değildi.
+
+
+Rakiplerinden daha ucuzdu ve şaşırtıcı
+
+
+derecede hızlıydı. İlk 4 ayda 1 milyon
+
+
+adet satıldı. Nvidia iflasın kıyısından
+
+
+dönmekle kalmamış, yarışa en arka
+
+
+sıradan başlayıp liderlik koltuğuna göz
+
+
+dikmişti. Bu başarı Nvidia'ya yeni bir
+
+
+kural getirdi. Her 6 ayda bir ürünün
+
+
+gücünü ikiye katla. Bu o meşhur MOR
+
+
+yasasından bile daha agresif bir
+
+
+döngüydü. Nvidia için de bu resmi adı
+
+
+konulmamış ama herkesin hissettiği bir
+
+
+takıntıya dönüştü. Sürekli daha hızlı,
+
+
+sürekli daha güçlü yeni ürün çıkartma
+
+
+zorunluluğu. Yıl 1999. Nvidia artık
+
+
+sadece hayatta kalmaya çalışan bir
+
+
+şirket değil, endüstriyi domine etmeye
+
+
+hazırlanan bir devdi. Ocak ayında şirket
+
+
+halka arz edildi. Nastaq borsasında
+
+
+hisse başına 12 dolardan işlem görmeye
+
+
+başladı. O gün Nvidia hissesi alan biri
+
+
+bugün bir servete sahip olacaktı. Ancak
+
+
+asıl devrim yılın son aylarına
+
+
+yaklaşırken geldi. 31 Ağustos 1999'da
+
+
+Nvidia GeForce 256'yı tanıttı. Yensen
+
+
+Huang bu lansmanda sadece yeni bir ürün
+
+
+tanıtmadı. pazarlama tarihine geçecek
+
+
+bir hamleyle her ne kadar daha önce Sony
+
+
+tarafından kullanılmış olsa da grafik
+
+
+işlemci birimi yani GPU kelimesinin
+
+
+mucizi gibi oldu. O güne kadar
+
+
+bilgisayarların beyni merkezi işlem
+
+
+birimi yani CPU'ydu. Grafikler ise
+
+
+sadece yardımcı bir unsurdu. Hang hayır
+
+
+dedi. GPU en az CPU kadar önemlidir.
+
+
+Hatta karmaşık matematiksel işlemlerde
+
+
+ondan daha yeteneklidir. GeForce 256
+
+
+dünyanın ilk GPU'su olarak lanse edildi.
+
+
+Teknik olarak devrim niteliğindeydi.
+
+
+Çünkü dönüştürme ve ışıklandırma
+
+
+işlemlerini CPU'nun üzerinden alıp kendi
+
+
+üzerinde yapıyordu. Bu oyunlarda daha
+
+
+önce görülmemiş bir gerçekçilik. Işık
+
+
+gölge oyunları ve akıcılık demekti. 1999
+
+
+biterken Nvidia rakiplerini yutan, kendi
+
+
+terimlerini sözlüğe sokan ve Silikon
+
+
+Vadisinin yeni kurallarını yazan bir
+
+
+liderdi. Ancak Yensen Huang'ın vizyonu
+
+
+sadece oyun oynamak değildi. O bu
+
+
+çiplerin bir gün bilimsel
+
+
+hesaplamalarda, yapay zekada ve otonom
+
+
+araçlarda kullanılacağını henüz kimse
+
+
+telaffuz etmezken bile zihninin bir
+
+
+köşesini kurguluyordu. Zarlar atılmıştı
+
+
+ve Nvidia kazanmaya başlamıştı. Ama her
+
+
+yükselişin sancılı bir düşüşte olacaktı.
+
+
+Yıl 2000 yani oyun dünyasının zirvesi.
+
+
+Milenyum başlarken Nvidia artık bir
+
+
+garaj şirketi değildi. Eski rakibi bir
+
+
+zamanların efsanesi Tridia FX mali
+
+
+krizlerle boğuşuyordu. 2000 yılının
+
+
+sonunda beklenen haber geldi. Nvidia en
+
+
+büyük rakibi 3D FX'in fikri mülkiyet
+
+
+haklarını ve kilit personelini satın
+
+
+aldı. Savaş bitmişti. Kazanan belliydi.
+
+
+Ancak tarih her zaman şunu göstermiştir.
+
+
+Bir imparatorluk için en tehlikeli an
+
+
+dış düşmanlığının bittiği andır. Çünkü o
+
+
+zaman içsel kibir başlar. Yensen Huang
+
+
+bu dönemde iki cephede birden
+
+
+savaşıyordu. Bir anda PC pazarında tekel
+
+
+olmanın verdiği rehabetle mücadele
+
+
+ediyor. Diğer yanda ise dünyanın en
+
+
+büyük yazılım şirketi Microsoft ile
+
+
+masaya oturuyordu. Microsoft insanların
+
+
+oturma odalarına girmek istiyordu.
+
+
+Sony'nin PlayStation dünyayı ele
+
+
+geçirmişti ve Bill Gates'in buna bir
+
+
+cevabı olmalıydı. Xbox bu konsolun
+
+
+kalbinde Nvidia'nın tasarladığı NV2A
+
+
+adlı özel bir grafik tipi atacaktı.
+
+
+Kağıt üzerinde bu rüya gibi bir
+
+
+ortaklıktı. Ancak perde arkasında bu
+
+
+ortaklık tam bir kabusa dönüşmek
+
+
+üzereydi. Resmi olmayan raporları ve
+
+
+sektör içi dedikodulara göre Microsoft
+
+
+Xbox donanımından büyük zarar ediyordu.
+
+
+Konsolu ucuza satıp oyunlardan kazanmayı
+
+
+planlamışlardı ama üretim maliyetleri
+
+
+hesabı şaşırtmıştı. Microsoft Nvidia'dan
+
+
+çip fiyatlarında indirim istedi. Yensen
+
+
+Huang'ın cevabı netti. Hayır, sözleşme
+
+
+sözleşmeydi. Nvidia en iyi teknolojiyi
+
+
+sunmuştu ve parasını istiyordu.
+
+
+Microsoft gibi bir devi karşısına almak
+
+
+o dönem için intihar gibi görülebilirdi.
+
+
+Gerilim o kadar yükseldi ki taraflar
+
+
+tahkim mahkemelerine gitmek zorunda
+
+
+kaldı. Nvidia sonunda istediği parayı
+
+
+aldı ama çok daha büyük bir şey
+
+
+kaybetti. Microsoft'u. Microsoft bir
+
+
+sonraki konsolu Xbox 360 için Nvidia'yı
+
+
+sildi ve rakip firma ATI ile anlaştı. Bu
+
+
+yensen Fuang için acı ama hayati bir
+
+
+dersti. Asla kaderini tek bir
+
+
+müşterinin, o müşterinin dünyanın en
+
+
+büyüğü olsa bile iki dudağı arasına
+
+
+bırakma. Yıl 2001. Nvidia teknik bir
+
+
+devrime imza attı. GeForce 3. Bu kart
+
+
+sadece daha hızlı değildi. İlk kez
+
+
+programlanabilir gölgelendiriciler
+
+
+sunuyordu. Bu ne demek? Eskiden
+
+
+grafikler çipin içine gömülü sabit
+
+
+fonksiyonlarla çiziliyordu. Şimdi ise
+
+
+geliştiriciler çipin piksellerini nasıl
+
+
+boyayacağını kendileri
+
+
+kodlayabiliyorlardı. Nvidia bu yeni
+
+
+dönemi göstermek için demolarında ışık,
+
+
+gölge ve yüz detaylarını zorlamaya
+
+
+başladı. Birkaç yıl içinde bu
+
+
+programlanabilirlik dalgası daha sonra
+
+
+GeForce FX döneminde göreceğimiz
+
+
+karakter odaklı sinematik demoların da
+
+
+önünü açacaktı. Ancak bu sanatsal
+
+
+yükseliş 2003 yılında büyük bir teknik
+
+
+çakılmayla kesildi. Nvidia mühendisleri
+
+
+başarının verdiği özgüvenle GeForce FX
+
+
+serisini tasarladılar. Bu seri aynı
+
+
+zamanda meşhur Down serisi demosuyla
+
+
+tanıtıldı. Envidia programlanabilir
+
+
+gölgelendiricilerin sınırlarını
+
+
+göstermek için o dönemde görülmemiş
+
+
+detayda bir dijital karakter sahnesi
+
+
+hazırlamıştı. Ancak bir şeye
+
+
+atlamışlardı. Fizik kurallarına. Kart o
+
+
+kadar ısınıyordu ki onu soğutmak için
+
+
+devasa gürültülü bir fan sistemi
+
+
+gerekiyordu. Teknoloji basını bu fana
+
+
+acımasız lakaplar taktı. Yaprak üfleme
+
+
+makinesi hatta elektrik süpürgesi bile
+
+
+dediler. İnternette GeForce FX
+
+
+çalıştıran bir bilgisayarın yanına saç
+
+
+kurutma makinesi koyup sesi
+
+
+karşılaştıran videolar viral oldu. Daha
+
+
+da kötüsü rakip ATI'ın çıkarttığı Radon
+
+
+9700 Pro Nvidia'nın kartını hem
+
+
+performans hem de sessizlik konusunda
+
+
+ezip geçti. Nvidia tarihinde ilk kez
+
+
+teknolojik liderliği kaybetme riskiyle
+
+
+karşı karşıyaydı. Yensen Huang bu hatayı
+
+
+sahiplendi. Şirket kültüründe
+
+
+entelektüel dürüstlük adını verdiği
+
+
+ilkeyi devreye soktu. Hata yaptık, kabul
+
+
+ediyoruz. Düzelteceğiz. Yıl 2006 Nvidia
+
+
+tarihinin hatta belki de modern bilişim
+
+
+tarihinin en kritik kırılma noktasına
+
+
+geldik. Nvidia GeForce 8800 mimarisi
+
+
+tanıtıldı. Bu kart oyunlarda bir
+
+
+canavardı ama Yelsen Huang ve Stanford
+
+
+Üniversitesi'nden ekibe kattığı parlak
+
+
+mühendis ian bakın aklına başka bir şey
+
+
+vardı. Onlar GPU'nun sadece oyun oynamak
+
+
+için değil her türlü matematiksel işlemi
+
+
+yapmak için kullanılabileceğini fark
+
+
+etmişlerdi. Petrol aramaları, hava
+
+
+durumu simülasyonları, tıbbi
+
+
+görüntüleme, tüm bunlar paralel işlem
+
+
+gücü gerektiriyordu ve GPU'lar bu iş
+
+
+için CPU'lardan yüzlerce kat hızlıydı.
+
+
+Böylece birleşik cihaz mimarisi doğdu.
+
+
+Platform 2006'da duyuruldu. 2007'den
+
+
+itibaren de geliştiricilere geniş
+
+
+ölçekte açılmaya başladı. Yensen Huang
+
+
+şirketin tüm geleceğini bu platforma
+
+
+yatırdı. Karar şuydu. Bundan sonra
+
+
+ürettiğimiz her çip sadece oyun çipi
+
+
+değil, aynı zamanda bir süper bilgisayar
+
+
+işlemcisi olacak. Bu delilikti. Çünkü
+
+
+oyun oynayan bir genç kullanmayacağı
+
+
+silikon transistörler için ekstra para
+
+
+ödüyordu. Çipler büyüyor, maliyet
+
+
+artıyor, kar marjları düşüyordu. Wall
+
+
+Street analistleri isyan etti.
+
+
+Hissedarlar Yenseni sıkıştırıyordu.
+
+
+Neden oyun şirketiyken bilim insanları
+
+
+için çip yapıyorsun? Bu pazarın hacmi
+
+
+sıfır. Yensen'in o günlerdeki vizyonu
+
+
+bugünkü trilyon dolarlık şirketin
+
+
+temeli. Yıllar sonra bu dönemi
+
+
+anlatırken hisse değerinin sert şekilde
+
+
+düştüğünü ama buna rağmen yön
+
+
+değiştirmediklerini vurgulayacaktı. O
+
+
+dönemde yatırımcıların çoğu bizim
+
+
+delirdiğimizi düşündü ama biz geleceği
+
+
+inşa ediyorduk. Ekosistemi kurmazsanız
+
+
+kimse gelmez. Birleşik cihaz mimarisi
+
+
+ile geleceğe tohum atılırken 2008
+
+
+yılında geçmişin hataları şirketi
+
+
+yakaladı. Dizüstü bilgisayarlarda
+
+
+kullanılan Nvidia grafik çipleri
+
+
+açıklanamayan bir şekilde bozulmaya
+
+
+başladı. Ekranlar kararıyor, çizgiler
+
+
+oluşuyor, bilgisayarlar açılmıyordu.
+
+
+Sorun Apple MacBook'larda HP ve Dell
+
+
+laptoplara kadar her yeri sarmış
+
+
+durumdaydı. Sebep çiplerin
+
+
+paketlenmesine kullanılan bir malzeme
+
+
+setindeki hataydı. Isınma ve soğutma
+
+
+döngüleri sırasında çip ve alt katman
+
+
+arasındaki bağlantı noktaları
+
+
+çatlıyordu. Nvidia başlangıçta sorunun
+
+
+boyutunu küçümsedi. Ancak şikayetler çığ
+
+
+gibi büyüyünce gerçek ortaya çıktı.
+
+
+Şirket bu hata yüzünden 2008 yılında tek
+
+
+seferde 196 milyon dolar zarar karşılığı
+
+
+ayırmak zorunda kaldı. Bu olay basında
+
+
+bumpate olarak anıldı. Sadece para
+
+
+değil, Nvidia'nın kalite algısı da büyük
+
+
+darbe aldı. Yensen Huang kameraların
+
+
+karşısına geçip bir kez daha zor olanı
+
+
+yaptı. Yatırımcılarına ve müşterilerine
+
+
+karşı şeffaf oldu. Ancak bu kriz
+
+
+şirketin kasasını boşaltmış ve hisse
+
+
+senedi fiyatını yerle bir etmişti.
+
+
+2008'in sonuna gelindinde durum şuydu.
+
+
+Küresel ekonomik kriz patlamıştı.
+
+
+Envilia hatalı ürünleri yüzünden yüz
+
+
+milyonlarca dolar tazminat ödüyordu.
+
+
+Yatırımcılar birleşik cihaz mimarisi
+
+
+denen hayali projenin şirketi
+
+
+batıracağını düşünüyordu. Envidia bir
+
+
+kez daha uçurumun kenarındaydı. Ancak
+
+
+Yensen Huang uçurumun dibine değil karşı
+
+
+kıyıdaki belli belirsiz bir ışığa
+
+
+bakıyordu. Yıl 2009 yer. Dünyanın 41
+
+
+yanındaki araştırma laboratuvarları.
+
+
+Nvidia için dışarıdan bakıldığında işler
+
+
+pek parlak görünmüyordu. Hisse senetleri
+
+
+2008 krizinden sonra yerlerde sürünüyor.
+
+
+Analistler Yensen Huang'ın her çipte
+
+
+süper bilgisayar gücü koyma stratejisini
+
+
+pahalı bir hobi olarak nitelendiriyordu.
+
+
+Oyuncular sadece oyun oynamak istiyor.
+
+
+Neden fizik hesaplamaları için para
+
+
+desinler eleştirisi? Her çeyrek
+
+
+toplantısında Yensen'in yüzüne
+
+
+çarpılıyordu. Ancak gözlerden uzak
+
+
+karanlık sunucu odalarında garip bir
+
+
+şeyler oluyordu. Akademisyenler,
+
+
+fizikçiler ve o dönem marjinal kabul
+
+
+edilen yapay zeka araştırmacıları yerel
+
+
+teknoloji marketlerine gidip Nvidia'nın
+
+
+oyuncular için ürettiği GeForce
+
+
+kartlarını topluyorlardı. Neden? Çünkü
+
+
+milyonlarca dolarlık süper
+
+
+bilgisayarları erişimleri yoktu. Ama 200
+
+
+dolarlık envilya kartı üniversitedeki
+
+
+laboratuvar bilgisayarından 100 kat daha
+
+
+hızlı matris çarpımı yapabiliyordu.
+
+
+Yensen Huang bu sessiz hareketi fark
+
+
+etti ve belki de şirketin tarihindeki en
+
+
+stratejik hamleyi yaparak bu marjinal
+
+
+gruba yatırım yapmaya devam etti. Bu
+
+
+dönemin anlaşılması için sahneye
+
+
+Google'ın girdiği o kritik anı
+
+
+hatırlamamız lazım. 2011-2012 yıllarında
+
+
+Google'ın gizli laboratuvarı Google X'te
+
+
+Andrew in ve ekibi devasa bir proje
+
+
+yürütüyordu. Google Brain. Hedefleri bir
+
+
+yapay zekayı YouTube videolarını
+
+
+izleterek kedinin ne olduğunu
+
+
+öğretmekti. Kedi bildiğimiz hayvan olan
+
+
+kedi. Bunu başardılar ama bedeli çok
+
+
+ağırdı. Bu işlem için Google'ın devasa
+
+
+veri merkezlerinde tam 16.000 adet CPU
+
+
+kullanılmıştı. Maliyet, enerji tüketimi
+
+
+ve kapladığı alan inanılmazdı.
+
+
+kesinlikle sürdürülebilir değildi.
+
+
+Nvidia araştırmacıları ve Stanford ekibi
+
+
+Andrew yine farklı bir teklifle
+
+
+gittiler. Aynı işlemi GPU ile yapalım.
+
+
+Sonuç ediciydi. 16.000 CPU çekirdeğinin
+
+
+yaptığı işe benzer işleri yalnızca
+
+
+onlarca Nvidia GPU ile
+
+
+yaklaşabiliyorlardı. Üstelik bunu çok
+
+
+daha az enerji harcayarak ve çok daha
+
+
+hızlı bir şekilde yapmak mümkündü. Bu
+
+
+endüstride bir deprem etkisi yarattı.
+
+
+Yensen Huang o gün şirketin rotasını
+
+
+tamamen çevirdi. Artık Nvidia bir oyun
+
+
+şirketi değildi. O yapay zeka çağının
+
+
+motoruydu. Ancak asıl büyük patlama 2012
+
+
+yılının sonbaharında yaşandı. Bu tarih
+
+
+modern yapay zekanın özellikle derin
+
+
+öğrenmenin doğum günü kabul ediliyor.
+
+
+Yer Imagennet yarışması. Burası
+
+
+bilgisayarlı görünün olimpiyatları.
+
+
+Yıllardır yazılımcılar bilgisayarların
+
+
+fotoğraflardaki nesneleri ki bu bir
+
+
+köpek, bir araba ya da bu bir çilektir
+
+
+tanıması için uğraşıyorlardı. Ancak hata
+
+
+oranları %25'in altına düşmüyordu.
+
+
+Bilgisayarlar sanki kör gibiydi. Toronto
+
+
+Üniversitesi'nden derin öğrenmenin
+
+
+babası sayılan Jeffrey Hinton ve iki
+
+
+öğrencisi Alex Krisevski ve Ilia
+
+
+Saskever yarışmaya katıldılar. Ekibin
+
+
+bütçesi yoktu. Ellerinde sadece
+
+
+Nvidia'nın GeForce GTX 580 modeli 2 adet
+
+
+oyun kartı vardı. Alex Krisevski bu
+
+
+kartları kullanarak birleşik cihaz
+
+
+mimarisi üzerinden özel bir sinir ağı
+
+
+tasarladı. Bugün bu ağa Alexnet diyoruz.
+
+
+Yarışma sonuçları açıklandığında salonda
+
+
+bir sessizlik oldu. Rakipler 126 hata
+
+
+oranıyla boğuşurken Alexnet hata oranunu
+
+
+%15.3'e indirmişti. Bu bir gelişim değil
+
+
+devrimdi. Bilgisayarlar aniden görmeye
+
+
+başladılar. Peki sizce Yensen Huang bu
+
+
+haberi aldığında ne düşünmüş olabilir?
+
+
+kendi anlatımına göre ertesi sabah
+
+
+şirket toplantısında şunu söylemiş.
+
+
+Beyler oyun bitti. Yeni bir çağ
+
+
+başlıyor. Her şeyimizi derin öğrenme
+
+
+üzerine kuracağız. 2014 ve 2015 yılları
+
+
+Nvidia'nın bu yeni gerçekliğine göre
+
+
+kendini yeniden inşa ettiği yıllar.
+
+
+Şirket oyunculardan kazandığı parayı
+
+
+milyarlarca dolarlık ARGI bütçesi olarak
+
+
+yeni bir mimariye gömdü. Pascal o güne
+
+
+kadar GPU'lar grafik çizmek için
+
+
+optimize edilmişti. Pascal mimarisi ise
+
+
+yapay zeka algoritmalarının ihtiyaç
+
+
+duyduğu yardım hassasiyetli işlemleri
+
+
+yapmak için özel olarak tasarlandı ve
+
+
+2016 yılında Silikon Vadisinde sembolik
+
+
+bir teslimat gerçekleşti. Yensen Oang
+
+
+üzerinde geleceğe ve yapay zekanın yeni
+
+
+çağını atıf yapan bir not taşıyan
+
+
+dünyanın ilk yapay zeka süper
+
+
+bilgisayarı Nvidia DGX1'i bizzat el
+
+
+arabasıyla taşıyarak bir ofise götürdü.
+
+
+O ofis o zamanlar kar amacı gütmeyen
+
+
+küçük bir araştırma laboratuvarı olan
+
+
+Opene'dı. Teslimatı alan kişiler Elon
+
+
+Musk ve Sammund'ı DGX1 içinde 8 adet
+
+
+Tesla P100 GPU barındıran 129.000 dolar
+
+
+değerinde bir canavardı. Tek bir kutuda
+
+
+250 sunucunun işlem gücünü
+
+
+barındırıyordu. Open A'ın
+
+
+araştırmacıları ki aralarında o meşhur
+
+
+az önce bahsettiğim ILA Suscaver da
+
+
+vardı. Bu makineyi kullanarak bugün
+
+
+bildiğimiz Chat GPT'nin atalarını
+
+
+eğitmeye başladılar. Eğer o gün Yensen
+
+
+Huang o kutuyu oraya götürmeseydi belki
+
+
+de GPT modelleri yıllarca gecikecekti.
+
+
+Nvidia sadece sunucu odalarına
+
+
+girmiyordu. Aynı zamanda sokağa da
+
+
+çıkıyordu. Yapay zekanın nesneleri
+
+
+tanıyabilmesi otonom araç rüyasında
+
+
+mümkün kıldı. Eğer bir bilgisayar
+
+
+yoldaki yayı, diğer arabayı ve trafik
+
+
+ışığını tanıyabiliyorsa arabayı da
+
+
+sürebilirdi. Nvidia drive platformunu
+
+
+duyurdu. Audi, Tesla, Mercedes-Benz gibi
+
+
+devler sıraya girdi. Arabalar artık
+
+
+tekerlekli bilgisayarlara dönüşüyordu ve
+
+
+bu bilgisayarların beyni Nvidia
+
+
+çipleriydi. Bu dönemde Nvidia hisseleri
+
+
+yıllardır süren uykusundan uyandı.
+
+
+2015'te 30 dolar seviyelerinde olan
+
+
+hisse 2016 sonunda roket gibi yükselmeye
+
+
+başladı. Wall Street nihayet Yens'in 10
+
+
+yıl önce Birleşik cihaz mimarisi ile ne
+
+
+yapmaya çalıştığını anlamıştı ama işten
+
+
+geçmiş. Nvidia çoktan pazarı tek eline
+
+
+almıştı. Rakip AMD o sırada kendi iç
+
+
+sorunlarıyla boyuşuyor. Inıntel ise
+
+
+mobil işlemci pazarında kaybolmuştu.
+
+
+Nvidia yapay zeka sahasında tek
+
+
+başınaydı. Ancak bu yükselişin arkasında
+
+
+Nvidia mühendislerinin çözmek zorunda
+
+
+kaldığı devasa bir darboğaz vardı. Veri
+
+
+hızı. GPU'lar çok hızlıydı ama veriyi
+
+
+onlara taşıyan kablolar yavaştı. Bu
+
+
+sorunu çözmek için Yensen yine cüzdanını
+
+
+açacak ve masaya milyarlarca dolar
+
+
+koyacaktı. Yıl 2017. Yer dünyanın
+
+
+herhangi bir elektronik mağazası bir
+
+
+oyuncu bilgisayarı için yeni çıkan
+
+
+GeForce GTX 1080 ekran kartını almaya
+
+
+mağazaya giriyor. Ancak raflar bomboş.
+
+
+İnternet sitelerinde stok tükendi
+
+
+yazıları yanıp sönüyor. İkinci el
+
+
+sitelerinde ise kartlar orijinal
+
+
+fiyatının 34 kadına satılıyor. Neler
+
+
+oluyordu? Envidia fabrikaları tam
+
+
+kapasite çalışıyordu ama ürünler asla
+
+
+oyunculara ulaşmıyordu. Sebep yeni bir
+
+
+çılgınlıktı. Kripto para madenciliği,
+
+
+Bitcoin ve özellikle Etherium fiyatları
+
+
+astronomik seviyelere çıkmıştı. Dijital
+
+
+madenciler karmaşık matematiksel
+
+
+bulmacıları çözüp coin kazanmak için
+
+
+işlem gücünü açtı. Ve kaderin cilvesine
+
+
+bakın ki bu bulmacıları çözmek için
+
+
+dünyadaki en verimli araç Nvidia'nın
+
+
+oyuncular için tasarladığı Pascal
+
+
+mimarili GPU'lardı. Nvidia için bu durum
+
+
+iki ucu keskin bir bıçaktı. Bir yandan
+
+
+satış rekorları kırıyorlardı. Gelirler
+
+
+patlamıştı. Hisse senedi 2017 boyunca
+
+
+%80'den fazla değer kazandı. Wall Street
+
+
+bayram ediyordu. Ancak Yensen Juan
+
+
+huzursuzdu. Çünkü sadık müşteri kitlesi
+
+
+olan oyuncular öfkeliydi. Kartlarım
+
+
+madencilere peşkeş çekiyorsunuz diyen
+
+
+paylaşımlar yapıyorlardı. Yensen bu
+
+
+yapay büyümeye güvenmemeleri gerektiğini
+
+
+biliyordu ve korkulan oldu. 2018'in
+
+
+sonlarına doğru kripto gürültülü bir
+
+
+şekilde patladı. Bitcoin çakıldı.
+
+
+Madencilik karlı olmaktan çıktı. Sonuç
+
+
+felaketti. İkinci el piyasası
+
+
+madencilerin ölü fiyata sattığı
+
+
+kullanılmış yorgun envilia kartlarıyla
+
+
+doldu, taştı. Mağazaların raflarındaki
+
+
+sıfır kartlar ise kimsenin yüzüne
+
+
+bakmadığı tuğlalara dönüştü. Nvidia
+
+
+tarihinde görmediği bir stok şişkinliği
+
+
+ile başa kaldı. 2018'in son çeyreğinde
+
+
+şirket finansal beklentilerini
+
+
+tutturamadı. Hisse senedi fiyatı sadece
+
+
+birkaç ay içinde %50 eridi. Hissedarlar
+
+
+şirkete toplu davalar açtı. Şirket
+
+
+sarhoş edici bir yükselişin ardından baş
+
+
+ağrısıyla uyanmıştı. Ama Yensen'in
+
+
+masasında bu krizi unutturacak çok daha
+
+
+büyük bir kumar vardı. Yıl 2018 Yel Köln
+
+
+Almanya Gamescom Fuarı. Sahne karanlık
+
+
+Yensen Huang o meşhur derece getiyle
+
+
+sahnede. Arkasındaki dev ekranda tek bir
+
+
+slogan var. Graphics reinvented. Yani
+
+
+grafik yeniden icat edildi. O gün Nvidia
+
+
+GeForce RTX 20 serisini tanıttı. Ancak
+
+
+bu sadece yeni bir kart değildi. Yensen
+
+
+bilgisayar grafiklerinin 40 yıldır
+
+
+ulaşmaya çalıştığı kutsal kaseyi
+
+
+bulduklarını iddia ediyordu. Gerçek
+
+
+zamanlı ışın izleme teknolojisi. Işın
+
+
+izleme filmlerde örneğin Pixar
+
+
+animasyonlarında kullanılan ışığın her
+
+
+bir fotonunun fiziksel hareketini
+
+
+hesaplayan bir teknik. Bir film karesini
+
+
+oluşturmak süper bilgisayarlarla saatler
+
+
+sürüyordu. Yensen ise bunu saniyenin 60
+
+
+bir hızında evdeki bilgisayarla
+
+
+yapılacaklarını söylüyordu. Salondakiler
+
+
+şoktaydı. Bu imkansız fısıltları
+
+
+dolaşıyordu. Yensen Turouring mimarisini
+
+
+gösterdi. Bu çipte sadece grafik
+
+
+çekirdekleri yoktu. Işın izleme için
+
+
+özel bir donanım olan RT çekirdekleri ve
+
+
+yapay zeka için özel olarak üretilmiş
+
+
+tensor çekirdekleri de vardı. Yensen'in
+
+
+vizyonu şuydu. Işığın fiziğini
+
+
+hesaplamak çok zor. O yüzden ışığı
+
+
+hesaplayacağız. Eksik kalan pikselleri
+
+
+ise yapay zeka ile tamamlayacağız.
+
+
+Lansman sırasında Yensen o meşhur sözünü
+
+
+söyledi. It just works. Sadece
+
+
+çalışıyor. Ancak başlangıçta sadece
+
+
+çalışmadı. İlk oyunlar performansı çok
+
+
+düşürüyordu. Oyuncular neden FPS'im
+
+
+düşsün diye daha fazla para vereyim ki
+
+
+diye isyan ettiler. RTX on ve RTX off
+
+
+memleri interneti sardı. Ancak Nvidia
+
+
+geri adım atmadı. Bu bir geçiş
+
+
+süreciydi. Bugün baktığımızda Ray
+
+
+Tracing endüstri standardı oldu. Yensen
+
+
+bir kez daha pazar talep etmeden pazarı
+
+
+zorla geleceğe sürüklemişti. Yıl 2019.
+
+
+Nvidia artık sadece PC kasaların içinde
+
+
+değil devasa veri merkezlerinin de
+
+
+kalbindeydi. Ancak bir sorun vardı.
+
+
+Nvidia'nın GPU'ları inanılmaz hızlıydı.
+
+
+Ama bu GPU'ları birbirine bağlayan
+
+
+kablolar ve ağ anahtarları az önce
+
+
+bahsettiğim gibi bu hıza yetişemiyordu.
+
+
+Süper hızlı bir Ferrari'yi trafiğin
+
+
+tıkalı olduğu İstanbul köprüsüne sokmak
+
+
+gibiydi. Gerçi bu aralar çok görünüyor
+
+
+bu. Yensen Huang pazar sabahı İsrailli
+
+
+bir şirketin CEO'sunu aradı. Melanax
+
+
+teknolojies. Melanax sunucular
+
+
+arasındaki veri transferlerinde dünya
+
+
+lideriydi. İntel ve Microsoft da bu
+
+
+şirketin peşindeydi. Bir ihale savaşı
+
+
+başladı. Mart 2019'da kazanan açıklandı.
+
+
+Nvidia Melanax'ı 6.9 milyar dolara satın
+
+
+alacağını duyurdu. Bu Nvidia tarihinin o
+
+
+güne kadarki en büyük satın almasıydı.
+
+
+Analistler yine de şüpheliydi. Bir çip
+
+
+şirketi neden kablo ve a şirketi alıyor?
+
+
+Yensen şunu görmüştü. Yapay zeka
+
+
+modelleri o kadar büyüyecek ki tek bir
+
+
+çipe sığmayacak. Binlerce çipin tek bir
+
+
+beyin gibi çalışması gerekecek. Melanax
+
+
+o binlerce çipi birbirine bağlayan sinir
+
+
+sistemiydi. 2020'ye girerken dünya
+
+
+Covid-19 pandemisi ile sarsıldı. Herkes
+
+
+eve kapandı. Oyun sektörü patladı. Veri
+
+
+merkezi talebi taban yaptı. Nvidia
+
+
+hisseleri yer çekimine meydan okuyarak
+
+
+yükselmeye başladı. Bu dönemde Yensen
+
+
+evinin mutfağından yaptığı sunumlarla
+
+
+yeni bir vizyon daha ortaya attı.
+
+
+Omniverse sanal dünya ile fiziksel
+
+
+dünyayı birleştireceğiz. BMW
+
+
+fabrikasının birebir dijital kopyasını
+
+
+kurdular. Fabrikada bir robotun yerini
+
+
+değiştirmeden önce simülasyonu da
+
+
+değiştirip ne olacağını görüyorlardı. Bu
+
+
+metavers kavramının endüstriyel ve
+
+
+ciddiye alınmış haliydi. Ancak 2020'nin
+
+
+sonbaharında bomba bir haber daha
+
+
+patladı. Yensen Juan teknoloji tarihinin
+
+
+en büyük satın almasına hazırlanıyordu.
+
+
+Eylül 2020'de Nvidia mobil işlemci
+
+
+mimarisinin lideri İngiliz ARM firmasını
+
+
+satın almak için 40 milyar dolarlık
+
+
+anlaşmayı resmen duyurdu. Eğer bu
+
+
+gerçekleşirse Nvidia dünyadaki hemen
+
+
+hemen her akıllı telefonun, tabletin ve
+
+
+internete bağlanabilen tüm cihazların
+
+
+teknolojisine sahip olacaktı. Bu
+
+
+teknoloji dünyasında mutlak güç demekti
+
+
+ve doğal olarak Google'dan Microsoft'a,
+
+
+Qualcom'dan devletlerin rekabet
+
+
+kurumlarına kadar herkes durun dedi.
+
+
+Nvidia 2020'yi kapatırken artık bir oyun
+
+
+kartı üreticisi değildi. O dünyanın en
+
+
+değerli yarı iletken şirketi olma
+
+
+yolunda indeli geçmek üzereydi. Rakipler
+
+
+korku içindeydi. Düzenleyiciler
+
+
+alarmdaydı. Ama hiçbiri 2022'de gelecek
+
+
+olan chat GPT fırtınasına ve Nvidia'nın
+
+
+kazancının hayal edilemez boyutlarına
+
+
+ulaşmasına hazır değildi. Yıl 2020'nin
+
+
+sonları Nvidia İngiliz çip tasarım devi
+
+
+ARM'yi 40 milyar dolar satın alacağını
+
+
+duyurduğunda Silikon vadisinde alkışlar
+
+
+değil savaş tamtamları çalmaya
+
+
+başlamıştı. Yensen Juan mobil dünyanın
+
+
+kalbini satın alarak Nvidia'yı her yere
+
+
+sokmak istiyordu. Ancak bu hamle
+
+
+teknoloji tarihindeki en sert regülasyon
+
+
+duvarına tosladı. Google, Microsoft ve
+
+
+Qualcom gibi devler Amerikan Federal
+
+
+Ticaret Komisyonuunu kapısını aşındırdı.
+
+
+İngiltere hükümeti ulusal güvenlik
+
+
+soruşturması başlattı. Avrupa Birliği
+
+
+rekabeti öldürür dedi. Çin ise sessizce
+
+
+ama kesin bir dille asla
+
+
+onaylayamayacağız mesajını verdi. Bu
+
+
+süreç tam 18 ay sürdü. Yensen Huang ve
+
+
+ekibi dünyanın dört bir yanındaki
+
+
+bürokratlara biz tarafsız kalacağız.
+
+
+ARM'nin lisanslama modelini
+
+
+değiştirmeyeceğiz dedilerse de kimseyi
+
+
+ikna edemediler. Şubat 2022'de Nvidia
+
+
+beyaz bayrağı çekti. Anlaşma iptal
+
+
+edildi. Nvidia ARM'nin sahibi olan
+
+
+Stafbank'a ayrılık tazminatı olarak 1
+
+
+milyar250 milyon dolar ödemek zorunda
+
+
+kaldı. Çoğu CEO için bu kariyer bitiren
+
+
+bir başarısızlık olurdu. Milyarlarca
+
+
+dolar ve 2 yıllık emek çöpe gitmişti.
+
+
+Ancak Yensen Huang'ın tepkisi onun
+
+
+liderlik karakterini de özetledi. Yıllar
+
+
+sonra bu anı şöyle anlattı. Yaz tutmak
+
+
+için zamanımız yoktu. O defteri kapattık
+
+
+ve asıl işimize yani H100'ü inşa etmeye
+
+
+döndük. Yıl 2022 Mart ayı Nvidia'nın GTC
+
+
+konferansı. Yensen Huang sahnede yeni
+
+
+bir canavar tanıttı. H100. Bu çip önceki
+
+
+nesillerden sadece daha hızlı değildi.
+
+
+Mimari olarak Transformer adı verilen
+
+
+yapay zeka modeller için özel olarak
+
+
+tasarlanmış bir motoru vardı. içinde tam
+
+
+80 milyar transistör bulunuyordu. Tek
+
+
+bir H100 kartının fiyatı bir araba
+
+
+kadardı. Hatta kara borsada 40-50.000
+
+
+dolarlara kadar da çıkıyordu. Ağırlığı 3
+
+
+kilodan fazlaydı. Yensen bu çipi
+
+
+tanıtırken aslında bir risk alıyordu.
+
+
+Çünkü o sırada bu kadar güce ihtiyaç
+
+
+duyacak bir uygulama henüz piyasada
+
+
+yoktu. Yapay zeka hala
+
+
+laboratuvarlardaydı. Chat GPT henüz
+
+
+halka açılmamıştı. Wall Street
+
+
+analistleri Nvidia yine oyuncuları
+
+
+satamayacağı kadar pahalı, bilim
+
+
+insanlarına satamayacağı kadar çok çip
+
+
+üretiyor diye mırıldanıyordu. 2022 yılı
+
+
+boyunca Nvidia hisseleri teknoloji
+
+
+sektöründeki genel düşüşle birlikte %50
+
+
+değer kaybetti. Ancak Yensen Huang bir
+
+
+kez daha gelecekten haber almışçasına
+
+
+üretimi kısmadı. Aksine tedarik
+
+
+zincirindeki ortağı TSMC'ye gidip
+
+
+kapasiteyi artırmalarını istedi ve 30
+
+
+Kasım 2022 günü tüm dünya değişti. Open
+
+
+AI sessiz sedasız chat GPT'yi yayınladı.
+
+
+5 gün içinde 1 milyon kullanıcı, 2 ay
+
+
+içinde 100 milyon kullanıcı. İnternet
+
+
+tarihinde en hızlı büyüyen uygulama.
+
+
+Herkes çokta. Öğrenciler ödevlerini,
+
+
+yazımcılar kodlarını, şirketler
+
+
+maillarını bu bota yazdırıyordu ve bir
+
+
+anda dünyanın en büyük şirketlerinin
+
+
+CEO'ları aynı soruyu sordu. Bizim yapay
+
+
+zeka stratejimiz ne ve bunu çalıştırmak
+
+
+için neye ihtiyacımız var? Cevap tek
+
+
+kelimeydi. H100. Dünyada bu seviyede
+
+
+büyük dil modellerini eğitebilecek ve
+
+
+çalıştırabilecek başka bir donanım
+
+
+yoktu. AMD hazırlıksızdı, İntel yarıştan
+
+
+kopmuştu. Google'ın kendi çipleri sadece
+
+
+kendisi içindi. Bir anda H100 dünyadaki
+
+
+en değerli kaynaklardan biri haline
+
+
+geldi. Herkes Nvidia'nın kapısına sıraya
+
+
+girdi. Silikon Vadisinde yeni bir statü
+
+
+sembolü oluştu. Kaç tane H yüzüm var?
+
+
+Girişim sermaye adarları startup'lara iş
+
+
+planı ne diye sormaya bıraktılar.
+
+
+Nvidia'dan GPU kotan var mı diye sormaya
+
+
+başladılar. Nvidia çip satan bir
+
+
+şirketten hesaplama gücünün tekelci
+
+
+dağıtıcısına dönüştü. Bu çılgınlığın
+
+
+finansal tablolara yansıması 24 Mayıs
+
+
+2023 tarihindeki kazanç raporunda
+
+
+görüldü. Piyasa beklentisi Nvidia'nın
+
+
+bir sonraki çeyrek için yaklaşık 7
+
+
+milyar dolar öngörmesiydi. Bu bile iyi
+
+
+bir rakamdı. Ancak finans müdürleri
+
+
+Colet Cres mikrofonu aldı. Gelecek
+
+
+projekunu açıkladı. Finans dünyasında
+
+
+adeta zaman durdu. Nvidia bir sonraki
+
+
+çeyrek için 11 milyar dolar gelir
+
+
+beklediğini söyledi. Bu rakam
+
+
+beklentinin %50 üzerindeydi. Bu
+
+
+ölçekteki bir şirket için böyle bir
+
+
+sapma imkansız kabul edilirdi. Raporlara
+
+
+göre o gece bunu duyanlar kulaklarına
+
+
+inanamadı. Rakamı yanlış duyduklarını
+
+
+sandılar. Ertesi sabah borsa açıldığında
+
+
+Nvidia hisseleri %24 yükseldi. Şirket
+
+
+tek bir günde piyasa değerine yaklaşık
+
+
+184 milyar dolar ekledi. Bu artış
+
+
+miktarı tek başına Intel'in, Disney'in
+
+
+veya Nike'ın toplam değerinden fazlaydı.
+
+
+Bu sıçrama ile Nvidia o seçkin kulübe
+
+
+yani 1 trilyon dolar kulübüne girdi.
+
+
+Artık Apple, Microsoft, Google ve Amazon
+
+
+ile aynı masadaydı. Hatta muhteşem
+
+
+yedili olarak adlandırılan borsa
+
+
+liderlerinin en parlayan da yıldızıydı.
+
+
+Peki Yensen Huang bu dev yapıyı nasıl
+
+
+yönetiyordu? Nvidia'nın yükselişi kadar
+
+
+Yensen'in yönetim tarzı da bence bir
+
+
+inceleme konusu. Diğer CEO'ların aksine
+
+
+Yensen'in bir ofisi yok. Kampüste
+
+
+dolaşıyor, toplantı odalarında
+
+
+çalışıyor. Doğrudan kendisine bağlı
+
+
+çalışan kişi sayısı 4050 civarında. Bu
+
+
+yönetim teorilerine göre yönetilemez bir
+
+
+sayı. Ancak Yensen hiyerarşi bilgiyi
+
+
+öldürür diyor. Şirket içi yazışmalarda
+
+
+uzun ma yasak. Çalışanlara yüzlerce
+
+
+bazen sadece birkaç kelimeden oluşan
+
+
+haiku yani geleneksel Japon
+
+
+şiirlerindekine benzer kısa e-postalar
+
+
+atıyordu. Bir kriz anında yazdığı
+
+
+maillardan biri basına sızdı. Hızımız
+
+
+hayatta kalma garantimizdir. Koşun. Ve
+
+
+her sunumda giydiği o siyah deri ceket.
+
+
+Bir moda tercihi değil. Bir sembol. Ben
+
+
+değişmiyorum. Odaklandığım tek şey işim
+
+
+mesajı veriyordu. Hatta sıcak havalarda
+
+
+bile çıkarmıyordu. Bir röportajında eşim
+
+
+ve kızım beni giydiriyor. Ne verirlerse
+
+
+onu giyiyorum. diyerek bu ikonik imajı
+
+
+tevazu ile geçiştirdi. 2023 sona ererken
+
+
+Nvidia artık bir donanım şirketi olmanın
+
+
+ötesine geçmişti. O yeni endüstriyel
+
+
+devrimin buhar motoruydu. Ancak zirve
+
+
+rüzgarın en sert estiği yerdir. Rekabet
+
+
+kurumları yeniden uyanıyor. Müşteriler
+
+
+alternatif arıyor ve jeopolitik riskler
+
+
+yani Çin, Tayvan gerilimi kapıda
+
+
+bekliyordu. Yıl 2024 yer San Jose,
+
+
+California SAP Center spor salonu.
+
+
+Burası genellikle buz hokeyi maçlarına
+
+
+ya da rock konserlerine ev sahipliği
+
+
+yapıyor. Ancak 18 Mart 2024 günü
+
+
+içerideki kalabalık bir rock grubu için
+
+
+değil 61 yaşındaki gri deri ceketli bir
+
+
+mühendis için tezaratı yapıyordu.
+
+
+Anestler bu olayı yapay zekanın woodı
+
+
+olarak adlandırdı. Yensen Huang sahneye
+
+
+çıktığında arkasındaki dev ekranda tek
+
+
+bir kelime belirdi. Blackwell bu Hey
+
+
+yüzün halefiydi. Ancak Yensen elinde
+
+
+tuttuğu ve iki avucunu ancak dolduran bu
+
+
+yeni çipi gösterirken teknik bir detayı
+
+
+değil fiziksel bir sınırı açtıklarını
+
+
+ilan ediyordu. Blackwell B200 tek bir
+
+
+çip değildi. İki devasa silikon
+
+
+kalıbının saniyede 10 TB veri aktaran
+
+
+mikroskopik bir fermuarla
+
+
+birleştirilmesiydi. Rakamlar akıl
+
+
+almazdı. 208 milyar transistör. Yensen o
+
+
+sahnede sadece bir ürün tanıtmadı.
+
+
+Endüstriye bir göz dağı verdi.
+
+
+Rakiplerimiz çip yapıyor dedi. Biz ise
+
+
+veri merkezi büyüklüğünde bir bilgisayar
+
+
+inşa ediyoruz. Nvidia GB200 NVL72 adını
+
+
+verdiği birbirlerine bağlı 72 black
+
+
+çipinden oluşan devasa bir sunucu rafını
+
+
+tek bir GPU gibi çalıştırıyordu. Mesaj
+
+
+netti. İntel, AMD veya Google kendi
+
+
+çiplerini yapabilirlerdi ama hiçbiri o
+
+
+gün itibariyle bu kadar büyük bir
+
+
+sistemi tek parça halinde yüksek verimli
+
+
+ve ısı yönetimini çözerek çalıştıracak
+
+
+mühendislik olgununa ulaşamamıştı.
+
+
+Nvidia rakiplerinin etrafına kısa vadede
+
+
+aşılması çok zor devasa bir hendek
+
+
+kazmış gibiydi. 2024 ve 2025 yıllarında
+
+
+Nvidia'nın müşteri profili dramatik bir
+
+
+şekilde değişti. Eskiden müşteriler
+
+
+şirketlerdi. Şimdi ise müşteriler
+
+
+ülkeler olmaya başladı. Yensen Huang bir
+
+
+diplomat gibi dünyayı gezmeye başladı.
+
+
+Kanada'da, Fransa'da, Hindistan'da,
+
+
+Japonya'da ve Birleşik Arap
+
+
+Emirliklerinde devlet başkanlarıyla
+
+
+görüştü. Onlara tek bir mesaj veriyordu.
+
+
+Veriniz ulusal kaynağınızdır. Kendi
+
+
+zekanızı ithal edemezsiniz. kendi egemen
+
+
+yapay zekanızı inşa etmeniz gerekiyor.
+
+
+Bu dahiyane bir satış stratejisiydi. Her
+
+
+ülke kendi dilini, kendi kültürünü ve
+
+
+kendi devlet sırlarını koruyan yapay
+
+
+zeka modelleri eğitmek istiyordu. Ve
+
+
+bunu yapmak için tek adres Nvidia'ydı.
+
+
+Suudi Arabistan binlerce H100 ve
+
+
+Blackwell chipi sipariş etti. Nvidia bir
+
+
+teknoloji tedarikçisi olmaktan çıkmış
+
+
+ulusal güvenliğin temel taşı haline
+
+
+gelmişti. Bu doktrinin en somut
+
+
+örneklerinden biri daha dünya
+
+
+manşetlerinde de yeni düşen bir kararla
+
+
+ortaya çıktı. Nvidia İsrail'le dev bir
+
+
+ARGE kampüsü kuracağını açıkladı.
+
+
+Açıklamaya göre şirket ülkenin
+
+
+kuzeyindeki Kiryat Tivon'da yaklaşık 22
+
+
+dönümlük bir alanda laboratuvarlar,
+
+
+yeşil alanlar ve kamusal tesisler içeren
+
+
+yeni bir kompleks inşa etmeyi planlıyor.
+
+
+Tam kapasiteye ulaştığında burada
+
+
+10.000den En fazla kişi çalışacak ve
+
+
+kampüs Nvidia'nın ABD dışındaki en büyük
+
+
+merkezlerden biri haline gelecek. Bu
+
+
+hamle tesadüfi bir genişleme değil.
+
+
+Stratejik bir mesaj. Yensen Huang
+
+
+yıllardır İsrail'i şirketin ileri
+
+
+seviyeye yapay zeka ve yüksek
+
+
+performansı hesaplama projeleri için
+
+
+uluslararası beyin takımı olarak
+
+
+konumlandırıyor. Yeni kampüsle birlikte
+
+
+İsrail sadece Nvidia için bir ofis
+
+
+lokasyonu değil. Egemen yapay zeka
+
+
+yarışında batı bloğunun en kritik sinir
+
+
+merkezlerinden biri haline geliyor.
+
+
+Ülkelerin artık doğalgaz, petrol ya da
+
+
+nadir madenler kadar kendi veri
+
+
+merkezlerine ve kendi büyük dil
+
+
+modellerine yatırım yaptığı bir dönemde
+
+
+bu kampüs Nvidia'nın jeopolitik ağı
+
+
+içinde sembolik bir düğüm noktasına
+
+
+dönüşüyor. Ancak bu güç Washington'daki
+
+
+politikacıların dikkatinden kaçmadı. ABD
+
+
+hükümeti Çin'in askeri yapay zeka
+
+
+kapasitesini sınırlamak için Nvidia'ya
+
+
+sert ihracat yasakları getirdi. Hey
+
+
+100'ün Çin'e satışı yasaklandı. Envilia
+
+
+kurallara uymak için gücü kısıtlanmış
+
+
+özel bir H800 üretti. Hükümet onu da
+
+
+yasakladı. Yensen Juan finansal
+
+
+raporlarda Çin pazarının gelirlerinden
+
+
+%202 kaybetireceğini ve bunun uzun
+
+
+vadede Amerikan endüstrisine zarar
+
+
+vereceğini uyarısını yapsa da Beyazsaray
+
+
+geri adım atmadı. Resmi raporlara göre
+
+
+Nvidia Çin pazarını Huawei gibi yerel
+
+
+rakiplere kaptırma riskiyle karşı
+
+
+karşıya kaldı. Bu şirketin tarihindeki
+
+
+en büyük jeopolitik risk olarak hala
+
+
+masada duruyor. Haziran 2024'te borsa
+
+
+ekranlarında tarihi bir an yaşandı.
+
+
+Nvidia'nın piyasa değeri 3.3 trilyon
+
+
+doları aştı. O gün bir süreli ne de olsa
+
+
+Microsoft ve Apple'ı geçerek dünyanın en
+
+
+değerli şirket unvanını kazandı. 1993'te
+
+
+bir restoranda kurulan defalarca
+
+
+Batman'ın eşiğinden dönen o grafik kartı
+
+
+şirketi şimdi petrol devlerinden,
+
+
+bankalardan ve asırlık sanayi
+
+
+kuruluşlarından daha değerliydi. Yensen
+
+
+Huang'ın kişisel serveti 100 milyar
+
+
+doları aşmıştı ama o hala çalışanlarına,
+
+
+"Şirketimiz her zaman iflasa 30 gün
+
+
+uzaklıktadır. Rehavete kapılmayın meyil
+
+
+atıyordu." Peki sırada ne var? Yensen
+
+
+Huang'a göre chat GP'di. Sadece
+
+
+başlangıç. Nvidia'nın laboratuvarlarında
+
+
+şu an iki büyük devrim daha pişiyor. Bir
+
+
+dijital biyoloji. Yensen biyolojiyi bir
+
+
+sonraki büyük mühendislik problemi
+
+
+olarak tanımlıyor. Yensenin iddiası
+
+
+büyük. Gelecekte kod yazmak yerine
+
+
+yaşamın kodunu yani DNA'yı
+
+
+programlayacağız. 2. Fiziksel yapay
+
+
+zeka. Yapay zeka şimdiye kadar metin
+
+
+üretiyordu, resim yapıyordu veya video
+
+
+üretiyordu. Sırada hareket var. Nvidia
+
+
+insansız robotların dünyayı algılaması
+
+
+ve fiziksel işleri yapması için Project
+
+
+Brot adlı temel modeli geliştirdi.
+
+
+Fabrikalarda, depolarda ve belki de
+
+
+evlerimizde dolaşacak robotların beyni
+
+
+muhtemelen yine Nvidia olacak. Bugün
+
+
+Nvidia 4,5 trilyon dolar değeri ile
+
+
+dünyanın en değerli şirketi. Derin
+
+
+öğrenme denen o büyük patlamanın
+
+
+merkezinde duruyor. Bazılarına göre bu
+
+
+bir balon. Tıpkı 2000'deki internet
+
+
+balonu gibi patlayacak. Rakipleri ve
+
+
+müşterileri kendi çiplerini yaparak
+
+
+Nvidia'nın kalesini yıkmaya çalışıyor.
+
+
+Enerji tüketimi ve çevresel etkiler
+
+
+şirketin önündeki en büyük etik
+
+
+duvarlar. Ancak tarihe baktığımızda
+
+
+Nvidia'nın en büyük yeteneğinin çip
+
+
+üretmek olmadığını görüyoruz. Onların
+
+
+yeteneği geleceği herkesten önce görmek
+
+
+ve oraya varmak için tüm gemileri
+
+
+yakmak. Yensen Huang'ın meşhur Samford
+
+
+konuşmasında öğrencilere verdiği tavsiye
+
+
+aslında Nvidia'nın ruhunu özetliyor.
+
+
+Nvidia'yı Nvidia yapan da 90'larda
+
+
+defalarca kapıya dayanan o iflas
+
+
+korkusuyla yoğrulmuş bu kültür.
+
+
+Restorandaki o lekeli masadan kalkıp
+
+
+dünyanın en değerli şirketi olmaya
+
+
+uzanan bu yolculuk sadece silikonun ve
+
+
+transistörlerin değil inancın, riskin ve
+
+
+asla tatmin olmayan bir vizyonun
+
+
+hikayesi aslında. Ben Arman Accar. Bu
+
+
+saniyeye kadar izlediyseniz çok
+
+
+teşekkürler. Olabildiğince terimler
+
+
+dahil her şeyi Türkçe karşılıklarıyla
+
+
+kullanmaya çalıştım. Hatalarım olduysa
+
+
+lütfen kusura bakmayın. Eğer içerik
+
+
+hoşunuza gittiyse videoyu beğenip kanala
+
+
+abone olursanız harika olur.
+
+
+Biliyorsunuz sayılar kanalın büyümesinde
+
+
+çok etkili. Ekibi de desteklemek
+
+
+isterseniz katılabilir ya da süper
+
+
+yollayabilirsiniz. Hype butonuna da
+
+
+basarsanız bu içeriğin başkalarının
+
+
+önüne düşmesini kolaylaştırabilirsiniz.
+
+
+Siz gitmeden buraya iki içerik daha
+
+
+koyuyorum. Bunlar da bence ilginizi
+
+
+çekebilir. Görüşmek üzere.

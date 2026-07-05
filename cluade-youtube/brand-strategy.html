@@ -1,0 +1,1872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Channel Brand Strategy — Complete Guide</title>
+<style>
+  :root {
+    --ink: #1a1a18;
+    --ink-mid: #3d3c38;
+    --ink-muted: #6b6a63;
+    --ink-faint: #9c9b94;
+    --rule: #e0dfd8;
+    --rule-strong: #c8c7bf;
+    --bg: #f9f8f4;
+    --bg-card: #ffffff;
+    --accent: #C4551A;
+    --accent-soft: #fae8df;
+    --accent-gold: #B07A18;
+    --accent-gold-soft: #fdf3db;
+    --teal: #0F6E56;
+    --teal-soft: #e1f5ee;
+    --blue: #185FA5;
+    --blue-soft: #e6f1fb;
+    --purple: #534AB7;
+    --purple-soft: #eeedfe;
+    --font-display: 'Georgia', 'Times New Roman', serif;
+    --font-body: 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: 'Courier New', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  .nav-bar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(249,248,244,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule-strong);
+    padding: 0 32px;
+    height: 52px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo { font-family: var(--font-display); font-size: 15px; color: var(--accent); font-style: italic; letter-spacing: 0.02em; }
+  .nav-links { display: flex; gap: 4px; }
+  .nav-links a {
+    font-size: 12px; color: var(--ink-muted); text-decoration: none;
+    padding: 4px 8px; border-radius: 4px; transition: all 0.15s;
+  }
+  .nav-links a:hover { color: var(--ink); background: var(--rule); }
+
+  /* LAYOUT */
+  .page { max-width: 900px; margin: 0 auto; padding: 80px 32px 80px; }
+
+  /* HERO */
+  .hero {
+    text-align: center; padding: 60px 0 80px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 72px;
+  }
+  .hero-eyebrow {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin-bottom: 20px;
+  }
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.12;
+    color: var(--ink);
+    margin-bottom: 18px;
+    font-style: italic;
+  }
+  .hero-sub {
+    font-size: 17px; color: var(--ink-muted); max-width: 560px; margin: 0 auto 28px;
+    line-height: 1.6;
+  }
+  .hero-tag {
+    display: inline-block;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 5px 14px; border-radius: 100px;
+  }
+
+  /* SECTIONS */
+  .section { margin-bottom: 88px; scroll-margin-top: 72px; }
+  .section-header { margin-bottom: 36px; }
+  .section-num {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 4vw, 38px);
+    color: var(--ink);
+    line-height: 1.2;
+    font-style: italic;
+  }
+  .section-rule { width: 48px; height: 2px; background: var(--accent); margin-top: 16px; }
+  .section-intro {
+    font-size: 15px; color: var(--ink-mid); line-height: 1.75;
+    max-width: 720px; margin-bottom: 32px;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 24px 28px;
+    margin-bottom: 16px;
+  }
+  .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 640px) { .card-grid, .card-grid-3 { grid-template-columns: 1fr; } }
+
+  .card-label {
+    font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--ink-faint); font-weight: 600; margin-bottom: 8px;
+  }
+  .card-title { font-size: 17px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+  .card-title-serif { font-family: var(--font-display); font-size: 20px; color: var(--accent); font-style: italic; margin-bottom: 8px; }
+  .card-body { font-size: 14px; color: var(--ink-mid); line-height: 1.65; }
+  .card-accent { border-left: 3px solid var(--accent); padding-left: 20px; }
+  .card-gold { border-left: 3px solid var(--accent-gold); padding-left: 20px; }
+  .card-teal { border-left: 3px solid var(--teal); padding-left: 20px; }
+  .card-blue { border-left: 3px solid var(--blue); padding-left: 20px; }
+  .card-purple { border-left: 3px solid var(--purple); padding-left: 20px; }
+  .card-highlight { background: var(--accent-soft); border-color: var(--accent); }
+  .card-highlight-gold { background: var(--accent-gold-soft); border-color: var(--accent-gold); }
+  .card-highlight-teal { background: var(--teal-soft); border-color: var(--teal); }
+
+  /* WINNER BADGE */
+  .winner-badge {
+    display: inline-block; font-size: 10px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    background: var(--accent); color: #fff;
+    padding: 3px 10px; border-radius: 100px; margin-bottom: 10px;
+  }
+  .gold-badge {
+    background: var(--accent-gold); color: #fff;
+  }
+  .teal-badge { background: var(--teal); color: #fff; }
+
+  /* COLOR SWATCHES */
+  .swatch-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .swatch {
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+  }
+  .swatch-circle {
+    width: 56px; height: 56px; border-radius: 50%;
+    border: 1px solid rgba(0,0,0,0.1);
+  }
+  .swatch-name { font-size: 11px; color: var(--ink-muted); text-align: center; }
+  .swatch-hex { font-size: 10px; color: var(--ink-faint); font-family: var(--font-mono); }
+
+  /* TYPOGRAPHY DEMO */
+  .type-demo {
+    background: var(--bg-card); border: 1px solid var(--rule);
+    border-radius: 10px; padding: 28px; margin-bottom: 16px;
+  }
+  .type-label { font-size: 10px; letter-spacing: 0.15em; color: var(--ink-faint); text-transform: uppercase; margin-bottom: 10px; }
+
+  /* PROMPT BOX */
+  .prompt-box {
+    background: #1a1a18; color: #e8e7e2;
+    border-radius: 8px; padding: 20px 24px; margin-bottom: 12px;
+    font-family: var(--font-mono); font-size: 13px; line-height: 1.7;
+  }
+  .prompt-key { color: #EF9F27; }
+  .prompt-val { color: #9FE1CB; }
+  .prompt-neg { color: #F09595; }
+  .prompt-head { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #63625e; margin-bottom: 10px; }
+
+  /* THUMBNAIL EXAMPLES */
+  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+  .thumb-card {
+    background: var(--ink); color: #fff;
+    border-radius: 8px; padding: 14px 16px;
+    min-height: 80px; display: flex; flex-direction: column;
+    justify-content: space-between;
+    position: relative; overflow: hidden;
+  }
+  .thumb-card::before {
+    content: ''; position: absolute; top: 0; right: 0; bottom: 0;
+    width: 4px; background: var(--accent);
+  }
+  .thumb-card-text { font-size: 13px; font-weight: 700; line-height: 1.35; }
+  .thumb-card-tag { font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-top: 8px; }
+
+  /* SCRIPT EXAMPLE */
+  .script-box {
+    background: var(--blue-soft); border: 1px solid var(--blue);
+    border-radius: 8px; padding: 20px 24px; margin-bottom: 16px;
+  }
+  .script-time {
+    font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--blue); font-weight: 700; margin-bottom: 6px;
+  }
+  .script-text { font-size: 14px; color: var(--ink-mid); line-height: 1.7; }
+  .script-note { font-size: 12px; color: var(--ink-faint); font-style: italic; margin-top: 6px; }
+
+  /* PILLARS */
+  .pillar {
+    background: var(--bg-card); border: 1px solid var(--rule);
+    border-radius: 10px; padding: 24px;
+    border-top: 3px solid var(--accent);
+  }
+  .pillar-icon { font-size: 28px; margin-bottom: 10px; }
+  .pillar-name { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+  .pillar-desc { font-size: 13px; color: var(--ink-mid); line-height: 1.6; }
+
+  /* VIDEO IDEAS */
+  .idea-row {
+    display: grid; grid-template-columns: auto 1fr auto;
+    gap: 16px; align-items: start;
+    padding: 14px 0; border-bottom: 1px solid var(--rule);
+  }
+  .idea-num { font-size: 13px; font-weight: 700; color: var(--accent); min-width: 28px; }
+  .idea-title { font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+  .idea-desc { font-size: 13px; color: var(--ink-muted); line-height: 1.5; }
+  .idea-badge {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 3px 8px; border-radius: 100px; white-space: nowrap;
+  }
+  .badge-short { background: var(--teal-soft); color: var(--teal); }
+  .badge-long { background: var(--blue-soft); color: var(--blue); }
+  .badge-both { background: var(--accent-soft); color: var(--accent); }
+
+  /* CHECKLIST */
+  .checklist { list-style: none; }
+  .checklist li {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid var(--rule);
+    font-size: 14px; color: var(--ink-mid);
+  }
+  .checklist li::before {
+    content: '☐'; color: var(--accent); font-size: 16px; line-height: 1; flex-shrink: 0;
+  }
+
+  /* NAMES TABLE */
+  .name-row {
+    display: grid; grid-template-columns: 180px 1fr;
+    gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--rule);
+    align-items: start;
+  }
+  .name-word { font-size: 18px; font-weight: 700; color: var(--ink); }
+  .name-stars { color: var(--accent); font-size: 13px; margin-top: 3px; }
+  .name-note { font-size: 13px; color: var(--ink-mid); line-height: 1.6; }
+
+  /* SLOGANS */
+  .slogan-group-title {
+    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--ink-faint); font-weight: 600; margin: 24px 0 12px;
+  }
+  .slogan-item {
+    padding: 10px 16px; border-left: 2px solid var(--rule);
+    margin-bottom: 8px; font-size: 15px; color: var(--ink); font-style: italic;
+  }
+  .slogan-item.featured { border-left-color: var(--accent); color: var(--ink); font-weight: 600; }
+
+  /* TIMELINE / CALENDAR */
+  .cal-week { margin-bottom: 20px; }
+  .cal-week-label {
+    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    font-weight: 600; color: var(--accent); margin-bottom: 10px;
+  }
+  .cal-row {
+    display: flex; gap: 8px; align-items: center;
+    padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px;
+  }
+  .cal-day { min-width: 80px; color: var(--ink-faint); font-size: 12px; }
+  .cal-content { color: var(--ink-mid); }
+  .cal-type {
+    margin-left: auto; font-size: 10px; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.1em; padding: 2px 8px; border-radius: 100px;
+  }
+
+  /* OUTLINE */
+  .outline-section {
+    background: var(--bg-card); border: 1px solid var(--rule);
+    border-radius: 8px; padding: 16px 20px; margin-bottom: 8px;
+  }
+  .outline-time { font-size: 11px; color: var(--accent); font-weight: 700; font-family: var(--font-mono); margin-bottom: 4px; }
+  .outline-name { font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+  .outline-detail { font-size: 13px; color: var(--ink-muted); }
+
+  /* FINAL REC */
+  .final-rec {
+    background: var(--ink); color: #f0efe9;
+    border-radius: 14px; padding: 40px;
+    margin-bottom: 24px;
+  }
+  .final-rec h3 {
+    font-family: var(--font-display); font-style: italic;
+    font-size: 28px; color: #fff; margin-bottom: 24px;
+  }
+  .final-item { margin-bottom: 18px; }
+  .final-item-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 4px; }
+  .final-item-value { font-size: 16px; font-weight: 600; color: #EF9F27; }
+  .final-item-note { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 4px; }
+
+  hr.section-divider { border: none; border-top: 1px solid var(--rule); margin: 0 0 72px; }
+
+  /* TAGS */
+  .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .tag {
+    font-size: 12px; color: var(--ink-mid);
+    background: var(--bg); border: 1px solid var(--rule-strong);
+    border-radius: 100px; padding: 3px 12px;
+  }
+
+  /* AVOID BOX */
+  .avoid-box {
+    background: #fff8f7; border: 1px solid #f5c4b3;
+    border-radius: 8px; padding: 16px 20px; margin-bottom: 12px;
+  }
+  .avoid-box-label { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+
+  /* PRINT */
+  @media print {
+    .nav-bar { display: none; }
+    .page { padding-top: 32px; }
+    .section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav-bar">
+  <span class="nav-logo">Brand Strategy Document</span>
+  <div class="nav-links">
+    <a href="#concept">Concept</a>
+    <a href="#name">Name</a>
+    <a href="#slogan">Slogan</a>
+    <a href="#identity">Identity</a>
+    <a href="#visual">Visual</a>
+    <a href="#ai">AI Style</a>
+    <a href="#prompts">Prompts</a>
+    <a href="#thumbnails">Thumbnails</a>
+    <a href="#shorts">Shorts</a>
+    <a href="#longform">Long-form</a>
+    <a href="#pillars">Pillars</a>
+    <a href="#ideas">Ideas</a>
+    <a href="#launch">Launch</a>
+    <a href="#final">Final</a>
+  </div>
+</nav>
+
+<div class="page">
+
+<!-- HERO -->
+<div class="hero">
+  <p class="hero-eyebrow">Complete Brand Strategy · English YouTube Channel</p>
+  <h1 class="hero-title">Stories Worth<br>Remembering</h1>
+  <p class="hero-sub">A full brand playbook for a visually-enhanced AI storytelling channel covering founders, companies, rise-and-fall arcs, and the hidden origins of the world's most iconic stories.</p>
+  <span class="hero-tag">14 Sections · Ready to Use</span>
+</div>
+
+<!-- ==================== SECTION 1 ==================== -->
+<div class="section" id="concept">
+  <div class="section-header">
+    <p class="section-num">Section 01</p>
+    <h2 class="section-title">Channel Concept Analysis</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">Before building a brand, you need to understand exactly what kind of channel this is, who it serves, and why it has a real chance to win on YouTube.</p>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-accent">
+      <div class="card-label">Channel Type</div>
+      <div class="card-title">Narrative Documentary</div>
+      <div class="card-body">This is a premium narrative channel, not a reaction, commentary, or news channel. It occupies the space between MrBeast-style entertainment and serious documentaries — visual, emotional, and deeply story-driven. Think mini-documentary meets cinematic essay.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">Positioning</div>
+      <div class="card-title">Cinematic Business Storytelling</div>
+      <div class="card-body">Position between educational channels (which feel dry) and pure entertainment (which feels shallow). The niche is "premium business narrative" — the kind of content that feels like a Netflix documentary but runs on YouTube for free.</div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card">
+      <div class="card-label">Target Audience</div>
+      <div class="card-title">Curious Achievers, Ages 20–45</div>
+      <div class="card-body">Professionals, students, entrepreneurs, and ambitious people worldwide who are hungry for knowledge presented in compelling ways. They watch Veritasium, Cold Fusion, Wendover Productions, and Netflix's "Explained" series. They want to feel smarter after watching — and entertained while doing it.</div>
+    </div>
+    <div class="card">
+      <div class="card-label">Emotional Experience</div>
+      <div class="card-title">Awe → Curiosity → Satisfaction</div>
+      <div class="card-body">Every video should take the viewer on a journey: begin with astonishment ("I didn't know that"), move through tension and drama ("what happens next?"), and end with insight and satisfaction ("now I understand the world better"). The feeling after watching should be: <em>I'm glad I spent that time.</em></div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-gold">
+      <div class="card-label">Shorts Strategy</div>
+      <div class="card-title">Hooks that convert to long-form</div>
+      <div class="card-body">Shorts serve as high-frequency discovery tools — quick, punchy story fragments that tease the bigger narrative. A Short about "the day McDonald's almost went bankrupt" creates demand for the long-form episode.</div>
+    </div>
+    <div class="card card-gold">
+      <div class="card-label">Long-form Strategy</div>
+      <div class="card-title">Deep-dive documentary essays</div>
+      <div class="card-body">Long-form videos (8–20 minutes) are the core product. These are where subscribers form loyalty. Each video should feel like a well-crafted article in documentary form — with chapters, arc, and emotional resolution.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">AI Visuals — The Differentiator</div>
+    <div class="card-title">Cinema without a production crew</div>
+    <div class="card-body">AI-generated visuals solve the biggest problem in this niche: stock footage feels generic and archive photos feel dated. AI visuals let you create <em>exactly</em> the mood, era, and scene you need — a rainy 1960s Detroit auto factory, a boardroom in 1990s Japan, a startup garage in 1994. This is a real competitive advantage when done with consistent style and intentionality. The key is treating AI visuals as a <em>cinematic tool</em>, not a filler mechanism.</div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px; margin-top:16px;">
+    <div class="avoid-box">
+      <div class="avoid-box-label">⚠ Risks to Watch</div>
+      <div class="card-body">Voice quality matters enormously — robotic TTS will kill engagement. Pacing risk: business history can feel slow without strong narrative tension. Copyright risk if using real logos or branded imagery without care. Over-reliance on AI visuals without a strong script leads to "pretty but shallow" content.</div>
+    </div>
+    <div class="card card-teal">
+      <div class="card-label">What Makes It Memorable</div>
+      <div class="card-title">Consistent cinematic identity</div>
+      <div class="card-body">The channel wins if every video feels like it came from the same mind — same voice, same pacing rhythm, same visual aesthetic. Consistency is how channels build recognition before they build fame. Viewers should be able to tell your video from the thumbnail alone within 3 uploads.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 2 ==================== -->
+<div class="section" id="name">
+  <div class="section-header">
+    <p class="section-num">Section 02</p>
+    <h2 class="section-title">Brand Name Ideas</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">The name must work as a YouTube channel, a social media handle, a potential podcast name, and eventually a media brand. It should be short, memorable, domain-friendly, and emotionally resonant with the channel's purpose.</p>
+
+  <!-- ALL 20 NAMES -->
+  <div class="name-row">
+    <div><div class="name-word">Vaultcast</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">Suggests hidden stories locked away in a vault. Premium, mysterious, scalable. Works for both Shorts and documentaries. Slight weakness: "cast" implies podcast more than video.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Empirecast</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">Strong association with business empires and rise stories. The "-cast" suffix makes it feel like a media network, which is great for branding. Somewhat common structure in this space.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Ledger</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">A ledger records history, accounts, and decisions. Minimalist, sophisticated, one word. Strong brand potential. Could be confused with accounting software. Very searchable on its own but may need a subtitle handle (e.g., @ledger.stories).</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Foundry</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">A foundry is where things are forged and created — perfect for founder and origin stories. One word, punchy, industrial, premium. Works visually as a logo. Potential brand confusion with design tools.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Chronicle</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">Classic, authoritative, journalistic. But it's generic and has been used widely. Needs a qualifier to stand out. Not very distinctive as a standalone.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Meridian</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">Suggests a high point — the peak of a journey, the turning point. Elegant and premium. Works for rise-and-fall stories beautifully. Less obvious connection to business, which can be a pro or a con depending on strategy.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Origin Arc</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">Directly communicates the content — hidden origins and story arcs. Two-word names can be harder to brand. "Arc" is strong and cinematic.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Keystone</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">The keystone is the central piece that holds an arch together — a perfect metaphor for the hidden decisions and moments that define a company or person. Strong, visual, metaphorical. Slightly longer than ideal.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Arcana</div><div class="name-stars">★★★★★</div></div>
+    <div class="name-note">Means "mysteries" or "secrets." Perfect for hidden origin stories and unknown histories. Sophisticated, short, globally pronounceable, and deeply brandable. Evokes curiosity immediately. One of the strongest options.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Apogee</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">The highest point of a trajectory. Perfect for peak-success stories. Elegant, rare, globally recognizable from physics. A premium, intellectual feel. Slightly abstract — viewers may not immediately associate it with business content.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Epoch</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">An epoch is a defining era of history. Powerful, short, intellectually charged. "Epoch" signals that these stories matter at a historical scale. Clean logo potential. Shares name with tech companies, which is worth checking before use.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Echelon</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">Connotes rank, hierarchy, and elite status. Strong for corporate power stories. Slightly cold and corporate in tone. Good for a business-heavy channel.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Crucible</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">A crucible is where materials are tested under extreme heat — perfect for crisis and transformation stories. Gritty and dramatic. Works especially well for rise-and-fall content. Slightly dark for a general brand.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Atlas Minds</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">Atlas as in world-spanning knowledge. Two words make it harder to use as a handle. "Minds" adds warmth. A reasonable option for a broader educational brand.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Threshold</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">Every great story has a threshold moment — a point of no return. Highly narrative, cinematic, and metaphorically rich. Works well for innovation and transformation stories.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Folio</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">A folio is a page of history. Elegant and literary. More likely to be taken as a name. Not immediately associated with business storytelling.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Dominion</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">Power, territory, empire. Works for corporate empire stories. Can feel aggressive or politically charged. Not universally inviting.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Vestibule</div><div class="name-stars">★★</div></div>
+    <div class="name-note">A vestibule is an entryway — a threshold moment. Interesting but too obscure for mass appeal. Difficult to brand quickly.</div>
+  </div>
+  <div class="name-row">
+    <div><div class="name-word">Cornerstone</div><div class="name-stars">★★★</div></div>
+    <div class="name-note">The founding element of something great. Works thematically but is long and feels corporate. Better as a subtitle or tagline word.</div>
+  </div>
+  <div class="name-row" style="border-bottom:none;">
+    <div><div class="name-word">Reckoning</div><div class="name-stars">★★★★</div></div>
+    <div class="name-note">Carries enormous narrative weight — a reckoning is when truth catches up with ambition. Perfect for fall stories. Slightly dark but deeply cinematic. Could be divisive — some may associate it only with negative stories rather than the full range.</div>
+  </div>
+
+  <!-- TOP 5 -->
+  <div style="margin-top:40px; margin-bottom:20px;">
+    <div class="section-num">Top 5 Names</div>
+  </div>
+
+  <div class="card card-highlight" style="margin-bottom:12px;">
+    <span class="winner-badge">🏆 Top Recommendation</span>
+    <div class="card-title-serif">Arcana</div>
+    <div class="card-body">Short, globally pronounceable, deeply evocative. Means "secrets and mysteries" — which perfectly captures hidden origin stories, unknown decisions, and the untold side of famous companies. It doesn't lock you into "business" content, giving you room to cover historical figures, scientists, and inventors. The word has gravitas without being cold. Feels like a premium media brand name. Strong logo potential (single word, 6 letters). Memorable on first hearing.</div>
+  </div>
+
+  <div class="card card-highlight-gold" style="margin-bottom:12px;">
+    <span class="winner-badge gold-badge">2nd Choice</span>
+    <div class="card-title-serif">Epoch</div>
+    <div class="card-body">Signals historical significance and scale. Short, powerful, globally understood. Communicates that the stories covered are era-defining. Clean branding. Small risk of conflict with tech company names.</div>
+  </div>
+
+  <div class="card" style="margin-bottom:12px; border-left: 3px solid var(--teal);">
+    <span class="winner-badge teal-badge">3rd Choice</span>
+    <div class="card-title-serif">Foundry</div>
+    <div class="card-body">Perfect for founder and origin stories. The metaphor of a foundry — where things are forged under heat — maps beautifully to transformation and creation stories. Industrial strength as a brand name.</div>
+  </div>
+
+  <div class="card" style="margin-bottom:12px;">
+    <div class="card-label">4th</div>
+    <div class="card-title-serif">Threshold</div>
+    <div class="card-body">Every great story pivots on a threshold moment. Cinematic and narrative-forward. Works especially well for long-form documentary storytelling.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">5th</div>
+    <div class="card-title-serif">Meridian</div>
+    <div class="card-body">Elegant and premium. Suggests the highest point of a journey. Premium feel suitable for a global audience. Slightly abstract connection to business content.</div>
+  </div>
+
+  <div class="card card-highlight" style="margin-top:24px;">
+    <div class="card-label">Final Recommendation</div>
+    <div class="card-title-serif" style="font-size:28px;">Arcana</div>
+    <div class="card-body">Handle: <strong>@ArcanaChannel</strong> or <strong>@ArcanaStories</strong><br><br>
+    Arcana wins because it creates instant curiosity, works across all content pillars (companies, inventors, historical figures, business decisions), signals that these are not mainstream well-known stories but hidden truths, and has the rarest quality in brand naming: it feels both ancient and modern simultaneously. It sounds like a brand you'd trust to tell you something you didn't know. That feeling is everything for this type of channel.</div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 3 ==================== -->
+<div class="section" id="slogan">
+  <div class="section-header">
+    <p class="section-num">Section 03</p>
+    <h2 class="section-title">Slogans & Taglines</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">The slogan must work as a YouTube channel description opener, a channel banner subtitle, a spoken line in video intros, and a social media bio. It should communicate purpose, emotion, and intrigue simultaneously.</p>
+
+  <p class="slogan-group-title">Short &amp; Memorable</p>
+  <div class="slogan-item">The stories history keeps secret.</div>
+  <div class="slogan-item">Every empire has an origin.</div>
+  <div class="slogan-item">Where legends begin.</div>
+  <div class="slogan-item">The truth behind the name.</div>
+  <div class="slogan-item">Stories that shaped the world.</div>
+  <div class="slogan-item">The hidden chapters.</div>
+
+  <p class="slogan-group-title">Premium &amp; Serious</p>
+  <div class="slogan-item">Illuminating the forces that built the modern world.</div>
+  <div class="slogan-item">The untold history of power, vision, and ambition.</div>
+  <div class="slogan-item">Where the story behind the story begins.</div>
+  <div class="slogan-item">Documentary storytelling for the curious mind.</div>
+  <div class="slogan-item">The decisions that changed everything.</div>
+
+  <p class="slogan-group-title">Emotional &amp; Story-Driven</p>
+  <div class="slogan-item">Behind every icon is a moment of doubt.</div>
+  <div class="slogan-item">The rise. The fall. The truth.</div>
+  <div class="slogan-item">Every founder had a first day.</div>
+  <div class="slogan-item">Some stories are too important to forget.</div>
+  <div class="slogan-item">The drama beneath the success.</div>
+
+  <p class="slogan-group-title">Business-Focused</p>
+  <div class="slogan-item">Decoding the world's greatest companies.</div>
+  <div class="slogan-item">Inside the decisions that made history.</div>
+  <div class="slogan-item">Business stories the textbooks missed.</div>
+  <div class="slogan-item">From garage to empire — the real story.</div>
+
+  <p class="slogan-group-title">Curiosity-Driven</p>
+  <div class="slogan-item featured">The story you never heard about the name you know.</div>
+  <div class="slogan-item">You know the brand. You don't know the story.</div>
+  <div class="slogan-item">Some of the most important stories have never been told.</div>
+  <div class="slogan-item">What if everything you knew about success was wrong?</div>
+  <div class="slogan-item">The world looks different when you know the origin.</div>
+
+  <p class="slogan-group-title">YouTube-Optimized (Short &amp; Actionable)</p>
+  <div class="slogan-item">Subscribe to the stories that matter.</div>
+  <div class="slogan-item">New story. Every week.</div>
+  <div class="slogan-item">AI-powered stories. Real history.</div>
+
+  <!-- TOP 5 SLOGANS -->
+  <div style="margin-top:40px; margin-bottom:20px;">
+    <div class="section-num">Top 5 Slogans</div>
+  </div>
+
+  <div class="card-grid">
+    <div class="card card-highlight">
+      <span class="winner-badge">🏆 Main Slogan</span>
+      <div class="card-title-serif" style="font-size:18px;">"The story you never heard<br>about the name you know."</div>
+      <div class="card-body" style="margin-top:12px;">This is the best slogan because it creates immediate curiosity, directly sets up the content promise (you know the company or person, but not the real story), and works beautifully spoken in a video intro. It's conversational, not corporate. It applies to every single content pillar.</div>
+    </div>
+    <div class="card card-highlight-gold">
+      <span class="winner-badge gold-badge">2nd</span>
+      <div class="card-title-serif" style="font-size:18px;">"The hidden chapters."</div>
+      <div class="card-body" style="margin-top:12px;">Three words that perfectly distill the brand promise. Works as a channel tagline, a video intro phrase, and a banner sub-headline. Compact enough to go anywhere. Has a slightly literary, premium quality.</div>
+    </div>
+    <div class="card">
+      <div class="card-label">3rd</div>
+      <div class="card-title-serif" style="font-size:18px;">"Stories that shaped the world."</div>
+      <div class="card-body" style="margin-top:12px;">Broad and grand-feeling. Works well as the formal, official tagline in an "About" description. Signals ambition and scope without being pretentious.</div>
+    </div>
+    <div class="card">
+      <div class="card-label">4th</div>
+      <div class="card-title-serif" style="font-size:18px;">"The rise. The fall. The truth."</div>
+      <div class="card-body" style="margin-top:12px;">Staccato rhythm creates visual and spoken impact. Works brilliantly in a video intro voiced over a montage. Slightly more dramatic — better for rise-and-fall content than innovation stories.</div>
+    </div>
+    <div class="card">
+      <div class="card-label">5th</div>
+      <div class="card-title-serif" style="font-size:18px;">"You know the brand.<br>You don't know the story."</div>
+      <div class="card-body" style="margin-top:12px;">Direct, punchy, confrontational in the best way. Creates engagement through polite contradiction. Works extremely well as a spoken hook in the first 5 seconds of a video.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 4 ==================== -->
+<div class="section" id="identity">
+  <div class="section-header">
+    <p class="section-num">Section 04</p>
+    <h2 class="section-title">Brand Identity</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-accent">
+      <div class="card-label">Brand Positioning</div>
+      <div class="card-title">Premium Narrative Documentary</div>
+      <div class="card-body">Arcana occupies the space between Netflix-quality storytelling and YouTube accessibility. Not academic. Not gossip. Cinematic, intelligent, and emotionally honest.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">Brand Mission</div>
+      <div class="card-title">Illuminate hidden stories</div>
+      <div class="card-body">To uncover the untold decisions, turning points, and human moments behind the companies, inventors, and leaders who shaped the world — and bring them to life with cinematic visual storytelling.</div>
+    </div>
+  </div>
+
+  <div class="card card-highlight-gold" style="margin-bottom:16px;">
+    <div class="card-label">Brand Vision</div>
+    <div class="card-title">The world's leading destination for AI-enhanced visual storytelling about business history, innovation, and human ambition</div>
+    <div class="card-body" style="margin-top:8px;">Arcana is not just a YouTube channel. It is a storytelling studio — one that could eventually expand to podcasts, newsletters, books, and short-form documentary series. Every decision made in the early stages should support this long-term vision.</div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card">
+      <div class="card-label">Brand Personality</div>
+      <div class="card-title">The Brilliant Librarian with Cinema in Their Blood</div>
+      <div class="card-body">Arcana is knowledgeable without being arrogant, dramatic without being sensational, curious without being frivolous. It's the friend who can explain why a company failed using storytelling skills that make you forget you're learning something.</div>
+    </div>
+    <div class="card">
+      <div class="card-label">Tone of Voice</div>
+      <div class="card-title">Confident. Measured. Cinematic.</div>
+      <div class="card-body">Narration should feel like a trusted documentarian — not a hype machine, not a professor, not a YouTuber yelling for attention. Measured pacing, deliberate word choice, occasional rhetorical questions to draw the viewer deeper. Never clickbait in tone, even when the thumbnail is bold.</div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-teal">
+      <div class="card-label">Content Promise</div>
+      <div class="card-body">Every video will uncover something genuinely surprising, tell it with narrative craft, and leave the viewer with a new perspective on the world they thought they knew.</div>
+    </div>
+    <div class="card card-teal">
+      <div class="card-label">Emotional Promise</div>
+      <div class="card-body">After watching an Arcana video, you will feel a combination of: <em>surprise</em> (I didn't know that), <em>admiration</em> (what an incredible human story), and <em>motivation</em> (if they could do that, what's possible?).</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px;">
+    <div class="card-label">Brand Values</div>
+    <div class="tag-row">
+      <span class="tag">Intellectual honesty</span>
+      <span class="tag">Narrative excellence</span>
+      <span class="tag">Cinematic quality</span>
+      <span class="tag">Historical curiosity</span>
+      <span class="tag">Accessibility</span>
+      <span class="tag">Emotional depth</span>
+      <span class="tag">Consistency</span>
+      <span class="tag">Respect for complexity</span>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-gold">
+      <div class="card-label">What the Brand Should Feel Like</div>
+      <div class="card-body">A first-class documentary on a long flight. The kind that you start accidentally and finish on purpose. Cinematic, calm, gripping, and intellectually enriching. You feel like you've been somewhere.</div>
+    </div>
+    <div class="avoid-box">
+      <div class="avoid-box-label">What the Brand Must AVOID</div>
+      <div class="card-body">Sensationalism, misleading titles, shallow coverage, amateur visual presentation, inconsistent narration quality, political bias, generic stock footage, excessive jump cuts, reaction-style voiceovers, or anything that feels disposable rather than archival.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Audience Profile</div>
+    <div class="card-grid" style="margin-top:12px; gap:12px;">
+      <div>
+        <div class="card-title" style="font-size:14px; margin-bottom:4px;">Primary: The Curious Professional</div>
+        <div class="card-body">Age 25–40. Watches YouTube on commute, during lunch, in the evening. Listens to podcasts. Reads newsletters. Follows entrepreneurship accounts. Wants to learn but hates lectures. Loves narrative non-fiction books. Binge-watched every David Fincher film.</div>
+      </div>
+      <div>
+        <div class="card-title" style="font-size:14px; margin-bottom:4px;">Secondary: The Ambitious Student</div>
+        <div class="card-body">Age 18–26. Studying business, design, engineering, or economics. Fascinated by startup culture. Wants role models and cautionary tales. Responds well to "how did they do it" and "why did they fail" formats.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 5 ==================== -->
+<div class="section" id="visual">
+  <div class="section-header">
+    <p class="section-num">Section 05</p>
+    <h2 class="section-title">Visual Identity</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- COLOR PALETTE -->
+  <div class="card" style="margin-bottom:24px;">
+    <div class="card-label">Primary Color Palette</div>
+    <div class="swatch-row" style="margin-top:16px;">
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#1A1A18;"></div>
+        <div class="swatch-name">Obsidian</div>
+        <div class="swatch-hex">#1A1A18</div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#C4551A;"></div>
+        <div class="swatch-name">Ember</div>
+        <div class="swatch-hex">#C4551A</div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#E8C88A;"></div>
+        <div class="swatch-name">Aged Gold</div>
+        <div class="swatch-hex">#E8C88A</div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#F2EFE8;"></div>
+        <div class="swatch-name">Parchment</div>
+        <div class="swatch-hex">#F2EFE8</div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#6B6A63;"></div>
+        <div class="swatch-name">Slate</div>
+        <div class="swatch-hex">#6B6A63</div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#2C3E50;"></div>
+        <div class="swatch-name">Deep Navy</div>
+        <div class="swatch-hex">#2C3E50</div>
+      </div>
+    </div>
+    <div class="card-body" style="margin-top:16px;">
+      <strong>Why this palette:</strong> Obsidian and Ember create a premium, cinematic dark-contrast base that works beautifully for thumbnails. Aged Gold signals history, legacy, and value. Parchment gives a warm, archival quality. This combination avoids the over-used red/black of sensationalist channels and the cold blue of tech channels — it feels like a blend between a vintage newspaper and a cinema poster.
+    </div>
+  </div>
+
+  <!-- TYPOGRAPHY -->
+  <div class="type-demo">
+    <div class="card-label">Typography System</div>
+    <div style="margin-top:16px; margin-bottom:12px;">
+      <div class="type-label">Display / Titles — Playfair Display or Cormorant Garamond</div>
+      <div style="font-family:'Georgia',serif; font-size:32px; font-style:italic; color:var(--ink); line-height:1.2;">The Rise and Fall of Blockbuster</div>
+    </div>
+    <div style="margin-bottom:12px;">
+      <div class="type-label">Subheadings / Lower Thirds — Inter or DM Sans (Bold)</div>
+      <div style="font-family:'Helvetica Neue',sans-serif; font-size:18px; font-weight:700; color:var(--ink); letter-spacing:0.03em;">FOUNDED 1985 · DALLAS, TEXAS</div>
+    </div>
+    <div style="margin-bottom:12px;">
+      <div class="type-label">Body / Narration Subtitles — Inter or Source Serif Pro (Regular)</div>
+      <div style="font-size:15px; line-height:1.7; color:var(--ink-mid);">In 1997, Reed Hastings walked into a Blockbuster store and paid a $40 late fee for Apollo 13. That fee didn't just annoy him — it gave him an idea that would eventually destroy the very store he was standing in.</div>
+    </div>
+    <div>
+      <div class="type-label">Data / Dates / Labels — JetBrains Mono or IBM Plex Mono</div>
+      <div style="font-family:'Courier New',monospace; font-size:13px; letter-spacing:0.08em; color:var(--accent);">REVENUE: $6.0B → $0 · 1994–2010</div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px; margin-top:16px;">
+    <div class="card card-accent">
+      <div class="card-label">Logo Concept</div>
+      <div class="card-title">Wordmark + Symbol</div>
+      <div class="card-body">Primary logo: "ARCANA" in a slightly condensed serif, uppercase, with a small symbol (a compass rose, an eye, or a stylized "A" with hidden geometry). The symbol alone becomes the profile picture. Keep the wordmark in Obsidian on Parchment, or reversed White on Obsidian. No gradients. No complex illustrations. Strength through simplicity.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">YouTube Profile Picture</div>
+      <div class="card-title">Symbol on Dark Ground</div>
+      <div class="card-body">A simple, bold symbol on a deep obsidian background — either a stylized "A" with an eye integrated into the counter space, or a compass rose motif. Must read clearly at 32×32 pixels. No text in the profile picture — the icon alone must communicate "premium documentary channel."</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px;">
+    <div class="card-label">YouTube Banner Concept</div>
+    <div class="card-body">Dark Obsidian background. Channel name "ARCANA" in large, elegant serif on the left. Tagline "The story you never heard about the name you know" beneath in smaller weight. On the right: a subtle, low-opacity collage of AI-generated scenes — a silhouetted city skyline, a close-up of an aged document, a dramatic portrait, overlaid with a fine dark vignette. No bright colors except a subtle Ember accent line or glow. Dimensions: 2560×1440px. Safe zone content: 1546×423px centered.</div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-gold">
+      <div class="card-label">Video Intro (3–5 seconds)</div>
+      <div class="card-body">A fast-cut sequence of 3–4 dramatic AI images (silhouette of a person, a building, a handshake, a newspaper headline) over a deep, resonant cinematic chord. The channel name "ARCANA" fades in with an elegant typewriter reveal. Duration: no more than 5 seconds. Viewers skip long intros.</div>
+    </div>
+    <div class="card card-gold">
+      <div class="card-label">Video Outro (10–15 seconds)</div>
+      <div class="card-body">Channel name on dark background, subscribe button, two recommended video cards. A final line of narration delivered over this: "There are more stories like this one. Subscribe to Arcana." No music swell — soft, atmospheric pad only. Clean, professional, not desperate.</div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-teal">
+      <div class="card-label">Lower Third Style</div>
+      <div class="card-body">Minimal dark bar (semi-transparent Obsidian) at the bottom-left. Name or label in white uppercase sans-serif (tracking +0.1em). Year or role in Ember/gold underneath. No animated swoops or corporate slide-ins — subtle fade up only. 2–3 seconds on screen maximum.</div>
+    </div>
+    <div class="card card-teal">
+      <div class="card-label">Subtitle Style</div>
+      <div class="card-body">White text, semi-bold, centered, slight dark text shadow for readability on all backgrounds. Font: DM Sans or Inter. Size: approximately 38–44px in 1080p production. Never all-caps for subtitles (save caps for labels/lower thirds). Clean, readable, professional.</div>
+    </div>
+  </div>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-label">Watermark Style</div>
+      <div class="card-body">Channel symbol (not full name) at 10–15% opacity, bottom-right corner. Present in all long-form videos. Should be barely noticeable during watching but clearly visible on a still frame. Never large or distracting.</div>
+    </div>
+    <div class="card">
+      <div class="card-label">Visual Consistency Rules</div>
+      <div class="card-body">Same color palette in every thumbnail. Same intro music motif. Same narration cadence. Same lower-third font. Same subtitle style. Viewers should recognize an Arcana video without seeing the channel name — that's when you've achieved true visual brand identity.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 6 ==================== -->
+<div class="section" id="ai">
+  <div class="section-header">
+    <p class="section-num">Section 06</p>
+    <h2 class="section-title">AI Visual Style Direction</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">AI visuals are your production team. Used correctly, they make a solo creator look like a documentary studio. The key is developing a recognizable visual signature and applying it consistently.</p>
+
+  <div class="card card-highlight" style="margin-bottom:20px;">
+    <div class="card-label">Core AI Visual Style</div>
+    <div class="card-title">Cinematic Realism with an Archival Grain</div>
+    <div class="card-body" style="margin-top:8px;">The Arcana visual signature should feel like a combination of: a premium editorial photo shoot + a 1970s documentary + a modern Netflix series. Think: dramatic chiaroscuro lighting, rich warm-to-cool color contrasts, slight film grain, sharp subject with atmospheric backgrounds. NOT flat illustration, NOT anime, NOT cyberpunk neon, NOT photorealistic headshots. The style is <em>emotionally real</em> — every image should feel like a memory, or like a frame from a film about real events.</div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-accent">
+      <div class="card-label">For Shorts</div>
+      <div class="card-title">Vertical, high-contrast, immediate</div>
+      <div class="card-body">For Shorts, AI visuals need to grab attention in the first 0.5 seconds. High contrast. Strong single subject. Bold composition. Minimal background detail. Color that pops against the dark phone bezel. Think: a single silhouette against a burning sky, a close-up of hands on a steering wheel, a neon-lit room reflected in rain.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">For Long-form</div>
+      <div class="card-title">Atmospheric, era-specific, layered</div>
+      <div class="card-body">For documentaries, AI visuals can be more complex and atmospheric — a wide-angle view of a 1980s Tokyo stock exchange, a rain-soaked street outside a failing headquarters, an empty boardroom with sunlight cutting through venetian blinds. These scenes set mood and era, not just subject.</div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-gold">
+      <div class="card-label">How to Represent Success</div>
+      <div class="card-body">Golden hour light flooding through floor-to-ceiling windows. Crowded trading floors. Champagne. Newspaper headlines. Wide-angle aerial cityscapes. Tight shots of hands shaking. Colors: warm amber, champagne gold, deep satisfying blue.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">How to Represent Failure</div>
+      <div class="card-body">Fluorescent lights in empty corridors. Rain on windows. Stacked boxes. Deserted parking lots. Ripped posters. Courtroom silhouettes. Colors: cold blue-gray, desaturated, harsh overhead light casting deep shadows.</div>
+    </div>
+    <div class="card card-teal">
+      <div class="card-label">How to Represent Innovation</div>
+      <div class="card-body">Garage workshops lit by a single bulb. Cluttered whiteboards. Blueprints spread over a table. A first prototype held up to the light. Colors: warm incandescent light against blue night backgrounds.</div>
+    </div>
+    <div class="card card-blue">
+      <div class="card-label">How to Represent Crisis</div>
+      <div class="card-body">Tight close-ups of faces in emergency meetings. Phones ringing in empty offices. News ticker screens. Clock faces. The moment just before impact. Colors: red emergency light, cold blue-white fluorescence, deep shadow.</div>
+    </div>
+    <div class="card card-purple">
+      <div class="card-label">How to Represent Mystery/Origins</div>
+      <div class="card-body">Dusty archives. Aged documents in half-shadow. Candlelit rooms. A single figure in a vast empty landscape. The beginning of something, seen from a distance. Colors: sepia tones, candlelight yellow, dark edges, film grain.</div>
+    </div>
+    <div class="card card-gold">
+      <div class="card-label">How to Represent Transformation</div>
+      <div class="card-body">Before-and-after visual juxtaposition. A seed becoming a tree (metaphorical). Someone walking from dark into light. An old building being rebuilt. Motion blur on a fast transition. Colors: transitioning from cold muted to warm saturated.</div>
+    </div>
+  </div>
+
+  <div class="avoid-box">
+    <div class="avoid-box-label">⚠ Visuals to Avoid</div>
+    <div class="card-body">Flat illustrations or vector art. Corporate stock photo aesthetics (people shaking hands in suits on white backgrounds). Anime or comic styles. Glowing neon cyberpunk aesthetics (unless specific to the story era). Photorealistic faces of living real people (ethical and legal risk). AI-obvious artifacts — distorted hands, extra fingers, merged faces. Excessive visual complexity in a single frame. Rainbow color grading without narrative purpose.</div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 7 ==================== -->
+<div class="section" id="prompts">
+  <div class="section-header">
+    <p class="section-num">Section 07</p>
+    <h2 class="section-title">AI Image Prompt System</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">These reusable prompt templates are designed for tools like Midjourney, DALL-E, Stable Diffusion, and similar AI image generators. Adapt the subject details but keep the style modifiers consistent to maintain your visual brand.</p>
+
+  <!-- PROMPT TEMPLATES -->
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 01 · Opening Hook Scene</div>
+    <span class="prompt-key">STRUCTURE: </span><span class="prompt-val">[Subject action] + [location detail] + [era] + [lighting] + [mood] + [camera] + [style modifiers]</span><br><br>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"A lone entrepreneur standing at the edge of a rooftop overlooking a rainy 1990s Manhattan at night, hands in coat pockets, gazing into the distance, dramatic chiaroscuro lighting, golden ambient glow from the city below, cinematic wide shot, photorealistic, film grain, 35mm lens bokeh, atmospheric fog, deep shadows, Arcana documentary visual style, ultra-detailed"</span><br><br>
+    <span class="prompt-neg">NEGATIVE: </span><span class="prompt-neg">"cartoon, anime, illustration, flat design, stock photo, bright white background, smiling, extra fingers, watermark, text, logo"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 (long-form) · <span class="prompt-key">LIGHT: </span>Dramatic chiaroscuro · <span class="prompt-key">FRAME: </span>Wide establishing shot
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 02 · Person-Focused Story Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"[Character description, no real names] — a determined middle-aged man in a 1980s business suit, seated at a cluttered executive desk at night, surrounded by financial documents and a single desk lamp, exhausted but focused expression, dramatic side lighting, shallow depth of field, photorealistic portrait, 50mm lens, dark office environment, film grain, cinematic color grading"</span><br><br>
+    <span class="prompt-neg">NEGATIVE: </span><span class="prompt-neg">"identifiable real person, celebrity likeness, cartoon, anime, text overlay, overly polished stock photo look, perfect symmetry"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 or 4:5 · <span class="prompt-key">LIGHT: </span>Single-source dramatic · <span class="prompt-key">FRAME: </span>Medium close-up
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 03 · Company / Building Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"A massive retail storefront on a busy American suburban street in 1995, neon sign glowing in dusk light, customers streaming in and out, photorealistic architectural photography, wide angle, warm evening light, slight film grain, cinematic color grading with warm highlights and cool shadows, subtle fog effect, American small-town atmosphere"</span><br><br>
+    <span class="prompt-neg">NEGATIVE: </span><span class="prompt-neg">"identifiable real company logos, text, cartoon, anime, modern aesthetic, plastic CGI look"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Dusk / golden hour · <span class="prompt-key">FRAME: </span>Wide establishing
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 04 · Early Beginnings Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"A cramped garage workshop in 1975 California, shelves lined with electronics components, a workbench with circuit boards and tools, warm incandescent light from a single overhead bulb, the glow of an early computer screen illuminating one corner, photorealistic, film grain, sepia-warm color grading, dust particles in light, cinematic still life"</span><br><br>
+    <span class="prompt-neg">NEGATIVE: </span><span class="prompt-neg">"modern technology, LED lighting, clean/sterile, digital art look, text, logos"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Warm incandescent · <span class="prompt-key">FRAME: </span>Medium environmental
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 05 · Important Decision Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"Two figures in silhouette facing each other across a large boardroom table, overhead dramatic spotlights, floor-to-ceiling windows with a foggy city view behind them, tense atmosphere, film noir lighting, deep contrast, architectural interior photography, 24mm wide angle, cinematic aspect ratio, photorealistic, desaturated color palette with amber accent tones"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 or 21:9 · <span class="prompt-key">LIGHT: </span>Film noir, overhead spots · <span class="prompt-key">FRAME: </span>Wide symmetric
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 06 · Crisis Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"An empty open-plan office at night, chairs still at desks, coffee cups left behind, overhead fluorescent lights flickering, water from a sprinkler system beginning to fall, cold blue emergency lighting, photorealistic, film grain, desaturated with red accent, wide angle establishing shot, sense of sudden abandonment, cinematic"</span><br><br>
+    <span class="prompt-neg">NEGATIVE: </span><span class="prompt-neg">"people smiling, bright daylight, clean and organized, warm tones, stock photo aesthetic"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Cold blue-white, emergency red · <span class="prompt-key">FRAME: </span>Tilted wide or close-up detail
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 07 · Success Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"A packed trading floor on a major stock exchange in the 1990s, traders celebrating, confetti in the air, golden late afternoon light streaming through large windows, motion blur on crowd, cinematic documentary photography, warm amber tones, shallow depth of field on foreground figures, photorealistic, triumphant atmosphere"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Golden hour warm · <span class="prompt-key">FRAME: </span>Dynamic crowd or wide
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 08 · Failure Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"A once-thriving shopping mall in 2008, abandoned, shops boarded up, dead plants in central atrium, rain falling through a broken skylight, photorealistic, muted desaturated palette, cold blue-gray tones, architectural photography, 24mm wide angle, deep shadows, sense of desolation and quiet tragedy"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Cold overcast, gray · <span class="prompt-key">FRAME: </span>Architectural wide
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 09 · Innovation Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"A young engineer holding up a prototype device to a bare light bulb in a dimly lit workshop, surrounded by blueprints and components, wonder in their expression, photorealistic, warm incandescent light, shallow depth of field, 50mm lens, film grain, cinematic moment, golden light illuminating the device from below"</span><br><br>
+    <span class="prompt-key">RATIO: </span>4:5 or 16:9 · <span class="prompt-key">LIGHT: </span>Single warm source · <span class="prompt-key">FRAME: </span>Medium close, low angle
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 10 · Transformation Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"Split-composition: left half shows a crumbling 1970s factory in winter, right half shows a gleaming modern innovation campus in summer, both photorealistic, seamless transition line at center, dramatic contrast of cold gray and warm gold color grading, architectural photography, cinematic widescreen"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Contrasting cold/warm · <span class="prompt-key">FRAME: </span>Split or morph composition
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 11 · Thumbnail Image</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"Dramatic portrait of a powerful business figure in silhouette, lit from behind by a burning orange sunset over a cityscape, dark foreground, strong rim lighting, cinematic, photorealistic, high contrast, ultra-sharp, suitable for YouTube thumbnail, 16:9 ratio, rule of thirds composition — face left of center leaving right side for text"</span><br><br>
+    <span class="prompt-key">RATIO: </span>16:9 · <span class="prompt-key">LIGHT: </span>Strong backlight/rim · <span class="prompt-key">FRAME: </span>Medium portrait, off-center · <span class="prompt-key">KEY NOTE: </span>Leave clear space on one side for text overlay
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 12 · YouTube Shorts Vertical Image</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"Vertical 9:16 composition — a lone figure standing at the entrance of a massive office tower at night, dramatic overhead lighting creating a single spotlight effect, neon reflections on wet pavement, cinematic portrait mode, extreme high contrast, photorealistic, film grain, upper third left clear for title text"</span><br><br>
+    <span class="prompt-key">RATIO: </span>9:16 · <span class="prompt-key">LIGHT: </span>Dramatic high-contrast, neon · <span class="prompt-key">FRAME: </span>Full vertical, subject centered or bottom-third
+  </div>
+
+  <div class="prompt-box">
+    <div class="prompt-head">Template 13 · Long-form Documentary Atmospheric Scene</div>
+    <span class="prompt-key">EXAMPLE: </span><span class="prompt-val">"Aerial view of a sprawling mid-century American industrial complex at dawn, smoke stacks with golden light catching the steam, rail yards below, epic wide angle, photorealistic aerial photography, Kodachrome color grading (1960s warm saturation), cinematic widescreen 21:9, sense of American industrial might and ambition"</span><br><br>
+    <span class="prompt-key">RATIO: </span>21:9 cinematic · <span class="prompt-key">LIGHT: </span>Dawn golden light · <span class="prompt-key">FRAME: </span>Aerial wide establishing
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 8 ==================== -->
+<div class="section" id="thumbnails">
+  <div class="section-header">
+    <p class="section-num">Section 08</p>
+    <h2 class="section-title">Thumbnail Strategy</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">Your thumbnail is your most important marketing asset. It competes with dozens of other thumbnails simultaneously on a 6-inch phone screen. It must create curiosity, communicate premium quality, and be readable at a glance.</p>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-accent">
+      <div class="card-label">Core Rules</div>
+      <div class="card-body">
+        <strong>3 elements maximum:</strong> Background image + Bold text (max 5 words) + Optional color accent shape.<br><br>
+        <strong>Text:</strong> 2–5 words. White or Ember-orange on dark. High-contrast readable at 120×68px. Use Montserrat Extra Bold or Impact equivalent.<br><br>
+        <strong>Faces:</strong> Use illustrated/AI-generated faces not real people photos. A face with a strong emotional expression (shock, intensity, determination) dramatically boosts click-through rates.
+      </div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">Composition Rules</div>
+      <div class="card-body">
+        <strong>Visual hierarchy:</strong> One dominant element (large face or dramatic scene) + supporting element (text block).<br><br>
+        <strong>Safe zone:</strong> All key content within the center 80% — YouTube UI cuts the edges on mobile.<br><br>
+        <strong>Color contrast:</strong> Dark backgrounds + light text always. Never light on light. Never busy patterned backgrounds behind text.<br><br>
+        <strong>Brand color bar:</strong> A thin Ember-colored stripe or geometric element to mark the channel visually.
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:24px;">
+    <div class="card-label">The Arcana Thumbnail Formula</div>
+    <div class="card-body">
+      <strong>Formula A (Face + Revelation):</strong> Dramatic AI-generated portrait (left) + 3-word revelation text (right) + dark atmospheric background.<br>
+      <em>Example: [Intense businessman portrait] + "HE LOST EVERYTHING" + dark smoky boardroom background</em><br><br>
+      <strong>Formula B (Place + Mystery):</strong> Atmospheric establishing shot of location/building + curiosity question or bold claim across the bottom third.<br>
+      <em>Example: [Empty Blockbuster store] + "WHY IT ALL COLLAPSED" text at bottom</em><br><br>
+      <strong>Formula C (Contrast):</strong> Split image showing before/after, rise/fall, or success/failure side by side.<br>
+      <em>Example: [Thriving company 1990] + [Empty building 2010] with year labels</em>
+    </div>
+  </div>
+
+  <!-- THUMBNAIL TEXT EXAMPLES -->
+  <div class="section-num" style="margin-bottom:16px;">30+ Thumbnail Text Examples</div>
+  <div class="thumb-grid">
+    <div class="thumb-card"><div class="thumb-card-text">THE COMPANY THAT REFUSED TO DIE</div><div class="thumb-card-tag">Rise &amp; Resilience</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">HE BUILT IT IN A GARAGE</div><div class="thumb-card-tag">Origin Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">$50 BILLION. GONE IN 6 MONTHS.</div><div class="thumb-card-tag">Collapse Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE DECISION THAT CHANGED EVERYTHING</div><div class="thumb-card-tag">Turning Point</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THEY ALMOST BOUGHT GOOGLE FOR $1M</div><div class="thumb-card-tag">Missed Opportunity</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE REAL REASON HE WAS FIRED</div><div class="thumb-card-tag">Founder Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">HOW ONE EMAIL KILLED A COMPANY</div><div class="thumb-card-tag">Crisis</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">FROM NOTHING TO $100 BILLION</div><div class="thumb-card-tag">Rise Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE EMPIRE NO ONE REMEMBERS</div><div class="thumb-card-tag">Hidden History</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE MISTAKE THAT MADE THEM BILLIONS</div><div class="thumb-card-tag">Accidental Success</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">WHY EVERYONE SAID NO TO HER</div><div class="thumb-card-tag">Founder Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE NIGHT THE DEAL ALMOST DIED</div><div class="thumb-card-tag">Drama</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THEY INVENTED IT. SOMEONE ELSE GOT RICH.</div><div class="thumb-card-tag">Innovation Tragedy</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE LAST DAY OF AN EMPIRE</div><div class="thumb-card-tag">Fall Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">HOW ONE PERSON CHANGED AN INDUSTRY</div><div class="thumb-card-tag">Innovation</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE HIDDEN STORY OF [BRAND NAME]</div><div class="thumb-card-tag">Origin</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THEY BUILT THE FUTURE. THEN WENT BANKRUPT.</div><div class="thumb-card-tag">Tragedy</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">WHAT THEY DON'T TEACH YOU IN BUSINESS SCHOOL</div><div class="thumb-card-tag">Revelation</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE MAN WHO INVENTED IT BY ACCIDENT</div><div class="thumb-card-tag">Discovery</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE PIVOT THAT SAVED EVERYTHING</div><div class="thumb-card-tag">Turning Point</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">HE FIRED THE PERSON WHO SAVED HIM</div><div class="thumb-card-tag">Irony</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE COMPANY EVERYONE THOUGHT WOULD WIN</div><div class="thumb-card-tag">Upset</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">HOW A TEENAGER STARTED AN EMPIRE</div><div class="thumb-card-tag">Young Founder</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE RIVALRY THAT SHAPED TECHNOLOGY</div><div class="thumb-card-tag">Competition</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THEY KNEW IT WOULD FAIL. THEY DID IT ANYWAY.</div><div class="thumb-card-tag">Risk</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE DAY EVERYTHING CHANGED</div><div class="thumb-card-tag">Pivotal Moment</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">WHAT THE HISTORY BOOKS GOT WRONG</div><div class="thumb-card-tag">Revisionist</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">BORN BROKE. WORTH BILLIONS.</div><div class="thumb-card-tag">Journey</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE SECRET DEAL THAT BUILT SILICON VALLEY</div><div class="thumb-card-tag">Hidden History</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">HOW A SINGLE PATENT STARTED A WAR</div><div class="thumb-card-tag">IP Story</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THE FOUNDER WHO DISAPPEARED</div><div class="thumb-card-tag">Mystery</div></div>
+    <div class="thumb-card"><div class="thumb-card-text">THEY STOLE THE IDEA. AND WON.</div><div class="thumb-card-tag">Controversy</div></div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 9 ==================== -->
+<div class="section" id="shorts">
+  <div class="section-header">
+    <p class="section-num">Section 09</p>
+    <h2 class="section-title">Shorts Content Format</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:20px;">
+    <div class="card card-accent">
+      <div class="card-label">Ideal Duration</div>
+      <div class="card-title">45–58 seconds</div>
+      <div class="card-body">Long enough for a complete mini-story, short enough to hold full attention. The 58-second limit keeps you under 60 seconds (maximum for Shorts algorithm boost). Never pad a Short to fill time — if the story is complete in 30 seconds, end it there.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">Visual Pacing</div>
+      <div class="card-title">1 new visual every 2–3 seconds</div>
+      <div class="card-body">Shorts need fast visual rhythm. Plan for 15–25 AI-generated images per Short, with quick cuts timed to narration beats. Use zoom-in or subtle Ken Burns motion on statics to prevent the "slideshow" feeling.</div>
+    </div>
+  </div>
+
+  <!-- SHORT HOOK STRUCTURE -->
+  <div class="card card-highlight" style="margin-bottom:20px;">
+    <div class="card-label">The Arcana Short Structure</div>
+    <div class="card-grid" style="margin-top:12px;">
+      <div class="outline-section">
+        <div class="outline-time">0:00–0:03</div>
+        <div class="outline-name">The Hook Claim</div>
+        <div class="outline-detail">A single, astonishing statement delivered immediately. No intro. No channel name. No "hey guys." Jump straight to the most surprising fact.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">0:03–0:12</div>
+        <div class="outline-name">The Context Drop</div>
+        <div class="outline-detail">Rapidly establish who, when, and what the stakes are. 2–3 sentences maximum. Keep moving.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">0:12–0:40</div>
+        <div class="outline-name">The Story Arc</div>
+        <div class="outline-detail">The actual story — rise, decision, crisis, or turning point. Fast-paced narration with a new visual every 2 seconds. Every sentence should advance the narrative.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">0:40–0:55</div>
+        <div class="outline-name">The Revelation + Tease</div>
+        <div class="outline-detail">The payoff — the surprising outcome, the lesson, or the ironic twist. End with a line that teases the full story in the long-form video.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAMPLE SCRIPTS -->
+  <div class="section-num" style="margin-bottom:16px;">Sample Short Scripts</div>
+
+  <div style="margin-bottom:24px;">
+    <div class="card-title" style="margin-bottom:12px; font-size:16px;">Sample Script A: 45-Second Short — "The Garage That Changed Everything"</div>
+    <div class="script-box">
+      <div class="script-time">0:00–0:03 · HOOK</div>
+      <div class="script-text">"In 1976, two men built a product in a garage that would eventually make them worth over $300 billion."</div>
+      <div class="script-note">[Visual: Atmospheric 1970s garage, warm incandescent light, old workbench]</div>
+    </div>
+    <div class="script-box">
+      <div class="script-time">0:03–0:10 · CONTEXT</div>
+      <div class="script-text">"But what most people don't know is that before they became icons, they were turned down by everyone. Literally everyone."</div>
+      <div class="script-note">[Visual: Rejection letter on a desk, mid-shot of two figures walking away from a corporate building]</div>
+    </div>
+    <div class="script-box">
+      <div class="script-time">0:10–0:38 · STORY</div>
+      <div class="script-text">"Atari had turned them away. HP didn't want it. And the person who was offered a third of their company for free — turned it down to keep a stable job. That third would eventually be worth over $40 billion. The two men who stayed? They kept building. And the world has never been the same since."</div>
+      <div class="script-note">[Visuals: Corporate corridors, rejection scenes, a single person working late at night, early product prototype being held up to light]</div>
+    </div>
+    <div class="script-box">
+      <div class="script-time">0:38–0:45 · TEASE</div>
+      <div class="script-text">"The full story — including the deal that almost never happened — is in the long-form video. Link in bio."</div>
+      <div class="script-note">[Visual: Channel logo fade on dark background]</div>
+    </div>
+  </div>
+
+  <div style="margin-bottom:24px;">
+    <div class="card-title" style="margin-bottom:12px; font-size:16px;">Sample Script B: 30-Second Short — "The $40 Late Fee"</div>
+    <div class="script-box">
+      <div class="script-time">0:00–0:03 · HOOK</div>
+      <div class="script-text">"A $40 late fee destroyed a billion-dollar empire."</div>
+    </div>
+    <div class="script-box">
+      <div class="script-time">0:03–0:25 · STORY</div>
+      <div class="script-text">"In 1997, a man walked into his local video store and paid $40 for returning Apollo 13 late. He was embarrassed. And furious. Instead of accepting it, he drove home and started building an alternative. That alternative was Netflix. The store he walked out of? Blockbuster — which had 9,000 locations and over $6 billion in revenue. By 2010, it was gone."</div>
+    </div>
+    <div class="script-box">
+      <div class="script-time">0:25–0:30 · CLOSE</div>
+      <div class="script-text">"One bad customer experience. One empire destroyed. That's how fast the world can change."</div>
+    </div>
+  </div>
+
+  <div class="card card-teal">
+    <div class="card-label">Converting Shorts Viewers to Long-form Subscribers</div>
+    <div class="card-body">End every Short with: "The full story — including [specific detail you haven't revealed yet] — is on the channel." Never fully resolve the story in the Short. The Short should feel like a trailer, not the movie. Pin a comment linking to the related long-form video.</div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 10 ==================== -->
+<div class="section" id="longform">
+  <div class="section-header">
+    <p class="section-num">Section 10</p>
+    <h2 class="section-title">Long-Form Video Format</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:20px;">
+    <div class="card card-accent">
+      <div class="card-label">Ideal Length</div>
+      <div class="card-title">12–22 minutes</div>
+      <div class="card-body">This is the sweet spot for documentary storytelling on YouTube: long enough for a satisfying narrative arc, short enough that viewers watch to completion (completion rate directly affects algorithmic distribution). Start in the 12–15 minute range and grow as the audience develops.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">Visual Rhythm</div>
+      <div class="card-title">1 new image every 4–8 seconds</div>
+      <div class="card-body">Long-form allows slower, more cinematic pacing. Use longer holds on strong images. Apply subtle zoom and pan (Ken Burns) to create motion on statics. Reserve fast cuts for high-tension moments — the contrast will make them feel more dramatic.</div>
+    </div>
+  </div>
+
+  <!-- FULL OUTLINE TEMPLATE -->
+  <div class="card card-highlight" style="margin-bottom:20px;">
+    <div class="card-label">Reusable Long-Form Outline Template</div>
+    <div style="margin-top:16px;">
+      <div class="outline-section">
+        <div class="outline-time">0:00–0:45 · THE HOOK COLD OPEN</div>
+        <div class="outline-name">Start at the most dramatic moment</div>
+        <div class="outline-detail">Begin IN MEDIA RES — at the most dramatic, surprising, or intriguing moment of the story. Do not start at the beginning. A great cold open could be the moment of crisis, the pivotal decision, or the most unexpected outcome. THEN pull back and begin the narrative from the start.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">0:45–2:00 · THE SETUP</div>
+        <div class="outline-name">World-building and context</div>
+        <div class="outline-detail">Introduce the era, the place, the person or company. Give the audience enough context to care. Establish what success looks like and why it matters. Plant the seeds of the conflict or decision that will define the story.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">2:00–5:00 · THE ORIGIN</div>
+        <div class="outline-name">Where it all began</div>
+        <div class="outline-detail">The founding moment, the early struggle, the first sign of genius or fatal flaw. This is the most human section — make it personal and relatable. Use detail: dates, amounts, specific decisions. Specificity creates credibility and emotional immersion.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">5:00–10:00 · THE RISE (or COMPLICATION)</div>
+        <div class="outline-name">Build the momentum and tension</div>
+        <div class="outline-detail">The journey toward success, the key decisions, the defining moments. Show the world beginning to take notice. But always introduce the shadow — the cracks, the competitor, the hubris, the fatal assumption — that will eventually matter. Pacing should accelerate here.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">10:00–16:00 · THE CRISIS / TURNING POINT</div>
+        <div class="outline-name">The moment everything changes</div>
+        <div class="outline-detail">The central conflict, the collapse, the decision that either saves or destroys. This should be the emotionally densest section. Slow the narration slightly. Linger on the weight of the moment. Use music dynamics here — a drop to near-silence before a reveal is extremely effective.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">16:00–19:00 · THE AFTERMATH</div>
+        <div class="outline-name">What happened next</div>
+        <div class="outline-detail">The resolution, the consequence, the legacy. Was it redemption or ruin? What can we observe today? How does the story look different knowing how it ended? This section gives the story historical weight.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">19:00–21:00 · THE LESSON</div>
+        <div class="outline-name">Why it matters</div>
+        <div class="outline-detail">The takeaway. Not preachy — observational. "What this story tells us about ambition, about timing, about the cost of certainty." One or two clear insights that justify the time investment. This is what makes the channel feel intelligent rather than just entertaining.</div>
+      </div>
+      <div class="outline-section">
+        <div class="outline-time">21:00–22:00 · THE CLOSE</div>
+        <div class="outline-name">End with resonance</div>
+        <div class="outline-detail">A final line that echoes the opening. A callback to the cold open. Something that lands with weight. Subscribe call to action delivered as part of the narration, not as a separate request: "If you want more stories like this one, Arcana has more. Subscribe and stay curious." Outro card.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 11 ==================== -->
+<div class="section" id="pillars">
+  <div class="section-header">
+    <p class="section-num">Section 11</p>
+    <h2 class="section-title">Content Pillars</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">These five pillars organize all content and ensure the channel remains focused while covering a wide range of compelling stories.</p>
+
+  <div class="card-grid-3" style="margin-bottom:16px;">
+    <div class="pillar" style="border-top-color: #C4551A;">
+      <div class="pillar-icon">🏛</div>
+      <div class="pillar-name">The Hidden Archive</div>
+      <div class="pillar-desc">Stories the mainstream got wrong, or never told. Hidden founders. Erased histories. The untold side of famous events. Visual style: archival, sepia, aged documents, candlelit.</div>
+      <div class="tag-row" style="margin-top:10px;"><span class="tag" style="font-size:11px;">Shorts + Long</span></div>
+    </div>
+    <div class="pillar" style="border-top-color: #B07A18;">
+      <div class="pillar-icon">📈</div>
+      <div class="pillar-name">The Rise</div>
+      <div class="pillar-desc">Origin stories. Founder journeys. The early days before anyone believed. How empires were built from nothing. Visual style: warm, intimate, dawn light, garage workshops.</div>
+      <div class="tag-row" style="margin-top:10px;"><span class="tag" style="font-size:11px;">Both, primarily Long</span></div>
+    </div>
+    <div class="pillar" style="border-top-color: #185FA5;">
+      <div class="pillar-icon">📉</div>
+      <div class="pillar-name">The Fall</div>
+      <div class="pillar-desc">Collapse stories. Cautionary tales. Empires that crumbled overnight. The decisions that proved catastrophic in hindsight. Visual style: cold, desaturated, empty spaces, night scenes.</div>
+      <div class="tag-row" style="margin-top:10px;"><span class="tag" style="font-size:11px;">Both, strong for Shorts</span></div>
+    </div>
+    <div class="pillar" style="border-top-color: #0F6E56;">
+      <div class="pillar-icon">⚡</div>
+      <div class="pillar-name">The Invention</div>
+      <div class="pillar-desc">Innovation stories. How a technology, product, or idea changed everything. The inventor who got no credit. The accidental discovery. Visual style: workshop light, blueprint aesthetic, contrast of old and new.</div>
+      <div class="tag-row" style="margin-top:10px;"><span class="tag" style="font-size:11px;">Both</span></div>
+    </div>
+    <div class="pillar" style="border-top-color: #534AB7;">
+      <div class="pillar-icon">⚔️</div>
+      <div class="pillar-name">The Rivalry</div>
+      <div class="pillar-desc">Two companies. Two visions. One winner. The great rivalries of business history. Coke vs Pepsi. Ford vs Ferrari. Sony vs Microsoft. Visual style: two-tone contrast, split compositions, dramatic tension.</div>
+      <div class="tag-row" style="margin-top:10px;"><span class="tag" style="font-size:11px;">Excellent for both</span></div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 12 ==================== -->
+<div class="section" id="ideas">
+  <div class="section-header">
+    <p class="section-num">Section 12</p>
+    <h2 class="section-title">First 50 Video Ideas</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <p class="section-intro">These are curated based on high-curiosity potential, strong visual storytelling possibilities, and proven YouTube performance for this genre.</p>
+
+  <!-- SHORTS IDEAS -->
+  <div class="section-num" style="margin-bottom:12px;">YouTube Shorts Ideas (15)</div>
+  <div class="idea-row">
+    <div class="idea-num">1</div>
+    <div><div class="idea-title">The $40 Late Fee That Created Netflix</div><div class="idea-desc">One bad customer experience at Blockbuster sparks the idea that would kill it.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">2</div>
+    <div><div class="idea-title">Google Was Almost Sold for $1 Million — and Yahoo Said No</div><div class="idea-desc">The almost-acquisition that would have changed the internet forever.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">3</div>
+    <div><div class="idea-title">The Man Who Passed on a $3 Billion Company Because of a Stable Job</div><div class="idea-desc">The third co-founder of Apple who gave up his shares before launch.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">4</div>
+    <div><div class="idea-title">Nike Almost Went With a Different Swoosh</div><div class="idea-desc">The $35 logo design story and what the designer said years later.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">5</div>
+    <div><div class="idea-title">The CEO Who Got Fired From His Own Company — Then Came Back to Save It</div><div class="idea-desc">Told as a 45-second Short to funnel to the full Steve Jobs episode.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">6</div>
+    <div><div class="idea-title">Kodak Invented the Digital Camera — and Buried It</div><div class="idea-desc">The internal memo that proves they knew what was coming.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">7</div>
+    <div><div class="idea-title">The IKEA Founder's Secret Double Life</div><div class="idea-desc">The extraordinary personal history hidden behind the flat-pack empire.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">8</div>
+    <div><div class="idea-title">How Post-it Notes Were a Failed Experiment</div><div class="idea-desc">The glue that didn't work well enough — and became one of the world's best-selling products.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">9</div>
+    <div><div class="idea-title">Toys "R" Us Signed the Deal That Destroyed Them</div><div class="idea-desc">The Amazon contract that handed their business to their competitor.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">10</div>
+    <div><div class="idea-title">The Airline That Had to Sell Its Headquarters to Stay Alive</div><div class="idea-desc">One of the most dramatic corporate survival stories in aviation history.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">11</div>
+    <div><div class="idea-title">Twitter Was a Pivot from a Podcast Company</div><div class="idea-desc">Odeo's internal hackathon changed the internet.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">12</div>
+    <div><div class="idea-title">The Inventor Who Sold His Patent for $1 — Then Watched It Generate $10 Billion</div><div class="idea-desc">The story of the man who invented the telephone dial.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">13</div>
+    <div><div class="idea-title">Why Pepsi Beat Coke in Blind Tests — and Still Lost the War</div><div class="idea-desc">The Pepsi Challenge paradox and the New Coke disaster that followed.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">14</div>
+    <div><div class="idea-title">The Startup That Raised $900 Million and Built Nothing</div><div class="idea-desc">Juicero — the most expensive juice company ever funded.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">15</div>
+    <div><div class="idea-title">How Lego Almost Went Bankrupt in 2004</div><div class="idea-desc">The near-collapse of the world's most beloved toy company.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+
+  <!-- LONG-FORM IDEAS -->
+  <div class="section-num" style="margin-bottom:12px; margin-top:24px;">Long-Form Video Ideas (20)</div>
+  <div class="idea-row">
+    <div class="idea-num">16</div>
+    <div><div class="idea-title">The Rise and Fall of Blockbuster: How an Empire Chose Pride Over Survival</div><div class="idea-desc">A full documentary arc — founding, golden age, Netflix moment, bankruptcy. Visual: 1990s neon to empty parking lots.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">17</div>
+    <div><div class="idea-title">Kodak: The Company That Invented the Future and Refused to Live in It</div><div class="idea-desc">Digital camera invention to collapse. A story about fear disguised as strategy.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">18</div>
+    <div><div class="idea-title">The War for the Personal Computer: Apple vs IBM vs Microsoft, 1975–1985</div><div class="idea-desc">The decade that built the modern world. Rivalries, betrayals, and genius.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">19</div>
+    <div><div class="idea-title">IKEA: The Flat-Pack Empire Built on Secrets, Scandals, and Sawdust</div><div class="idea-desc">Ingvar Kamprad's extraordinary, controversial, and inspiring life story.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">20</div>
+    <div><div class="idea-title">The Story of Sony: From a Bombed-Out Tokyo Factory to Global Domination</div><div class="idea-desc">Masaru Ibuka and Akio Morita starting with $500 in a war-damaged factory.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">21</div>
+    <div><div class="idea-title">Theranos: The $9 Billion Lie That Nearly Fooled the World</div><div class="idea-desc">Elizabeth Holmes, the technology that didn't exist, and the investors who didn't ask questions.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">22</div>
+    <div><div class="idea-title">The Invention of the Internet: The Hidden Figures Behind ARPANET</div><div class="idea-desc">The people who built the internet and got very little credit for it.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">23</div>
+    <div><div class="idea-title">Enron: The Company That Built a Fraud So Large It Fooled the World</div><div class="idea-desc">The most sophisticated corporate deception in American history.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">24</div>
+    <div><div class="idea-title">Nokia: From Rubber Boots to Mobile Phones to Oblivion</div><div class="idea-desc">The strangest origin story in tech — a Finnish paper and rubber company that briefly ruled the world.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">25</div>
+    <div><div class="idea-title">The Secret History of Coca-Cola: War, Formula, and Global Power</div><div class="idea-desc">How a patent medicine became a weapon of cultural influence.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">26</div>
+    <div><div class="idea-title">McDonald's: The Franchise That Made a Man Famous for Someone Else's Idea</div><div class="idea-desc">Ray Kroc, the McDonald brothers, and the legal fight behind the golden arches.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">27</div>
+    <div><div class="idea-title">The Rise of Samsung: From a Fruit Stand to the World's Largest Tech Company</div><div class="idea-desc">Lee Byung-chul's extraordinary 60-year journey from grocery seller to global empire builder.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">28</div>
+    <div><div class="idea-title">Tesla vs Edison: The War That Gave Us Electricity</div><div class="idea-desc">The original tech rivalry — and why the wrong side won for decades.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">29</div>
+    <div><div class="idea-title">WeWork: The $47 Billion Company Built Entirely on Belief</div><div class="idea-desc">Adam Neumann, the cult of co-working, and the most spectacular valuation collapse in startup history.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">30</div>
+    <div><div class="idea-title">Lego's Near-Death Experience: How a Toy Company Came Back from the Brink</div><div class="idea-desc">The 2004 crisis, the radical restructuring, and the lessons in brand focus.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">31</div>
+    <div><div class="idea-title">The Invention of the Assembly Line: Henry Ford's Gift and Curse to Humanity</div><div class="idea-desc">How one man's manufacturing idea reshaped civilization — and what it cost workers.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">32</div>
+    <div><div class="idea-title">Sears: How the World's First E-Commerce Company Refused to Become Amazon</div><div class="idea-desc">The catalog mail-order empire that invented modern retail — and walked away from the internet.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">33</div>
+    <div><div class="idea-title">The Hidden Founder of YouTube: The Person Who Built It First</div><div class="idea-desc">The design decisions, the early team, and the acquisition story that made three people extremely wealthy very quickly.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">34</div>
+    <div><div class="idea-title">Atari: The Company That Invented Video Games and Destroyed Its Own Industry</div><div class="idea-desc">The Video Game Crash of 1983 and the $100M game that caused it.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">35</div>
+    <div><div class="idea-title">The Rise of Amazon: From Books to Everything</div><div class="idea-desc">Jeff Bezos's cross-country drive, the original 60-person list, and the bet that became a $2 trillion company.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+
+  <!-- HIDDEN ORIGINS -->
+  <div class="section-num" style="margin-bottom:12px; margin-top:24px;">Hidden Origin Stories (15)</div>
+  <div class="idea-row">
+    <div class="idea-num">36</div>
+    <div><div class="idea-title">Why Rolls-Royce Has a Black Badge on Its Grille</div><div class="idea-desc">The death that changed a company logo — and the story behind it.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">37</div>
+    <div><div class="idea-title">The Strange Origin of FIAT: From a Count's Obsession to Italy's Largest Company</div><div class="idea-desc">Giovanni Agnelli and the 1899 founding that started Italy's industrial revolution.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">38</div>
+    <div><div class="idea-title">Why Is Amazon Called Amazon? The Naming Story Nobody Tells</div><div class="idea-desc">The original name was "Cadabra." The story of how it changed — and why.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">39</div>
+    <div><div class="idea-title">The Town in Japan Where Toyota Was Born</div><div class="idea-desc">Toyota City, the Toyoda family, and how a loom company became the world's largest car manufacturer.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">40</div>
+    <div><div class="idea-title">Disney Was Almost Bankrupt in 1984: The Hostile Takeover That Was Stopped</div><div class="idea-desc">The real story of how Michael Eisner saved the House of Mouse.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">41</div>
+    <div><div class="idea-title">The Unknown Woman Who Named Android</div><div class="idea-desc">The design decisions behind the world's most used mobile OS.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">42</div>
+    <div><div class="idea-title">How the Nintendo Game Boy Was a Mistake That Changed Gaming</div><div class="idea-desc">The grey brick that engineers didn't want — and why it sold 120 million units.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">43</div>
+    <div><div class="idea-title">The Swiss Man Who Invented GIF and Got Nothing For It</div><div class="idea-desc">CompuServe, Steve Wilhite, and the patent that the internet never paid for.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">44</div>
+    <div><div class="idea-title">Why Starbucks Is Named After a Character in Moby Dick</div><div class="idea-desc">The original three founders, the nautical theme, and the name that almost wasn't.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">45</div>
+    <div><div class="idea-title">The Building That Started Silicon Valley: HP's Garage</div><div class="idea-desc">Why a two-car garage in Palo Alto became the most important address in tech history.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">46</div>
+    <div><div class="idea-title">The Abandoned Idea That Became the iPhone</div><div class="idea-desc">The internal Apple tablet project that accidentally gave birth to a phone that changed the world.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">47</div>
+    <div><div class="idea-title">How a Rejected Art Student Built the World's Largest Furniture Empire</div><div class="idea-desc">Ingvar Kamprad, dyslexia, and the systems thinking that built IKEA.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">48</div>
+    <div><div class="idea-title">The Secret Partnership That Created BMW</div><div class="idea-desc">The aircraft engine company that survived a ban on making aircraft — and became a car legend.</div></div>
+    <div><span class="idea-badge badge-long">Long</span></div>
+  </div>
+  <div class="idea-row">
+    <div class="idea-num">49</div>
+    <div><div class="idea-title">How Microsoft Almost Bought AOL in 2002</div><div class="idea-desc">The deal that fell apart — and what the internet would look like if it had gone through.</div></div>
+    <div><span class="idea-badge badge-short">Short</span></div>
+  </div>
+  <div class="idea-row" style="border-bottom:none;">
+    <div class="idea-num">50</div>
+    <div><div class="idea-title">The Night SpaceX Almost Went Bankrupt: Falcon 1's Final Chance</div><div class="idea-desc">The third launch attempt, the remaining money, and the 45 minutes that determined whether private space travel would exist.</div></div>
+    <div><span class="idea-badge badge-both">Both</span></div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 13 ==================== -->
+<div class="section" id="launch">
+  <div class="section-header">
+    <p class="section-num">Section 13</p>
+    <h2 class="section-title">Channel Launch Strategy</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:20px;">
+    <div class="card card-accent">
+      <div class="card-label">Before You Upload Anything</div>
+      <div class="card-body">Complete these before going live: Professional channel banner + profile picture. At least 3 long-form videos ready (not just scripted — fully edited). At least 10 Shorts ready. Consistent thumbnail template designed. Narration voice tested and finalized. AI visual style defined and consistent across all videos. About section written. Channel trailer recorded (60–90 seconds).</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-label">Upload Frequency</div>
+      <div class="card-title">2–3 Shorts + 1 Long per week</div>
+      <div class="card-body">In the first 90 days, consistency beats perfection. Better to publish a good video every week than a perfect video every month. The YouTube algorithm rewards consistent uploaders. Never let more than 10 days pass without content.</div>
+    </div>
+  </div>
+
+  <!-- 30-DAY CALENDAR -->
+  <div class="card" style="margin-bottom:20px;">
+    <div class="card-label">First 30-Day Content Plan</div>
+    <div style="margin-top:16px;">
+      <div class="cal-week">
+        <div class="cal-week-label">Week 1 · Launch Week</div>
+        <div class="cal-row">
+          <div class="cal-day">Day 1</div>
+          <div class="cal-content">Publish Long-form #1 (Choose your highest-interest topic — e.g. Blockbuster or Nokia)</div>
+          <div class="cal-type badge-long" style="padding:2px 8px; border-radius:100px; background:var(--blue-soft); color:var(--blue);">Long</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 2</div>
+          <div class="cal-content">Short #1 — Teaser clip from Long #1 story</div>
+          <div class="cal-type badge-short" style="padding:2px 8px; border-radius:100px; background:var(--teal-soft); color:var(--teal);">Short</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 4</div>
+          <div class="cal-content">Short #2 — Standalone story (origin story or shocking fact)</div>
+          <div class="cal-type badge-short" style="padding:2px 8px; border-radius:100px; background:var(--teal-soft); color:var(--teal);">Short</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 6</div>
+          <div class="cal-content">Short #3 — "Did you know?" format (40 seconds)</div>
+          <div class="cal-type badge-short" style="padding:2px 8px; border-radius:100px; background:var(--teal-soft); color:var(--teal);">Short</div>
+        </div>
+      </div>
+      <div class="cal-week">
+        <div class="cal-week-label">Week 2</div>
+        <div class="cal-row">
+          <div class="cal-day">Day 8</div>
+          <div class="cal-content">Long-form #2 (Different topic/pillar — e.g. Innovation or Hidden Origin)</div>
+          <div class="cal-type badge-long" style="padding:2px 8px; border-radius:100px; background:var(--blue-soft); color:var(--blue);">Long</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 10</div>
+          <div class="cal-content">Short #4 — Teaser from Long #2</div>
+          <div class="cal-type badge-short" style="padding:2px 8px; border-radius:100px; background:var(--teal-soft); color:var(--teal);">Short</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 12</div>
+          <div class="cal-content">Short #5 — Rivalry story (45 seconds)</div>
+          <div class="cal-type badge-short" style="padding:2px 8px; border-radius:100px; background:var(--teal-soft); color:var(--teal);">Short</div>
+        </div>
+      </div>
+      <div class="cal-week">
+        <div class="cal-week-label">Week 3</div>
+        <div class="cal-row">
+          <div class="cal-day">Day 15</div>
+          <div class="cal-content">Long-form #3 (Rise/Fall story — pick highest-search topic)</div>
+          <div class="cal-type badge-long" style="padding:2px 8px; border-radius:100px; background:var(--blue-soft); color:var(--blue);">Long</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 17</div>
+          <div class="cal-content">Short #6 + Short #7 — two standalone shorts this week</div>
+          <div class="cal-type badge-short" style="padding:2px 8px; border-radius:100px; background:var(--teal-soft); color:var(--teal);">Short</div>
+        </div>
+      </div>
+      <div class="cal-week">
+        <div class="cal-week-label">Week 4 · Analysis Week</div>
+        <div class="cal-row">
+          <div class="cal-day">Day 22</div>
+          <div class="cal-content">Long-form #4</div>
+          <div class="cal-type badge-long" style="padding:2px 8px; border-radius:100px; background:var(--blue-soft); color:var(--blue);">Long</div>
+        </div>
+        <div class="cal-row">
+          <div class="cal-day">Day 25–30</div>
+          <div class="cal-content">Analyze: Which Short got the most views? Which Long had best retention? What topic resonated? Adjust Month 2 content plan accordingly.</div>
+          <div class="cal-type" style="background:var(--accent-gold-soft); color:var(--accent-gold); padding:2px 8px; border-radius:100px;">Analyze</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-grid" style="margin-bottom:16px;">
+    <div class="card card-teal">
+      <div class="card-label">Key Metrics to Watch (Months 1–3)</div>
+      <div class="card-body">
+        <strong>Shorts:</strong> View count + Subscribers gained from each Short<br>
+        <strong>Long-form:</strong> Average view duration % (aim for 50%+), Click-through rate from thumbnail (aim for 5–8%)<br>
+        <strong>Channel:</strong> Return viewer rate, Subscriber retention<br>
+        <strong>Weekly check:</strong> Which video is still getting views 7+ days after upload?
+      </div>
+    </div>
+    <div class="card card-gold">
+      <div class="card-label">Improving Over Time</div>
+      <div class="card-body">
+        After every 5 uploads: A/B test two different thumbnail styles on the same topic. After 10 uploads: compare CTR across all thumbnails — copy the best performing pattern. After 20 uploads: analyze which content pillars drive subscriptions vs just views. Subscriptions are more valuable.
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ==================== SECTION 14 ==================== -->
+<div class="section" id="final">
+  <div class="section-header">
+    <p class="section-num">Section 14</p>
+    <h2 class="section-title">Final Recommendation</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <div class="final-rec">
+    <h3>The Arcana Playbook</h3>
+    <div class="card-grid" style="gap:20px;">
+      <div>
+        <div class="final-item">
+          <div class="final-item-label">Channel Name</div>
+          <div class="final-item-value">Arcana</div>
+          <div class="final-item-note">Handle: @ArcanaStories or @ArcanaChannel</div>
+        </div>
+        <div class="final-item">
+          <div class="final-item-label">Main Slogan</div>
+          <div class="final-item-value">"The story you never heard about the name you know."</div>
+          <div class="final-item-note">Shorter variant for banner: "The Hidden Chapters."</div>
+        </div>
+        <div class="final-item">
+          <div class="final-item-label">Visual Style</div>
+          <div class="final-item-value">Cinematic Realism with Archival Grain</div>
+          <div class="final-item-note">Palette: Obsidian + Ember + Aged Gold. Dramatic lighting, film grain, era-authentic environments.</div>
+        </div>
+        <div class="final-item">
+          <div class="final-item-label">Content Pillars</div>
+          <div class="final-item-value">The Hidden Archive · The Rise · The Fall · The Invention · The Rivalry</div>
+          <div class="final-item-note">Rotate between pillars to keep the channel varied.</div>
+        </div>
+      </div>
+      <div>
+        <div class="final-item">
+          <div class="final-item-label">Thumbnail Direction</div>
+          <div class="final-item-value">Face/Scene + Bold 3–5 Word Claim + Dark Background</div>
+          <div class="final-item-note">Consistent ember-orange accent element in every thumbnail.</div>
+        </div>
+        <div class="final-item">
+          <div class="final-item-label">Shorts Format</div>
+          <div class="final-item-value">45–58 sec · Hook → Context → Story → Tease</div>
+          <div class="final-item-note">Every Short ends with a tease to the long-form video.</div>
+        </div>
+        <div class="final-item">
+          <div class="final-item-label">Long-form Format</div>
+          <div class="final-item-value">12–22 min · Cold Open → Origin → Rise → Crisis → Lesson</div>
+          <div class="final-item-note">Start with the most dramatic moment. Never start at the beginning.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FIRST 10 VIDEOS -->
+  <div class="card card-highlight" style="margin-bottom:24px;">
+    <div class="card-label">Your First 10 Videos (in this order)</div>
+    <div style="margin-top:12px;">
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">1</div>
+        <div><div class="idea-title">Blockbuster: How an Empire Refused to Change (Long-form)</div><div class="idea-desc">Your channel-defining video. High search interest, emotional arc, perfect visual storytelling opportunity.</div></div>
+        <div><span class="idea-badge badge-long">Long</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">2</div>
+        <div><div class="idea-title">The $40 Late Fee That Destroyed Blockbuster (Short)</div><div class="idea-desc">Instant teaser clip that funnels to video #1.</div></div>
+        <div><span class="idea-badge badge-short">Short</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">3</div>
+        <div><div class="idea-title">Kodak: The Company That Invented the Future and Refused to Live in It (Long)</div><div class="idea-desc">Perfect companion to Blockbuster — same theme of corporate blindness, different era.</div></div>
+        <div><span class="idea-badge badge-long">Long</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">4</div>
+        <div><div class="idea-title">Google Was Almost Sold for $1 Million (Short)</div><div class="idea-desc">High curiosity hook. Great for Shorts algorithm.</div></div>
+        <div><span class="idea-badge badge-short">Short</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">5</div>
+        <div><div class="idea-title">Tesla vs Edison: The War That Gave Us Electricity (Long)</div><div class="idea-desc">Historical, cinematic, and widely searched. Establishes your historical range.</div></div>
+        <div><span class="idea-badge badge-long">Long</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">6</div>
+        <div><div class="idea-title">Kodak Invented the Digital Camera and Buried It (Short)</div><div class="idea-desc">Teaser/companion to video #3.</div></div>
+        <div><span class="idea-badge badge-short">Short</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">7</div>
+        <div><div class="idea-title">Nokia: From Rubber Boots to Mobile Phones to Oblivion (Long)</div><div class="idea-desc">Internationally recognized brand, unexpected origin, perfect rise-and-fall arc.</div></div>
+        <div><span class="idea-badge badge-long">Long</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">8</div>
+        <div><div class="idea-title">The Man Who Passed on a $3 Billion Company (Short)</div><div class="idea-desc">Apple's third co-founder story. Massive organic curiosity potential.</div></div>
+        <div><span class="idea-badge badge-short">Short</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0;">
+        <div class="idea-num">9</div>
+        <div><div class="idea-title">Lego's Near-Death Experience: How a Toy Company Came Back (Long)</div><div class="idea-desc">Positive resurrection arc — balances the fall stories with a triumph story.</div></div>
+        <div><span class="idea-badge badge-long">Long</span></div>
+      </div>
+      <div class="idea-row" style="padding:8px 0; border-bottom:none;">
+        <div class="idea-num">10</div>
+        <div><div class="idea-title">The Night SpaceX Almost Went Bankrupt (Short + Long)</div><div class="idea-desc">High drama, cinematic visual potential, and a true story most people don't know in full.</div></div>
+        <div><span class="idea-badge badge-both">Both</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRE-LAUNCH CHECKLIST -->
+  <div class="card">
+    <div class="card-label">Pre-Launch Checklist</div>
+    <ul class="checklist" style="margin-top:12px;">
+      <li>Channel name finalized and handle secured on YouTube, Instagram, TikTok, and X</li>
+      <li>Logo and profile picture designed (symbol version + wordmark version)</li>
+      <li>YouTube banner designed and uploaded (2560×1440px)</li>
+      <li>Channel trailer recorded (60–90 seconds, no more than 2 minutes)</li>
+      <li>About section written with slogan, description, and upload schedule</li>
+      <li>Narration voice recorded, listened back at 1.25x and 1.5x to check clarity</li>
+      <li>AI visual style tested and documented (save example prompts that worked)</li>
+      <li>Thumbnail template created in Canva/Photoshop with brand colors locked</li>
+      <li>Subtitle style finalized (font, size, color, shadow)</li>
+      <li>Video intro sequence (3–5 seconds) and outro card (10–15 seconds) completed</li>
+      <li>3 long-form videos fully edited and ready to upload</li>
+      <li>10 Shorts fully edited and ready to upload</li>
+      <li>First 10 video ideas researched and scripts drafted</li>
+      <li>Upload schedule committed to and added to your calendar</li>
+      <li>Analytics baseline set (screenshot of zero metrics to compare later)</li>
+      <li>Pinned comment template prepared for each video (with links to related content)</li>
+      <li>First video title A/B tested on friends/family for click curiosity</li>
+      <li>Channel live and public — publish your first Long-form today</li>
+    </ul>
+  </div>
+
+  <div class="card card-highlight-teal" style="margin-top:20px;">
+    <div class="card-label">The Single Most Important Principle</div>
+    <div class="card-title">Consistency is the product.</div>
+    <div class="card-body" style="margin-top:8px;">Your first 20 videos won't go viral. That is fine — and expected. Every great channel on YouTube went through an invisible phase. What distinguishes channels that break through from channels that quit is simple: they kept uploading with the same quality and consistency after video 5, video 10, and video 20. The algorithm rewards patience. Your audience rewards trust. Build both by never disappearing, never dropping your standards, and never betraying your brand promise. The story you told in video 1 should feel like the same voice, same mission, and same visual identity in video 100. <strong>That's Arcana.</strong></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div style="border-top: 1px solid var(--rule); padding-top: 40px; margin-top: 40px; text-align:center;">
+  <div style="font-family: var(--font-display); font-style:italic; font-size:20px; color: var(--accent); margin-bottom:8px;">Arcana</div>
+  <div style="font-size:13px; color:var(--ink-faint);">Complete Brand Strategy Document · Built for a global English-language YouTube channel<br>All content is original and purpose-built for this channel concept.</div>
+</div>
+
+</div><!-- end .page -->
+</body>
+</html>

@@ -1,0 +1,1 @@
+Abstract cinematic visualization of a 1990s game world being built from geometry, light, texture, motion vectors, and equations, all converging into a GPU-like core, dark background, emerald and amber accents, realistic motion-graphics style, no text, 16:9.
